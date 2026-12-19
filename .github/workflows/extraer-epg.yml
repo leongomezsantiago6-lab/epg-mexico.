@@ -1,0 +1,30 @@
+
+name: Extraer EPG del ZIP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extraer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extraer XML
+        run: |
+          mkdir -p extraido
+          unzip -o EPG_Mexico.zip -d extraido
+          XML=$(find extraido -iname "*.xml" -print -quit)
+          test -n "$XML"
+          cp "$XML" EPG_Mexico.xml
+
+      - name: Guardar XML en repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add EPG_Mexico.xml
+          git commit -m "Extraer EPG mexicana" || exit 0
+          git push
