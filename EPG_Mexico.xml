@@ -498,4 +498,358 @@
   <programme start="20261218140000 -0600" stop="20261218153000 -0600" channel="azteca.uno">
     <title lang="es">Al Extremo</title>
   </programme>
-  <programme s
+  <programme start="20261218153000 -0600" stop="20261218173000 -0600" channel="azteca.uno">
+    <title lang="es">Acércate a Rocío</title>
+  </programme>
+  <programme start="20261218173000 -0600" stop="20261218193000 -0600" channel="azteca.uno">
+    <title lang="es">Exatlón México</title>
+  </programme>
+  <programme start="20261218193000 -0600" stop="20261218213000 -0600" channel="azteca.uno">
+    <title lang="es">La granja VIP</title>
+  </programme>
+  <programme start="20261218213000 -0600" stop="20261218221500 -0600" channel="azteca.uno">
+    <title lang="es">Hechos noche</title>
+  </programme>
+  <programme start="20261218221500 -0600" stop="20261218223000 -0600" channel="azteca.uno">
+    <title lang="es">Buenas noches con Anna Lu</title>
+  </programme>
+  <programme start="20261218223000 -0600" stop="20261218233000 -0600" channel="azteca.uno">
+    <title lang="es">Los protagonistas</title>
+  </programme>
+  <programme start="20261218233000 -0600" stop="20261219000000 -0600" channel="azteca.uno">
+    <title lang="es">Mis Joyas</title>
+  </programme>
+  <programme start="20261218000000 -0600" stop="20261218013000 -0600" channel="azteca.7">
+    <title lang="es">Infomerciales</title>
+  </programme>
+  <programme start="20261218013000 -0600" stop="20261218041500 -0600" channel="azteca.7">
+    <title lang="es">Infomerciales</title>
+  </programme>
+  <programme start="20261218041500 -0600" stop="20261218043000 -0600" channel="azteca.7">
+    <title lang="es">RTC</title>
+  </programme>
+  <programme start="20261218043000 -0600" stop="20261218050000 -0600" channel="azteca.7">
+    <title lang="es">Infomerciales</title>
+  </programme>
+  <programme start="20261218050000 -0600" stop="20261218060000 -0600" channel="azteca.7">
+    <title lang="es">Hotel Transylvania: la serie</title>
+  </programme>
+  <programme start="20261218060000 -0600" stop="20261218070000 -0600" channel="azteca.7">
+    <title lang="es">Rosita Fresita Aventuras</title>
+  </programme>
+  <programme start="20261218070000 -0600" stop="20261218071500 -0600" channel="azteca.7">
+    <title lang="es">Rosita Fresita</title>
+  </programme>
+  <programme start="20261218071500 -0600" stop="20261218081500 -0600" channel="azteca.7">
+    <title lang="es">Spirit: Cabalgando Libre</title>
+  </programme>
+  <programme start="20261218081500 -0600" stop="20261218094500 -0600" channel="azteca.7">
+    <title lang="es">Academia Unicornio</title>
+  </programme>
+  <programme start="20261218094500 -0600" stop="20261218111500 -0600" channel="azteca.7">
+    <title lang="es">Dragones: Carrera al borde</title>
+  </programme>
+  <programme start="20261218111500 -0600" stop="20261218131500 -0600" channel="azteca.7">
+    <title lang="es">Academia de espías</title>
+  </programme>
+  <programme start="20261218131500 -0600" stop="20261218151500 -0600" channel="azteca.7">
+    <title lang="es">Espía por error</title>
+  </programme>
+  <programme start="20261218151500 -0600" stop="20261218170000 -0600" channel="azteca.7">
+    <title lang="es">Distrito 13</title>
+  </programme>
+  <programme start="20261218170000 -0600" stop="20261218191500 -0600" channel="azteca.7">
+    <title lang="es">Distrito 13: Ultimátum</title>
+  </programme>
+  <programme start="20261218191500 -0600" stop="20261218213000 -0600" channel="azteca.7">
+    <title lang="es">Cazadores de Hombres Lobo</title>
+  </programme>
+  <programme start="20261218213000 -0600" stop="20261218233000 -0600" channel="azteca.7">
+    <title lang="es">Noche sin paz</title>
+  </programme>
+  <programme start="20261218233000 -0600" stop="20261219000000 -0600" channel="azteca.7">
+    <title lang="es">Paid Programing</title>
+  </programme>
+  <programme start="20261218000000 -0600" stop="20261218000200 -0600" channel="adn.40">
+    <title lang="es">Himno nacional</title>
+  </programme>
+  <programme start="20261218000200 -0600" stop="20261218003000 -0600" channel="adn.40">
+    <title lang="es">Desde las cámaras</title>
+  </programme>
+  <programme start="20261218003000 -0600" stop="20261218010000 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218010000 -0600" stop="20261218013000 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218013000 -0600" stop="20261218020000 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218020000 -0600" stop="20261218023000 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218023000 -0600" stop="20261218030000 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218030000 -0600" stop="20261218033000 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218033000 -0600" stop="20261218035800 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218035800 -0600" stop="20261218040200 -0600" channel="adn.40">
+    <title lang="es">Barras de ajuste</title>
+  </programme>
+  <programme start="20261218040200 -0600" stop="20261218043000 -0600" channel="adn.40">
+    <title lang="es">RTC</title>
+  </programme>
+  <programme start="20261218043000 -0600" stop="20261218050000 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218050000 -0600" stop="20261218060000 -0600" channel="adn.40">
+    <title lang="es">Noticias para despertar con Andreina Andrade</title>
+  </programme>
+  <programme start="20261218060000 -0600" stop="20261218060200 -0600" channel="adn.40">
+    <title lang="es">Himno nacional</title>
+  </programme>
+  <programme start="20261218060200 -0600" stop="20261218070000 -0600" channel="adn.40">
+    <title lang="es">Noticias en tiempo real con Anna Lu</title>
+  </programme>
+  <programme start="20261218070000 -0600" stop="20261218080000 -0600" channel="adn.40">
+    <title lang="es">Así amanece con Leonardo Curzio</title>
+  </programme>
+  <programme start="20261218080000 -0600" stop="20261218090000 -0600" channel="adn.40">
+    <title lang="es">Agenda ADN con Juan Pablo de Leo</title>
+  </programme>
+  <programme start="20261218090000 -0600" stop="20261218100000 -0600" channel="adn.40">
+    <title lang="es">Ya nadie está dormido con Javier Risco y Luciana Wainer</title>
+  </programme>
+  <programme start="20261218100000 -0600" stop="20261218120000 -0600" channel="adn.40">
+    <title lang="es">Tu mañana con ellas</title>
+  </programme>
+  <programme start="20261218120000 -0600" stop="20261218123000 -0600" channel="adn.40">
+    <title lang="es">A quien corresponda</title>
+  </programme>
+  <programme start="20261218123000 -0600" stop="20261218130000 -0600" channel="adn.40">
+    <title lang="es">Es negocio con Carlos Mota</title>
+  </programme>
+  <programme start="20261218130000 -0600" stop="20261218140000 -0600" channel="adn.40">
+    <title lang="es">Noticias en tiempo real con Uriel Estrada y Romina Ramos</title>
+  </programme>
+  <programme start="20261218140000 -0600" stop="20261218150000 -0600" channel="adn.40">
+    <title lang="es">Tren del meme</title>
+  </programme>
+  <programme start="20261218150000 -0600" stop="20261218160000 -0600" channel="adn.40">
+    <title lang="es">Es tendencia con José Luis Mora</title>
+  </programme>
+  <programme start="20261218160000 -0600" stop="20261218170000 -0600" channel="adn.40">
+    <title lang="es">ADN Noticias</title>
+  </programme>
+  <programme start="20261218170000 -0600" stop="20261218180000 -0600" channel="adn.40">
+    <title lang="es">ADN Noticias</title>
+  </programme>
+  <programme start="20261218180000 -0600" stop="20261218190000 -0600" channel="adn.40">
+    <title lang="es">ADN Noticias con Tania Gómez</title>
+  </programme>
+  <programme start="20261218190000 -0600" stop="20261218200000 -0600" channel="adn.40">
+    <title lang="es">Ciudad desnuda</title>
+  </programme>
+  <programme start="20261218200000 -0600" stop="20261218210000 -0600" channel="adn.40">
+    <title lang="es">Noticias en Red</title>
+  </programme>
+  <programme start="20261218210000 -0600" stop="20261218220000 -0600" channel="adn.40">
+    <title lang="es">Es noticia con Lucy Bravo</title>
+  </programme>
+  <programme start="20261218220000 -0600" stop="20261218223000 -0600" channel="adn.40">
+    <title lang="es">Noticias República MX</title>
+  </programme>
+  <programme start="20261218223000 -0600" stop="20261218230000 -0600" channel="adn.40">
+    <title lang="es">Mesa República MX</title>
+  </programme>
+  <programme start="20261218230000 -0600" stop="20261218233000 -0600" channel="adn.40">
+    <title lang="es">Todo personal</title>
+  </programme>
+  <programme start="20261218233000 -0600" stop="20261219000000 -0600" channel="adn.40">
+    <title lang="es">30 minutos con Atypical Te Ve</title>
+  </programme>
+  <programme start="20261218000000 -0600" stop="20261218003000 -0600" channel="milenio.noticias">
+    <title lang="es">Noticias con Paola Barquet</title>
+  </programme>
+  <programme start="20261218003000 -0600" stop="20261218004500 -0600" channel="milenio.noticias">
+    <title lang="es">La afición</title>
+  </programme>
+  <programme start="20261218004500 -0600" stop="20261218010000 -0600" channel="milenio.noticias">
+    <title lang="es">El asalto a la razón</title>
+  </programme>
+  <programme start="20261218010000 -0600" stop="20261218014500 -0600" channel="milenio.noticias">
+    <title lang="es">Noticias Alejandro Domínguez</title>
+  </programme>
+  <programme start="20261218014500 -0600" stop="20261218020000 -0600" channel="milenio.noticias">
+    <title lang="es">En 15 con Carlos Puig</title>
+  </programme>
+  <programme start="20261218020000 -0600" stop="20261218024500 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio noticias</title>
+  </programme>
+  <programme start="20261218024500 -0600" stop="20261218030000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio Tech</title>
+  </programme>
+  <programme start="20261218030000 -0600" stop="20261218033000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio noticias</title>
+  </programme>
+  <programme start="20261218033000 -0600" stop="20261218034500 -0600" channel="milenio.noticias">
+    <title lang="es">La afición</title>
+  </programme>
+  <programme start="20261218034500 -0600" stop="20261218040000 -0600" channel="milenio.noticias">
+    <title lang="es">El asalto a la razón</title>
+  </programme>
+  <programme start="20261218040000 -0600" stop="20261218043000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio noticias</title>
+  </programme>
+  <programme start="20261218043000 -0600" stop="20261218044500 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio Tech</title>
+  </programme>
+  <programme start="20261218044500 -0600" stop="20261218050000 -0600" channel="milenio.noticias">
+    <title lang="es">En 15 con Carlos Puig</title>
+  </programme>
+  <programme start="20261218050000 -0600" stop="20261218053000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio noticias</title>
+  </programme>
+  <programme start="20261218053000 -0600" stop="20261218054500 -0600" channel="milenio.noticias">
+    <title lang="es">Multiverso</title>
+  </programme>
+  <programme start="20261218054500 -0600" stop="20261218060000 -0600" channel="milenio.noticias">
+    <title lang="es">El asalto a la razón</title>
+  </programme>
+  <programme start="20261218060000 -0600" stop="20261218070000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio noticias</title>
+  </programme>
+  <programme start="20261218070000 -0600" stop="20261218080000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio noticias</title>
+  </programme>
+  <programme start="20261218080000 -0600" stop="20261218100000 -0600" channel="milenio.noticias">
+    <title lang="es">Noticias Pamela Villanueva</title>
+  </programme>
+  <programme start="20261218100000 -0600" stop="20261218110000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio noticias</title>
+  </programme>
+  <programme start="20261218110000 -0600" stop="20261218120000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio noticias</title>
+  </programme>
+  <programme start="20261218120000 -0600" stop="20261218130000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio noticias</title>
+  </programme>
+  <programme start="20261218130000 -0600" stop="20261218140000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio Noticias del Mediodía</title>
+  </programme>
+  <programme start="20261218140000 -0600" stop="20261218150000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio Noticias Tania Díaz</title>
+  </programme>
+  <programme start="20261218150000 -0600" stop="20261218160000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio Noticias Joel Valdez</title>
+  </programme>
+  <programme start="20261218160000 -0600" stop="20261218164500 -0600" channel="milenio.noticias">
+    <title lang="es">Noticias Luis Carlos Ortiz</title>
+  </programme>
+  <programme start="20261218164500 -0600" stop="20261218170000 -0600" channel="milenio.noticias">
+    <title lang="es">La Afición: los entrenamientos</title>
+  </programme>
+  <programme start="20261218170000 -0600" stop="20261218180000 -0600" channel="milenio.noticias">
+    <title lang="es">Noticias con Ady Cabriles</title>
+  </programme>
+  <programme start="20261218180000 -0600" stop="20261218190000 -0600" channel="milenio.noticias">
+    <title lang="es">Noticias con Héctor Zamarrón</title>
+  </programme>
+  <programme start="20261218190000 -0600" stop="20261218200000 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio noticias</title>
+  </programme>
+  <programme start="20261218200000 -0600" stop="20261218204500 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio Noticias Jaime Núñez</title>
+  </programme>
+  <programme start="20261218204500 -0600" stop="20261218210000 -0600" channel="milenio.noticias">
+    <title lang="es">La otra tribuna</title>
+  </programme>
+  <programme start="20261218210000 -0600" stop="20261218214500 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio Noticias Pedro Gamboa</title>
+  </programme>
+  <programme start="20261218214500 -0600" stop="20261218220000 -0600" channel="milenio.noticias">
+    <title lang="es">La afición</title>
+  </programme>
+  <programme start="20261218220000 -0600" stop="20261218224500 -0600" channel="milenio.noticias">
+    <title lang="es">Milenio Noticias Elisa Alanís</title>
+  </programme>
+  <programme start="20261218224500 -0600" stop="20261218230000 -0600" channel="milenio.noticias">
+    <title lang="es">El asalto a la razón</title>
+  </programme>
+  <programme start="20261218230000 -0600" stop="20261218234500 -0600" channel="milenio.noticias">
+    <title lang="es">Noticias Alejandro Domínguez</title>
+  </programme>
+  <programme start="20261218234500 -0600" stop="20261219000000 -0600" channel="milenio.noticias">
+    <title lang="es">En 15 con Carlos Puig</title>
+  </programme>
+  <programme start="20261218000000 -0600" stop="20261218010000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Directo USA con Juan Lopez</title>
+  </programme>
+  <programme start="20261218010000 -0600" stop="20261218020000 -0600" channel="cnn.en.espanol">
+    <title lang="es">CNN Negocios con Gabi Frías</title>
+  </programme>
+  <programme start="20261218020000 -0600" stop="20261218030000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Conclusiones</title>
+  </programme>
+  <programme start="20261218030000 -0600" stop="20261218033000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Aristegui</title>
+  </programme>
+  <programme start="20261218033000 -0600" stop="20261218050000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Deportes CNN</title>
+  </programme>
+  <programme start="20261218050000 -0600" stop="20261218060000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Perspectivas desde Mexico</title>
+  </programme>
+  <programme start="20261218060000 -0600" stop="20261218070000 -0600" channel="cnn.en.espanol">
+    <title lang="es">CNN Negocios con Gabi Frías</title>
+  </programme>
+  <programme start="20261218070000 -0600" stop="20261218080000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Deportes CNN</title>
+  </programme>
+  <programme start="20261218080000 -0600" stop="20261218100000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Café CNN</title>
+  </programme>
+  <programme start="20261218100000 -0600" stop="20261218110000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Café CNN</title>
+  </programme>
+  <programme start="20261218110000 -0600" stop="20261218120000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Conclusiones</title>
+  </programme>
+  <programme start="20261218120000 -0600" stop="20261218130000 -0600" channel="cnn.en.espanol">
+    <title lang="es">La historia completa</title>
+  </programme>
+  <programme start="20261218130000 -0600" stop="20261218150000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Redacción con Nacho Girón</title>
+  </programme>
+  <programme start="20261218150000 -0600" stop="20261218160000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Redacción con Nacho Girón</title>
+  </programme>
+  <programme start="20261218160000 -0600" stop="20261218170000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Deportes CNN</title>
+  </programme>
+  <programme start="20261218170000 -0600" stop="20261218180000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Directo USA con Juan Lopez</title>
+  </programme>
+  <programme start="20261218180000 -0600" stop="20261218190000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Perspectivas desde Mexico</title>
+  </programme>
+  <programme start="20261218190000 -0600" stop="20261218200000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Directo USA con Juan Lopez</title>
+  </programme>
+  <programme start="20261218200000 -0600" stop="20261218210000 -0600" channel="cnn.en.espanol">
+    <title lang="es">CNN Negocios con Gabi Frías</title>
+  </programme>
+  <programme start="20261218210000 -0600" stop="20261218220000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Conclusiones</title>
+  </programme>
+  <programme start="20261218220000 -0600" stop="20261218230000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Deportes CNN</title>
+  </programme>
+  <programme start="20261218230000 -0600" stop="20261219000000 -0600" channel="cnn.en.espanol">
+    <title lang="es">Perspectivas desde Mexico</title>
+  </programme>
+</tv>
