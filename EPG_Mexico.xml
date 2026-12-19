@@ -1,0 +1,501 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="EPG México" generator-info-url="https://mi.tv/mx/programacion">
+  <channel id="accion.mexicana">
+    <display-name>Acción Mexicana</display-name>
+  </channel>
+  <channel id="adn.40">
+    <display-name>ADN 40</display-name>
+    <icon src="https://i.imgur.com/Og17U9N.png" />
+  </channel>
+  <channel id="aym.sports">
+    <display-name>AYM Sports</display-name>
+  </channel>
+  <channel id="azteca.7">
+    <display-name>Azteca 7</display-name>
+    <icon src="https://i.imgur.com/UtFXjIn.png" />
+  </channel>
+  <channel id="azteca.clic">
+    <display-name>Azteca Clic</display-name>
+    <icon src="https://tvlogo.org/mexico/azteca-clic-mx.png" />
+  </channel>
+  <channel id="azteca.corazon">
+    <display-name>Azteca Corazón</display-name>
+    <icon src="https://tvlogo.org/mexico/corazon-mx.png" />
+  </channel>
+  <channel id="azteca.internacional">
+    <display-name>Azteca Internacional</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/azteca-international-lam.png" />
+  </channel>
+  <channel id="azteca.mas">
+    <display-name>Azteca Mas</display-name>
+    <icon src="https://tvlogo.org/mexico/a-mas-mx.png" />
+  </channel>
+  <channel id="azteca.uno">
+    <display-name>Azteca Uno</display-name>
+    <icon src="https://i.imgur.com/rRxgBtI.png" />
+  </channel>
+  <channel id="c4.en.alerta">
+    <display-name>C4 en Alerta</display-name>
+  </channel>
+  <channel id="canal.5">
+    <display-name>Canal 5</display-name>
+    <icon src="https://i.imgur.com/uZdVSoW.png" />
+  </channel>
+  <channel id="canela.clasicos">
+    <display-name>Canela clásicos</display-name>
+  </channel>
+  <channel id="cine.de.horror">
+    <display-name>Cine de Horror</display-name>
+  </channel>
+  <channel id="cine.en.espanol">
+    <display-name>Cine en Español</display-name>
+  </channel>
+  <channel id="cine.estrella">
+    <display-name>Cine Estrella</display-name>
+  </channel>
+  <channel id="cine.picante">
+    <display-name>Cine Picante</display-name>
+  </channel>
+  <channel id="cnn.en.espanol">
+    <display-name>CNN en Español</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/cnn-en-espanol-lam.png" />
+  </channel>
+  <channel id="combatv">
+    <display-name>CombaTV</display-name>
+  </channel>
+  <channel id="conecta.tv">
+    <display-name>Conecta TV</display-name>
+  </channel>
+  <channel id="dw.news">
+    <display-name>DW News</display-name>
+  </channel>
+  <channel id="estrella.tv.news">
+    <display-name>Estrella TV News</display-name>
+  </channel>
+  <channel id="fuerza.informativa.azteca">
+    <display-name>Fuerza Informativa Azteca</display-name>
+  </channel>
+  <channel id="itv.deportes">
+    <display-name>ITV Deportes</display-name>
+  </channel>
+  <channel id="las.estrellas">
+    <display-name>Las Estrellas</display-name>
+    <icon src="https://i.imgur.com/g5ShxZ7.png" />
+  </channel>
+  <channel id="los.pitufos">
+    <display-name>Los Pitufos</display-name>
+  </channel>
+  <channel id="lucha.plus">
+    <display-name>Lucha Plus</display-name>
+  </channel>
+  <channel id="masterchef">
+    <display-name>Masterchef</display-name>
+  </channel>
+  <channel id="milenio.noticias">
+    <display-name>Milenio Noticias</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/milenio_tv-mediano.png" />
+  </channel>
+  <channel id="mvs.tv">
+    <display-name>MVS TV</display-name>
+    <icon src="https://i.imgur.com/TcB37yV.png" />
+  </channel>
+  <channel id="pelimex">
+    <display-name>PeliMex</display-name>
+  </channel>
+  <channel id="popcorn.central">
+    <display-name>PopCorn Central</display-name>
+  </channel>
+  <channel id="runtime.accion">
+    <display-name>Runtime Acción</display-name>
+  </channel>
+  <channel id="runtime.comedia">
+    <display-name>Runtime Comedia</display-name>
+  </channel>
+  <channel id="runtime.crimen">
+    <display-name>Runtime Crimen</display-name>
+  </channel>
+  <channel id="runtime.espanto">
+    <display-name>Runtime Espanto</display-name>
+  </channel>
+  <channel id="runtime.familia">
+    <display-name>Runtime Familia</display-name>
+  </channel>
+  <channel id="runtime.romance">
+    <display-name>Runtime Romance</display-name>
+  </channel>
+  <channel id="sipse.tvcun.8.1">
+    <display-name>SIPSE TVCUN 8.1</display-name>
+  </channel>
+  <channel id="sizart.canal.24">
+    <display-name>SIZART Canal 24</display-name>
+  </channel>
+  <channel id="super.channel.12">
+    <display-name>Super Channel 12</display-name>
+  </channel>
+  <channel id="survivor">
+    <display-name>Survivor</display-name>
+  </channel>
+  <channel id="tastemade">
+    <display-name>Tastemade</display-name>
+  </channel>
+  <channel id="tele.saltillo">
+    <display-name>Tele Saltillo</display-name>
+  </channel>
+  <channel id="tele.yucatan">
+    <display-name>Tele Yucatán</display-name>
+  </channel>
+  <channel id="teleformula">
+    <display-name>Teleformula</display-name>
+  </channel>
+  <channel id="teleritmo">
+    <display-name>Teleritmo</display-name>
+  </channel>
+  <channel id="the.pet.collective.international">
+    <display-name>The Pet Collective International</display-name>
+  </channel>
+  <channel id="tlaxcala.television">
+    <display-name>Tlaxcala Televisión</display-name>
+  </channel>
+  <channel id="trace.latina">
+    <display-name>Trace Latina</display-name>
+  </channel>
+  <channel id="trace.urban">
+    <display-name>Trace Urban</display-name>
+  </channel>
+  <channel id="trc.television">
+    <display-name>TRC Televisión</display-name>
+  </channel>
+  <channel id="turistik.tv">
+    <display-name>Turistik TV</display-name>
+  </channel>
+  <channel id="tv.buap">
+    <display-name>TV BUAP</display-name>
+  </channel>
+  <channel id="tv.cuatro.4.1">
+    <display-name>TV Cuatro 4.1</display-name>
+  </channel>
+  <channel id="tv.cuatro.4.2">
+    <display-name>TV Cuatro 4.2</display-name>
+  </channel>
+  <channel id="tv.cuatro.4.3.1080p">
+    <display-name>TV Cuatro 4.3 (1080p)</display-name>
+  </channel>
+  <channel id="tv.cuatro.4.4">
+    <display-name>TV Cuatro 4.4</display-name>
+  </channel>
+  <channel id="tv.lobo.durango">
+    <display-name>TV Lobo Durango</display-name>
+  </channel>
+  <channel id="tv.mar.la.paz">
+    <display-name>TV Mar La Paz</display-name>
+  </channel>
+  <channel id="tv.mar.puerto.vallarta">
+    <display-name>TV Mar Puerto Vallarta</display-name>
+  </channel>
+  <channel id="tv.migrante">
+    <display-name>TV Migrante</display-name>
+  </channel>
+  <channel id="tv.nuevo.leon.canal.28">
+    <display-name>TV Nuevo León Canal 28</display-name>
+  </channel>
+  <channel id="tv.ujat">
+    <display-name>TV UJAT</display-name>
+  </channel>
+  <channel id="tvmas">
+    <display-name>TVMÁS</display-name>
+  </channel>
+  <channel id="tvp.culiacan">
+    <display-name>TVP Culiacán</display-name>
+  </channel>
+  <channel id="tvp.los.mochis">
+    <display-name>TVP Los Mochis</display-name>
+  </channel>
+  <channel id="tvp.mazatlan">
+    <display-name>TVP Mazatlán</display-name>
+  </channel>
+  <channel id="tvp.obregon">
+    <display-name>TVP Obregón</display-name>
+  </channel>
+  <channel id="ultra.tv.puebla">
+    <display-name>Ultra TV Puebla</display-name>
+  </channel>
+  <channel id="umtv">
+    <display-name>UMTV</display-name>
+  </channel>
+  <channel id="vb.media.tv">
+    <display-name>VB Media TV</display-name>
+  </channel>
+  <channel id="vision.television">
+    <display-name>Visión Televisión</display-name>
+  </channel>
+  <channel id="cartoonito">
+    <display-name>Cartoonito</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/cartoonito-lam.png" />
+  </channel>
+  <channel id="bandamax">
+    <display-name>BANDAMAX</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/bandamax-lam.png" />
+  </channel>
+  <channel id="videorola">
+    <display-name>VIDEOROLA</display-name>
+  </channel>
+  <channel id="cine.canal">
+    <display-name>CINE CANAL</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/cine-canal-lam.png" />
+  </channel>
+  <channel id="star.channel">
+    <display-name>STAR CHANNEL</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/star-channel-lam.png" />
+  </channel>
+  <channel id="hbo.family">
+    <display-name>HBO FAMILY</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/hbo-family-lam.png" />
+  </channel>
+  <channel id="hbo.plus">
+    <display-name>HBO PLUS</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/hbo-plus-lam.png" />
+  </channel>
+  <channel id="hbo">
+    <display-name>HBO</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/hbo-lam.png" />
+  </channel>
+  <channel id="hbo2">
+    <display-name>HBO2</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/hbo-2-lam.png" />
+  </channel>
+  <channel id="golden">
+    <display-name>GOLDEN</display-name>
+  </channel>
+  <channel id="golden.premier">
+    <display-name>GOLDEN PREMIER</display-name>
+  </channel>
+  <channel id="tooncast">
+    <display-name>TOONCAST</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/tooncast-lam.png" />
+  </channel>
+  <channel id="telemundo">
+    <display-name>TELEMUNDO</display-name>
+  </channel>
+  <channel id="fx">
+    <display-name>FX</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/fx-lam.png" />
+  </channel>
+  <channel id="warner">
+    <display-name>WARNER</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/warner-channel-lam.png" />
+  </channel>
+  <channel id="espn.1">
+    <display-name>ESPN 1</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/espn-lam.png" />
+  </channel>
+  <channel id="espn.2">
+    <display-name>ESPN 2</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/espn-2-lam.png" />
+  </channel>
+  <channel id="espn.3">
+    <display-name>ESPN 3</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/espn-3-lam.png" />
+  </channel>
+  <channel id="distrito.comedia">
+    <display-name>DISTRITO COMEDIA</display-name>
+  </channel>
+  <channel id="tnt">
+    <display-name>TNT</display-name>
+  </channel>
+  <channel id="bitme">
+    <display-name>BITME</display-name>
+  </channel>
+  <channel id="dreams.works">
+    <display-name>DREAMS WORKS</display-name>
+    <icon src="https://www.tvlogo.org/world-latin-america/dreamworks-channel-lam.png" />
+  </channel>
+  <programme start="20261218000000 -0600" stop="20261218003000 -0600" channel="las.estrellas">
+    <title lang="es">Iglesia universal del Reino de Dios - Oración fuerte al Espíritu Santo</title>
+  </programme>
+  <programme start="20261218003000 -0600" stop="20261218010000 -0600" channel="las.estrellas">
+    <title lang="es">Iglesia universal del Reino de Dios - Oración fuerte al Espíritu Santo</title>
+  </programme>
+  <programme start="20261218010000 -0600" stop="20261218013000 -0600" channel="las.estrellas">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218013000 -0600" stop="20261218020000 -0600" channel="las.estrellas">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218020000 -0600" stop="20261218023000 -0600" channel="las.estrellas">
+    <title lang="es">CV directo</title>
+  </programme>
+  <programme start="20261218023000 -0600" stop="20261218030000 -0600" channel="las.estrellas">
+    <title lang="es">CV directo</title>
+  </programme>
+  <programme start="20261218030000 -0600" stop="20261218033000 -0600" channel="las.estrellas">
+    <title lang="es">CV directo</title>
+  </programme>
+  <programme start="20261218033000 -0600" stop="20261218040000 -0600" channel="las.estrellas">
+    <title lang="es">Crónicas</title>
+  </programme>
+  <programme start="20261218040000 -0600" stop="20261218043000 -0600" channel="las.estrellas">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218043000 -0600" stop="20261218050000 -0600" channel="las.estrellas">
+    <title lang="es">Especial de RTC</title>
+  </programme>
+  <programme start="20261218050000 -0600" stop="20261218053000 -0600" channel="las.estrellas">
+    <title lang="es">CV directo</title>
+  </programme>
+  <programme start="20261218053000 -0600" stop="20261218060000 -0600" channel="las.estrellas">
+    <title lang="es">Farmacias similares</title>
+  </programme>
+  <programme start="20261218060000 -0600" stop="20261218070000 -0600" channel="las.estrellas">
+    <title lang="es">Las noticias</title>
+  </programme>
+  <programme start="20261218070000 -0600" stop="20261218080000 -0600" channel="las.estrellas">
+    <title lang="es">Despierta</title>
+  </programme>
+  <programme start="20261218080000 -0600" stop="20261218090000 -0600" channel="las.estrellas">
+    <title lang="es">Despierta</title>
+  </programme>
+  <programme start="20261218090000 -0600" stop="20261218120000 -0600" channel="las.estrellas">
+    <title lang="es">Hoy</title>
+  </programme>
+  <programme start="20261218120000 -0600" stop="20261218133000 -0600" channel="las.estrellas">
+    <title lang="es">¡Cuéntamelo ya!</title>
+  </programme>
+  <programme start="20261218133000 -0600" stop="20261218143000 -0600" channel="las.estrellas">
+    <title lang="es">El Chavo</title>
+  </programme>
+  <programme start="20261218143000 -0600" stop="20261218163000 -0600" channel="las.estrellas">
+    <title lang="es">Contrato de corazones, tú y yo</title>
+  </programme>
+  <programme start="20261218163000 -0600" stop="20261218183000 -0600" channel="las.estrellas">
+    <title lang="es">Mi corazón es tuyo</title>
+  </programme>
+  <programme start="20261218183000 -0600" stop="20261218193000 -0600" channel="las.estrellas">
+    <title lang="es">Infinito amor</title>
+  </programme>
+  <programme start="20261218193000 -0600" stop="20261218203000 -0600" channel="las.estrellas">
+    <title lang="es">La rosa de Guadalupe</title>
+  </programme>
+  <programme start="20261218203000 -0600" stop="20261218213000 -0600" channel="las.estrellas">
+    <title lang="es">Sabor a ti, entre historias y secretos</title>
+  </programme>
+  <programme start="20261218213000 -0600" stop="20261218223000 -0600" channel="las.estrellas">
+    <title lang="es">Tierra de amor y coraje</title>
+  </programme>
+  <programme start="20261218223000 -0600" stop="20261218230000 -0600" channel="las.estrellas">
+    <title lang="es">En punto con Enrique Acevedo</title>
+  </programme>
+  <programme start="20261218230000 -0600" stop="20261219000000 -0600" channel="las.estrellas">
+    <title lang="es">Cuando el mal se disfraza</title>
+  </programme>
+  <programme start="20261218000000 -0600" stop="20261218010000 -0600" channel="canal.5">
+    <title lang="es">México Nuevo Siglo</title>
+  </programme>
+  <programme start="20261218010000 -0600" stop="20261218020000 -0600" channel="canal.5">
+    <title lang="es">Paid Programing</title>
+  </programme>
+  <programme start="20261218020000 -0600" stop="20261218023000 -0600" channel="canal.5">
+    <title lang="es">Crónicas</title>
+  </programme>
+  <programme start="20261218023000 -0600" stop="20261218050000 -0600" channel="canal.5">
+    <title lang="es">Infomerciales</title>
+  </programme>
+  <programme start="20261218050000 -0600" stop="20261218053000 -0600" channel="canal.5">
+    <title lang="es">PJ Masks: Héroes en Pijamas</title>
+  </programme>
+  <programme start="20261218053000 -0600" stop="20261218060000 -0600" channel="canal.5">
+    <title lang="es">Peppa Pig</title>
+  </programme>
+  <programme start="20261218060000 -0600" stop="20261218063000 -0600" channel="canal.5">
+    <title lang="es">Bebés llorones</title>
+  </programme>
+  <programme start="20261218063000 -0600" stop="20261218070000 -0600" channel="canal.5">
+    <title lang="es">Bely y Beto</title>
+  </programme>
+  <programme start="20261218070000 -0600" stop="20261218073000 -0600" channel="canal.5">
+    <title lang="es">El reino de las rimas</title>
+  </programme>
+  <programme start="20261218073000 -0600" stop="20261218080000 -0600" channel="canal.5">
+    <title lang="es">Masha y el Oso</title>
+  </programme>
+  <programme start="20261218080000 -0600" stop="20261218090000 -0600" channel="canal.5">
+    <title lang="es">Los Pitufos</title>
+  </programme>
+  <programme start="20261218090000 -0600" stop="20261218103000 -0600" channel="canal.5">
+    <title lang="es">Las aventuras del Gato</title>
+  </programme>
+  <programme start="20261218103000 -0600" stop="20261218120000 -0600" channel="canal.5">
+    <title lang="es">The Loud House</title>
+  </programme>
+  <programme start="20261218120000 -0600" stop="20261218133000 -0600" channel="canal.5">
+    <title lang="es">Miraculous Ladybug</title>
+  </programme>
+  <programme start="20261218133000 -0600" stop="20261218143000 -0600" channel="canal.5">
+    <title lang="es">Bob Esponja</title>
+  </programme>
+  <programme start="20261218143000 -0600" stop="20261218165000 -0600" channel="canal.5">
+    <title lang="es">Un detective en el kinder</title>
+  </programme>
+  <programme start="20261218165000 -0600" stop="20261218185000 -0600" channel="canal.5">
+    <title lang="es">Me caigo de risa</title>
+  </programme>
+  <programme start="20261218185000 -0600" stop="20261218210000 -0600" channel="canal.5">
+    <title lang="es">Monterrey vs. América</title>
+  </programme>
+  <programme start="20261218210000 -0600" stop="20261218230000 -0600" channel="canal.5">
+    <title lang="es">Bromas Que Matan</title>
+  </programme>
+  <programme start="20261218230000 -0600" stop="20261219000000 -0600" channel="canal.5">
+    <title lang="es">Infomerciales</title>
+  </programme>
+  <programme start="20261218000000 -0600" stop="20261218003000 -0600" channel="azteca.uno">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218003000 -0600" stop="20261218010000 -0600" channel="azteca.uno">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218010000 -0600" stop="20261218013000 -0600" channel="azteca.uno">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218013000 -0600" stop="20261218020000 -0600" channel="azteca.uno">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218020000 -0600" stop="20261218023000 -0600" channel="azteca.uno">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218023000 -0600" stop="20261218030000 -0600" channel="azteca.uno">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218030000 -0600" stop="20261218031500 -0600" channel="azteca.uno">
+    <title lang="es">Barras de ajuste</title>
+  </programme>
+  <programme start="20261218031500 -0600" stop="20261218033000 -0600" channel="azteca.uno">
+    <title lang="es">RTC</title>
+  </programme>
+  <programme start="20261218033000 -0600" stop="20261218040000 -0600" channel="azteca.uno">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218040000 -0600" stop="20261218050000 -0600" channel="azteca.uno">
+    <title lang="es">Farmacias Similares</title>
+  </programme>
+  <programme start="20261218050000 -0600" stop="20261218060000 -0600" channel="azteca.uno">
+    <title lang="es">Hechos Contigo</title>
+  </programme>
+  <programme start="20261218060000 -0600" stop="20261218080000 -0600" channel="azteca.uno">
+    <title lang="es">Hechos AM</title>
+  </programme>
+  <programme start="20261218080000 -0600" stop="20261218100000 -0600" channel="azteca.uno">
+    <title lang="es">Venga la alegría</title>
+  </programme>
+  <programme start="20261218100000 -0600" stop="20261218120000 -0600" channel="azteca.uno">
+    <title lang="es">Venga la alegría</title>
+  </programme>
+  <programme start="20261218120000 -0600" stop="20261218130000 -0600" channel="azteca.uno">
+    <title lang="es">Ventaneando</title>
+  </programme>
+  <programme start="20261218130000 -0600" stop="20261218140000 -0600" channel="azteca.uno">
+    <title lang="es">Hechos meridiano</title>
+  </programme>
+  <programme start="20261218140000 -0600" stop="20261218153000 -0600" channel="azteca.uno">
+    <title lang="es">Al Extremo</title>
+  </programme>
+  <programme s
