@@ -8,6 +8,14 @@
     <display-name>ADN 40</display-name>
     <icon src="https://tvlogo.org/mexico/adn40-mx.png" />
   </channel>
+  <channel id="ADNNoticias.mx">
+    <display-name>ADN Noticias</display-name>
+    <icon src="https://pbs.twimg.com/profile_images/1968512728059850752/KUWD445m_200x200.jpg" />
+  </channel>
+  <channel id="CanalOnce.mx">
+    <display-name>Canal Once</display-name>
+    <icon src="https://graph.facebook.com/CANALONCETV/picture?width=200&amp;height=200" />
+  </channel>
   <channel id="aym.sports">
     <display-name>AYM Sports</display-name>
     <icon src="https://tvlogo.org/mexico/adrenalina-sports-network-mx.png" />
@@ -376,6 +384,60 @@
     <display-name>DREAMS WORKS</display-name>
     <icon src="https://www.tvlogo.org/world-latin-america/dreamworks-channel-lam.png" />
   </channel>
+  <channel id="BobEsponjaPantalonesCuadrados.us@LatAm">
+    <display-name>Bob Esponja Pantalones Cuadrados (720p)</display-name>
+    <icon src="https://images.pluto.tv/channels/6254598f5083f800076d8563/colorLogoPNG_1781042617821.png" />
+  </channel>
+  <channel id="ElChavoTV.mx@HD">
+    <display-name>El Chavo TV (720p)</display-name>
+    <icon src="https://gia.tv/streams/pptv/211465.png" />
+  </channel>
+  <channel id="HeyArnold.us@LatAm">
+    <display-name>Hey Arnold!</display-name>
+    <icon src="https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png" />
+  </channel>
+  <channel id="NickelodeonClasico.us@LatAm">
+    <display-name>Nickelodeon Clasico (720p)</display-name>
+    <icon src="https://images.pluto.tv/channels/5ddd7c348520b40009c347e2/colorLogoPNG_1750157294622.png" />
+  </channel>
+  <channel id="NickelodeonTeen.us@LatAm">
+    <display-name>Nickelodeon Teen LatAm (720p)</display-name>
+    <icon src="https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png" />
+  </channel>
+  <channel id="NickelodeonToons.us@LatAm">
+    <display-name>Nickelodeon Toons LatAm (720p)</display-name>
+    <icon src="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png" />
+  </channel>
+  <channel id="PlutoTVJunior.us@LatAm">
+    <display-name>Pluto TV Junior LatAm</display-name>
+    <icon src="https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png" />
+  </channel>
+  <channel id="PlutoTVKids.us@LatAm">
+    <display-name>Pluto TV Kids LatAm</display-name>
+    <icon src="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png" />
+  </channel>
+  <channel id="PlutoTVKidsClassics.de@ES">
+    <display-name>Pluto TV Kids Classics (720p)</display-name>
+    <icon src="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png" />
+  </channel>
+  <channel id="PlutoTVTeen.de@ES">
+    <display-name>Pluto TV Teen (720p)</display-name>
+    <icon src="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" />
+  </channel>
+  <channel id="iCarly.us@LatAm">
+    <display-name>iCarly LatAm</display-name>
+    <icon src="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" />
+  </channel>
+  <channel id="ComedyCentralSouthPark.us@LatAm">
+    <display-name>Comedy Central South Park LatAm</display-name>
+    <icon src="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png" />
+  </channel>
+  <programme start="20261219110000 -0600" stop="20261219120000 -0600" channel="accion.mexicana">
+    <title lang="es">Películas Mexicanas</title>
+  </programme>
+  <programme start="20261219120000 -0600" stop="20261219130000 -0600" channel="accion.mexicana">
+    <title lang="es">Películas Mexicanas</title>
+  </programme>
   <programme start="20261219010000 -0600" stop="20261219050000 -0600" channel="azteca.7">
     <title lang="es">Inova</title>
   </programme>
@@ -604,47 +666,14 @@
   <programme start="20261219000000 -0600" stop="20261219050000 -0600" channel="los.pitufos">
     <title lang="es">Los Pitufos</title>
   </programme>
-  <programme start="20261219000000 -0600" stop="20261219050000 -0600" channel="los.pitufos">
-    <title lang="es">Los Pitufos</title>
-  </programme>
-  <programme start="20261219000000 -0600" stop="20261219050000 -0600" channel="los.pitufos">
-    <title lang="es">Los Pitufos</title>
-  </programme>
   <programme start="20261219010000 -0600" stop="20261219050000 -0600" channel="los.pitufos">
     <title lang="es">Los Pitufos</title>
   </programme>
   <programme start="20261219050000 -0600" stop="20261219051500 -0600" channel="los.pitufos">
     <title lang="es">Barras de ajuste</title>
   </programme>
-  <programme start="20261219050000 -0600" stop="20261219051500 -0600" channel="los.pitufos">
-    <title lang="es">Barras de ajuste</title>
-  </programme>
-  <programme start="20261219050000 -0600" stop="20261219051500 -0600" channel="los.pitufos">
-    <title lang="es">Barras de ajuste</title>
-  </programme>
-  <programme start="20261219050000 -0600" stop="20261219051500 -0600" channel="los.pitufos">
-    <title lang="es">Barras de ajuste</title>
-  </programme>
   <programme start="20261219051500 -0600" stop="20261219053000 -0600" channel="los.pitufos">
     <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261219051500 -0600" stop="20261219053000 -0600" channel="los.pitufos">
-    <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261219051500 -0600" stop="20261219053000 -0600" channel="los.pitufos">
-    <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261219051500 -0600" stop="20261219053000 -0600" channel="los.pitufos">
-    <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261219053000 -0600" stop="20261219233000 -0600" channel="los.pitufos">
-    <title lang="es">Los Pitufos</title>
-  </programme>
-  <programme start="20261219053000 -0600" stop="20261219233000 -0600" channel="los.pitufos">
-    <title lang="es">Los Pitufos</title>
-  </programme>
-  <programme start="20261219053000 -0600" stop="20261219233000 -0600" channel="los.pitufos">
-    <title lang="es">Los Pitufos</title>
   </programme>
   <programme start="20261219053000 -0600" stop="20261219233000 -0600" channel="los.pitufos">
     <title lang="es">Los Pitufos</title>
@@ -676,34 +705,16 @@
   <programme start="20261219055900 -0600" stop="20261219062900 -0600" channel="tooncast">
     <title lang="es">Hi Hi Puffy AmiYumi</title>
   </programme>
-  <programme start="20261219055900 -0600" stop="20261219063500 -0600" channel="tooncast">
-    <title lang="es">Hi Hi Puffy AmiYumi</title>
-  </programme>
-  <programme start="20261219055900 -0600" stop="20261219063500 -0600" channel="tooncast">
-    <title lang="es">Hi Hi Puffy AmiYumi</title>
-  </programme>
-  <programme start="20261219063500 -0600" stop="20261219065900 -0600" channel="tooncast">
-    <title lang="es">Mike, Lu y Og</title>
-  </programme>
   <programme start="20261219063500 -0600" stop="20261219065900 -0600" channel="tooncast">
     <title lang="es">Mike, Lu y Og</title>
   </programme>
   <programme start="20261219065900 -0600" stop="20261219073400 -0600" channel="tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-  </programme>
-  <programme start="20261219065900 -0600" stop="20261219073400 -0600" channel="tooncast">
-    <title lang="es">Sheep en la gran ciudad</title>
-  </programme>
-  <programme start="20261219073400 -0600" stop="20261219075900 -0600" channel="tooncast">
-    <title lang="es">Escuadrón del tiempo</title>
   </programme>
   <programme start="20261219073400 -0600" stop="20261219075900 -0600" channel="tooncast">
     <title lang="es">Escuadrón del tiempo</title>
   </programme>
   <programme start="20261219075900 -0600" stop="20261219085000 -0600" channel="tooncast">
-    <title lang="es">Las maravillosas desventuras de Flapjack</title>
-  </programme>
-  <programme start="20261219075900 -0600" stop="20261219083200 -0600" channel="tooncast">
     <title lang="es">Las maravillosas desventuras de Flapjack</title>
   </programme>
   <programme start="20261219083200 -0600" stop="20261219093500 -0600" channel="tooncast">
