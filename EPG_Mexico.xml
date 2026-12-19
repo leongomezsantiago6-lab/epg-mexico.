@@ -438,6 +438,183 @@
   <programme start="20261219120000 -0600" stop="20261219130000 -0600" channel="accion.mexicana">
     <title lang="es">Películas Mexicanas</title>
   </programme>
+  <programme start="20261219130000 -0600" stop="20261219233000 -0600" channel="accion.mexicana">
+    <title lang="es">Películas Mexicanas</title>
+  </programme>
+  <programme start="20261220010000 -0600" stop="20261220233000 -0600" channel="accion.mexicana">
+    <title lang="es">Películas Mexicanas</title>
+  </programme>
+  <programme start="20261221010000 -0600" stop="20261221233000 -0600" channel="accion.mexicana">
+    <title lang="es">Películas Mexicanas</title>
+  </programme>
+  <programme start="20261219120000 -0600" stop="20261219130000 -0600" channel="adn.40">
+    <title lang="es">Juguetón, un regalo... una sonrisa</title>
+  </programme>
+  <programme start="20261219130000 -0600" stop="20261219140000 -0600" channel="adn.40">
+    <title lang="es">Extra noticias</title>
+  </programme>
+  <programme start="20261219140000 -0600" stop="20261219150000 -0600" channel="adn.40">
+    <title lang="es">Es tendencia con Max Espejel</title>
+  </programme>
+  <programme start="20261219150000 -0600" stop="20261219160000 -0600" channel="adn.40">
+    <title lang="es">ADN Noticias con Tania Gómez</title>
+  </programme>
+  <programme start="20261219160000 -0600" stop="20261219170000 -0600" channel="adn.40">
+    <title lang="es">ADN Noticias con Max Espejel</title>
+  </programme>
+  <programme start="20261219170000 -0600" stop="20261219173000 -0600" channel="adn.40">
+    <title lang="es">Somos grandes</title>
+  </programme>
+  <programme start="20261219173000 -0600" stop="20261219180000 -0600" channel="adn.40">
+    <title lang="es">Sin bajar la guardia</title>
+  </programme>
+  <programme start="20261219180000 -0600" stop="20261219190000 -0600" channel="adn.40">
+    <title lang="es">Extra noticias</title>
+  </programme>
+  <programme start="20261219190000 -0600" stop="20261219200000 -0600" channel="adn.40">
+    <title lang="es">Ciudad desnuda con Tania Gómez</title>
+  </programme>
+  <programme start="20261219200000 -0600" stop="20261219210000 -0600" channel="adn.40">
+    <title lang="es">Es noticia con Brenda Peña</title>
+  </programme>
+  <programme start="20261219210000 -0600" stop="20261219220000 -0600" channel="adn.40">
+    <title lang="es">ADN deportes</title>
+  </programme>
+  <programme start="20261219220000 -0600" stop="20261219221500 -0600" channel="adn.40">
+    <title lang="es">La entrevista con Sarmiento</title>
+  </programme>
+  <programme start="20261219221500 -0600" stop="20261219224500 -0600" channel="adn.40">
+    <title lang="es">Su voz, su tiempo</title>
+  </programme>
+  <programme start="20261219224500 -0600" stop="20261219230000 -0600" channel="adn.40">
+    <title lang="es">Ciudad</title>
+  </programme>
+  <programme start="20261219230000 -0600" stop="20261220000000 -0600" channel="adn.40">
+    <title lang="es">Es noticia con Brenda Peña</title>
+  </programme>
+  <programme start="20261220000000 -0600" stop="20261220000200 -0600" channel="adn.40">
+    <title lang="es">Himno nacional</title>
+  </programme>
+  <programme start="20261220000200 -0600" stop="20261220003000 -0600" channel="adn.40">
+    <title lang="es">Primer círculo</title>
+  </programme>
+  <programme start="20261220003000 -0600" stop="20261220004500 -0600" channel="adn.40">
+    <title lang="es">La billetera</title>
+  </programme>
+  <programme start="20261220004500 -0600" stop="20261220010000 -0600" channel="adn.40">
+    <title lang="es">Índice económico</title>
+  </programme>
+  <programme start="20261220010000 -0600" stop="20261220035800 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261220035800 -0600" stop="20261220040200 -0600" channel="adn.40">
+    <title lang="es">Barras de ajuste</title>
+  </programme>
+  <programme start="20261220040200 -0600" stop="20261220043000 -0600" channel="adn.40">
+    <title lang="es">RTC</title>
+  </programme>
+  <programme start="20261220043000 -0600" stop="20261220060000 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220060200 -0600" channel="adn.40">
+    <title lang="es">Himno nacional</title>
+  </programme>
+  <programme start="20261220060200 -0600" stop="20261220070000 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261220070000 -0600" stop="20261220080000 -0600" channel="adn.40">
+    <title lang="es">Es noticia con Brenda Peña</title>
+  </programme>
+  <programme start="20261220080000 -0600" stop="20261220090000 -0600" channel="adn.40">
+    <title lang="es">Hechos domingo</title>
+  </programme>
+  <programme start="20261220090000 -0600" stop="20261220100000 -0600" channel="adn.40">
+    <title lang="es">ADN Noticias con Óscar Hernández</title>
+  </programme>
+  <programme start="20261220100000 -0600" stop="20261220120000 -0600" channel="adn.40">
+    <title lang="es">Esta mañana contigo con Brenda Peña</title>
+  </programme>
+  <programme start="20261220120000 -0600" stop="20261220130000 -0600" channel="adn.40">
+    <title lang="es">ADN Noticias con Max Espejel</title>
+  </programme>
+  <programme start="20261220130000 -0600" stop="20261220140000 -0600" channel="adn.40">
+    <title lang="es">Domingo ADN con Tania Gómez</title>
+  </programme>
+  <programme start="20261220140000 -0600" stop="20261220150000 -0600" channel="adn.40">
+    <title lang="es">Es tendencia con Max Espejel</title>
+  </programme>
+  <programme start="20261220150000 -0600" stop="20261220160000 -0600" channel="adn.40">
+    <title lang="es">El foco</title>
+  </programme>
+  <programme start="20261220160000 -0600" stop="20261220163000 -0600" channel="adn.40">
+    <title lang="es">ADN de la historia</title>
+  </programme>
+  <programme start="20261220163000 -0600" stop="20261220170000 -0600" channel="adn.40">
+    <title lang="es">La otra aventura</title>
+  </programme>
+  <programme start="20261220170000 -0600" stop="20261220180000 -0600" channel="adn.40">
+    <title lang="es">ADN Noticias con Tania Gómez</title>
+  </programme>
+  <programme start="20261220180000 -0600" stop="20261220190000 -0600" channel="adn.40">
+    <title lang="es">ADN Noticias con Max Espejel</title>
+  </programme>
+  <programme start="20261220190000 -0600" stop="20261220200000 -0600" channel="adn.40">
+    <title lang="es">Ciudad desnuda con Tania Gómez</title>
+  </programme>
+  <programme start="20261220200000 -0600" stop="20261220210000 -0600" channel="adn.40">
+    <title lang="es">Es noticia con Brenda Peña</title>
+  </programme>
+  <programme start="20261220210000 -0600" stop="20261220220000 -0600" channel="adn.40">
+    <title lang="es">Sala de guerra</title>
+  </programme>
+  <programme start="20261220220000 -0600" stop="20261220223000 -0600" channel="adn.40">
+    <title lang="es">Marcaje personal</title>
+  </programme>
+  <programme start="20261220223000 -0600" stop="20261220233000 -0600" channel="adn.40">
+    <title lang="es">Es noticia con Brenda Peña</title>
+  </programme>
+  <programme start="20261220233000 -0600" stop="20261221000000 -0600" channel="adn.40">
+    <title lang="es">Marcaje personal</title>
+  </programme>
+  <programme start="20261221000000 -0600" stop="20261221000200 -0600" channel="adn.40">
+    <title lang="es">Himno nacional</title>
+  </programme>
+  <programme start="20261221000200 -0600" stop="20261221003000 -0600" channel="adn.40">
+    <title lang="es">Desde las cámaras</title>
+  </programme>
+  <programme start="20261221003000 -0600" stop="20261221035800 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261221035800 -0600" stop="20261221040200 -0600" channel="adn.40">
+    <title lang="es">Barras de ajuste</title>
+  </programme>
+  <programme start="20261221040200 -0600" stop="20261221043000 -0600" channel="adn.40">
+    <title lang="es">RTC</title>
+  </programme>
+  <programme start="20261221043000 -0600" stop="20261221050000 -0600" channel="adn.40">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261221050000 -0600" stop="20261221053000 -0600" channel="adn.40">
+    <title lang="es">Noticias para despertar con Andreina Andrade</title>
+  </programme>
+  <programme start="20261219060000 -0600" stop="20261219233000 -0600" channel="ADNNoticias.mx">
+    <title lang="es">Adn Noticias</title>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220233000 -0600" channel="ADNNoticias.mx">
+    <title lang="es">Adn Noticias</title>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221233000 -0600" channel="ADNNoticias.mx">
+    <title lang="es">Adn Noticias</title>
+  </programme>
+  <programme start="20261219060000 -0600" stop="20261219233000 -0600" channel="aym.sports">
+    <title lang="es">Sports</title>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220233000 -0600" channel="aym.sports">
+    <title lang="es">Sports</title>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221233000 -0600" channel="aym.sports">
+    <title lang="es">Sports</title>
+  </programme>
   <programme start="20261219010000 -0600" stop="20261219050000 -0600" channel="azteca.7">
     <title lang="es">Inova</title>
   </programme>
@@ -495,6 +672,482 @@
   <programme start="20261220053000 -0600" stop="20261220060000 -0600" channel="azteca.7">
     <title lang="es">Inova</title>
   </programme>
+  <programme start="20261219000000 -0600" stop="20261219010000 -0600" channel="azteca.clic">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219010000 -0600" stop="20261219020000 -0600" channel="azteca.clic">
+    <title lang="es">Lo Mejor de la Semana</title>
+    <desc lang="es">Resumen con los episodios clave. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219020000 -0600" stop="20261219040000 -0600" channel="azteca.clic">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219040000 -0600" stop="20261219050000 -0600" channel="azteca.clic">
+    <title lang="es">Lo Mejor de la Semana</title>
+    <desc lang="es">Resumen con los episodios clave. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219050000 -0600" stop="20261219063000 -0600" channel="azteca.clic">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219063000 -0600" stop="20261219073000 -0600" channel="azteca.clic">
+    <title lang="es">Noche de Drama</title>
+    <desc lang="es">Intrigas y giros inesperados al anochecer. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219073000 -0600" stop="20261219093000 -0600" channel="azteca.clic">
+    <title lang="es">Drama en Familia</title>
+    <desc lang="es">Conflictos cotidianos y grandes revelaciones. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219093000 -0600" stop="20261219100000 -0600" channel="azteca.clic">
+    <title lang="es">Noche de Drama</title>
+    <desc lang="es">Intrigas y giros inesperados al anochecer. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219100000 -0600" stop="20261219113000 -0600" channel="azteca.clic">
+    <title lang="es">Capítulo de Estreno</title>
+    <desc lang="es">Una historia de amor, intriga y secretos familiares. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219113000 -0600" stop="20261219130000 -0600" channel="azteca.clic">
+    <title lang="es">Lo Mejor de la Semana</title>
+    <desc lang="es">Resumen con los episodios clave. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219130000 -0600" stop="20261219143000 -0600" channel="azteca.clic">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219143000 -0600" stop="20261219153000 -0600" channel="azteca.clic">
+    <title lang="es">Lo Mejor de la Semana</title>
+    <desc lang="es">Resumen con los episodios clave. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219153000 -0600" stop="20261219163000 -0600" channel="azteca.clic">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219163000 -0600" stop="20261219183000 -0600" channel="azteca.clic">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219183000 -0600" stop="20261219200000 -0600" channel="azteca.clic">
+    <title lang="es">Drama en Familia</title>
+    <desc lang="es">Conflictos cotidianos y grandes revelaciones. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219200000 -0600" stop="20261219220000 -0600" channel="azteca.clic">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219220000 -0600" stop="20261219233000 -0600" channel="azteca.clic">
+    <title lang="es">Drama en Familia</title>
+    <desc lang="es">Conflictos cotidianos y grandes revelaciones. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219233000 -0600" stop="20261220000000 -0600" channel="azteca.clic">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220000000 -0600" stop="20261220010000 -0600" channel="azteca.clic">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220010000 -0600" stop="20261220023000 -0600" channel="azteca.clic">
+    <title lang="es">Lo Mejor de la Semana</title>
+    <desc lang="es">Resumen con los episodios clave. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220023000 -0600" stop="20261220043000 -0600" channel="azteca.clic">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220043000 -0600" stop="20261220060000 -0600" channel="azteca.clic">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220070000 -0600" channel="azteca.clic">
+    <title lang="es">Capítulo de Estreno</title>
+    <desc lang="es">Una historia de amor, intriga y secretos familiares. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220070000 -0600" stop="20261220090000 -0600" channel="azteca.clic">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220090000 -0600" stop="20261220100000 -0600" channel="azteca.clic">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220100000 -0600" stop="20261220110000 -0600" channel="azteca.clic">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220110000 -0600" stop="20261220130000 -0600" channel="azteca.clic">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220130000 -0600" stop="20261220133000 -0600" channel="azteca.clic">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220133000 -0600" stop="20261220143000 -0600" channel="azteca.clic">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220143000 -0600" stop="20261220153000 -0600" channel="azteca.clic">
+    <title lang="es">Noche de Drama</title>
+    <desc lang="es">Intrigas y giros inesperados al anochecer. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220153000 -0600" stop="20261220163000 -0600" channel="azteca.clic">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220163000 -0600" stop="20261220170000 -0600" channel="azteca.clic">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220170000 -0600" stop="20261220173000 -0600" channel="azteca.clic">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220173000 -0600" stop="20261220183000 -0600" channel="azteca.clic">
+    <title lang="es">Capítulo de Estreno</title>
+    <desc lang="es">Una historia de amor, intriga y secretos familiares. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220183000 -0600" stop="20261220193000 -0600" channel="azteca.clic">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220193000 -0600" stop="20261220203000 -0600" channel="azteca.clic">
+    <title lang="es">Drama en Familia</title>
+    <desc lang="es">Conflictos cotidianos y grandes revelaciones. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220203000 -0600" stop="20261220210000 -0600" channel="azteca.clic">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220210000 -0600" stop="20261220213000 -0600" channel="azteca.clic">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220213000 -0600" stop="20261220233000 -0600" channel="azteca.clic">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220233000 -0600" stop="20261221000000 -0600" channel="azteca.clic">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221000000 -0600" stop="20261221010000 -0600" channel="azteca.clic">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221010000 -0600" stop="20261221023000 -0600" channel="azteca.clic">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221023000 -0600" stop="20261221040000 -0600" channel="azteca.clic">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221040000 -0600" stop="20261221050000 -0600" channel="azteca.clic">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221050000 -0600" stop="20261221060000 -0600" channel="azteca.clic">
+    <title lang="es">Noche de Drama</title>
+    <desc lang="es">Intrigas y giros inesperados al anochecer. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221063000 -0600" channel="azteca.clic">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221063000 -0600" stop="20261221070000 -0600" channel="azteca.clic">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221070000 -0600" stop="20261221090000 -0600" channel="azteca.clic">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221090000 -0600" stop="20261221100000 -0600" channel="azteca.clic">
+    <title lang="es">Drama en Familia</title>
+    <desc lang="es">Conflictos cotidianos y grandes revelaciones. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221100000 -0600" stop="20261221113000 -0600" channel="azteca.clic">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221113000 -0600" stop="20261221133000 -0600" channel="azteca.clic">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221133000 -0600" stop="20261221153000 -0600" channel="azteca.clic">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221153000 -0600" stop="20261221163000 -0600" channel="azteca.clic">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221163000 -0600" stop="20261221173000 -0600" channel="azteca.clic">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221173000 -0600" stop="20261221190000 -0600" channel="azteca.clic">
+    <title lang="es">Lo Mejor de la Semana</title>
+    <desc lang="es">Resumen con los episodios clave. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221190000 -0600" stop="20261221200000 -0600" channel="azteca.clic">
+    <title lang="es">Capítulo de Estreno</title>
+    <desc lang="es">Una historia de amor, intriga y secretos familiares. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221200000 -0600" stop="20261221203000 -0600" channel="azteca.clic">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221203000 -0600" stop="20261221220000 -0600" channel="azteca.clic">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221220000 -0600" stop="20261221230000 -0600" channel="azteca.clic">
+    <title lang="es">Lo Mejor de la Semana</title>
+    <desc lang="es">Resumen con los episodios clave. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221230000 -0600" stop="20261222000000 -0600" channel="azteca.clic">
+    <title lang="es">Drama en Familia</title>
+    <desc lang="es">Conflictos cotidianos y grandes revelaciones. (Azteca Clic · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219000000 -0600" stop="20261219020000 -0600" channel="azteca.corazon">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219020000 -0600" stop="20261219033000 -0600" channel="azteca.corazon">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219033000 -0600" stop="20261219040000 -0600" channel="azteca.corazon">
+    <title lang="es">Noche de Drama</title>
+    <desc lang="es">Intrigas y giros inesperados al anochecer. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219040000 -0600" stop="20261219053000 -0600" channel="azteca.corazon">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219053000 -0600" stop="20261219060000 -0600" channel="azteca.corazon">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219060000 -0600" stop="20261219070000 -0600" channel="azteca.corazon">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219070000 -0600" stop="20261219080000 -0600" channel="azteca.corazon">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219080000 -0600" stop="20261219093000 -0600" channel="azteca.corazon">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219093000 -0600" stop="20261219103000 -0600" channel="azteca.corazon">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219103000 -0600" stop="20261219123000 -0600" channel="azteca.corazon">
+    <title lang="es">Capítulo de Estreno</title>
+    <desc lang="es">Una historia de amor, intriga y secretos familiares. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219123000 -0600" stop="20261219130000 -0600" channel="azteca.corazon">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219130000 -0600" stop="20261219140000 -0600" channel="azteca.corazon">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219140000 -0600" stop="20261219150000 -0600" channel="azteca.corazon">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219150000 -0600" stop="20261219160000 -0600" channel="azteca.corazon">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219160000 -0600" stop="20261219163000 -0600" channel="azteca.corazon">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219163000 -0600" stop="20261219170000 -0600" channel="azteca.corazon">
+    <title lang="es">Noche de Drama</title>
+    <desc lang="es">Intrigas y giros inesperados al anochecer. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219170000 -0600" stop="20261219190000 -0600" channel="azteca.corazon">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219190000 -0600" stop="20261219193000 -0600" channel="azteca.corazon">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219193000 -0600" stop="20261219200000 -0600" channel="azteca.corazon">
+    <title lang="es">Drama en Familia</title>
+    <desc lang="es">Conflictos cotidianos y grandes revelaciones. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219200000 -0600" stop="20261219220000 -0600" channel="azteca.corazon">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219220000 -0600" stop="20261219230000 -0600" channel="azteca.corazon">
+    <title lang="es">Drama en Familia</title>
+    <desc lang="es">Conflictos cotidianos y grandes revelaciones. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261219230000 -0600" stop="20261220000000 -0600" channel="azteca.corazon">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220000000 -0600" stop="20261220020000 -0600" channel="azteca.corazon">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220020000 -0600" stop="20261220030000 -0600" channel="azteca.corazon">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220030000 -0600" stop="20261220040000 -0600" channel="azteca.corazon">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220040000 -0600" stop="20261220060000 -0600" channel="azteca.corazon">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220063000 -0600" channel="azteca.corazon">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220063000 -0600" stop="20261220070000 -0600" channel="azteca.corazon">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220070000 -0600" stop="20261220090000 -0600" channel="azteca.corazon">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220090000 -0600" stop="20261220110000 -0600" channel="azteca.corazon">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220110000 -0600" stop="20261220113000 -0600" channel="azteca.corazon">
+    <title lang="es">Capítulo de Estreno</title>
+    <desc lang="es">Una historia de amor, intriga y secretos familiares. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220113000 -0600" stop="20261220133000 -0600" channel="azteca.corazon">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220133000 -0600" stop="20261220143000 -0600" channel="azteca.corazon">
+    <title lang="es">Capítulo de Estreno</title>
+    <desc lang="es">Una historia de amor, intriga y secretos familiares. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220143000 -0600" stop="20261220153000 -0600" channel="azteca.corazon">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220153000 -0600" stop="20261220173000 -0600" channel="azteca.corazon">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220173000 -0600" stop="20261220193000 -0600" channel="azteca.corazon">
+    <title lang="es">Capítulo de Estreno</title>
+    <desc lang="es">Una historia de amor, intriga y secretos familiares. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220193000 -0600" stop="20261220203000 -0600" channel="azteca.corazon">
+    <title lang="es">Noche de Drama</title>
+    <desc lang="es">Intrigas y giros inesperados al anochecer. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220203000 -0600" stop="20261220213000 -0600" channel="azteca.corazon">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220213000 -0600" stop="20261220223000 -0600" channel="azteca.corazon">
+    <title lang="es">Lo Mejor de la Semana</title>
+    <desc lang="es">Resumen con los episodios clave. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220223000 -0600" stop="20261220233000 -0600" channel="azteca.corazon">
+    <title lang="es">Pasiones Encontradas</title>
+    <desc lang="es">Los protagonistas enfrentan una difícil decisión. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261220233000 -0600" stop="20261221000000 -0600" channel="azteca.corazon">
+    <title lang="es">Serie Policiaca</title>
+    <desc lang="es">Un equipo de detectives resuelve un caso complejo. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221000000 -0600" stop="20261221010000 -0600" channel="azteca.corazon">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221010000 -0600" stop="20261221020000 -0600" channel="azteca.corazon">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221020000 -0600" stop="20261221023000 -0600" channel="azteca.corazon">
+    <title lang="es">Capítulo de Estreno</title>
+    <desc lang="es">Una historia de amor, intriga y secretos familiares. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221023000 -0600" stop="20261221043000 -0600" channel="azteca.corazon">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221043000 -0600" stop="20261221063000 -0600" channel="azteca.corazon">
+    <title lang="es">Tarde de Novelas</title>
+    <desc lang="es">Repetición de los momentos más emocionantes. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221063000 -0600" stop="20261221070000 -0600" channel="azteca.corazon">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221070000 -0600" stop="20261221080000 -0600" channel="azteca.corazon">
+    <title lang="es">Lo Mejor de la Semana</title>
+    <desc lang="es">Resumen con los episodios clave. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221080000 -0600" stop="20261221100000 -0600" channel="azteca.corazon">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221100000 -0600" stop="20261221120000 -0600" channel="azteca.corazon">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221120000 -0600" stop="20261221133000 -0600" channel="azteca.corazon">
+    <title lang="es">Capítulo de Estreno</title>
+    <desc lang="es">Una historia de amor, intriga y secretos familiares. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221133000 -0600" stop="20261221143000 -0600" channel="azteca.corazon">
+    <title lang="es">Lo Mejor de la Semana</title>
+    <desc lang="es">Resumen con los episodios clave. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221143000 -0600" stop="20261221150000 -0600" channel="azteca.corazon">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221150000 -0600" stop="20261221170000 -0600" channel="azteca.corazon">
+    <title lang="es">Noche de Drama</title>
+    <desc lang="es">Intrigas y giros inesperados al anochecer. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221170000 -0600" stop="20261221190000 -0600" channel="azteca.corazon">
+    <title lang="es">Drama en Familia</title>
+    <desc lang="es">Conflictos cotidianos y grandes revelaciones. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221190000 -0600" stop="20261221210000 -0600" channel="azteca.corazon">
+    <title lang="es">Especial de Temporada</title>
+    <desc lang="es">Repaso a las escenas más recordadas. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221210000 -0600" stop="20261221220000 -0600" channel="azteca.corazon">
+    <title lang="es">Comedia de Situación</title>
+    <desc lang="es">Enredos divertidos en la vida de un grupo de amigos. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221220000 -0600" stop="20261221233000 -0600" channel="azteca.corazon">
+    <title lang="es">Drama en Familia</title>
+    <desc lang="es">Conflictos cotidianos y grandes revelaciones. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
+  <programme start="20261221233000 -0600" stop="20261222000000 -0600" channel="azteca.corazon">
+    <title lang="es">Tras Cámaras</title>
+    <desc lang="es">Cómo se graban las escenas favoritas del público. (Azteca Corazón · Series / Novelas)</desc>
+  </programme>
   <programme start="20261219013000 -0600" stop="20261219050000 -0600" channel="azteca.uno">
     <title lang="es">Inova</title>
   </programme>
@@ -536,6 +1189,294 @@
   </programme>
   <programme start="20261220050000 -0600" stop="20261220053000 -0600" channel="azteca.uno">
     <title lang="es">Farmacias similares</title>
+  </programme>
+  <programme start="20261219000000 -0600" stop="20261219020000 -0600" channel="bandamax">
+    <title lang="es">Sesiones en Vivo</title>
+    <desc lang="es">Conciertos íntimos y presentaciones acústicas. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219020000 -0600" stop="20261219040000 -0600" channel="bandamax">
+    <title lang="es">Clásicos de Oro</title>
+    <desc lang="es">Los temas que nunca pasan de moda. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219040000 -0600" stop="20261219060000 -0600" channel="bandamax">
+    <title lang="es">Top 10 Éxitos</title>
+    <desc lang="es">Los videos musicales más populares de la semana. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219060000 -0600" stop="20261219080000 -0600" channel="bandamax">
+    <title lang="es">Puro Sentimiento</title>
+    <desc lang="es">Las mejores baladas y canciones para dedicar. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219080000 -0600" stop="20261219100000 -0600" channel="bandamax">
+    <title lang="es">Sesiones en Vivo</title>
+    <desc lang="es">Conciertos íntimos y presentaciones acústicas. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219100000 -0600" stop="20261219120000 -0600" channel="bandamax">
+    <title lang="es">Noche de Fiesta</title>
+    <desc lang="es">Mezclas y música para subir el ánimo. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219120000 -0600" stop="20261219140000 -0600" channel="bandamax">
+    <title lang="es">Zona Urbana</title>
+    <desc lang="es">Lo último en ritmos latinos y tendencias. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219140000 -0600" stop="20261219160000 -0600" channel="bandamax">
+    <title lang="es">Tarde de Éxitos</title>
+    <desc lang="es">Un recorrido por los hits del momento. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219160000 -0600" stop="20261219180000 -0600" channel="bandamax">
+    <title lang="es">Zona Urbana</title>
+    <desc lang="es">Lo último en ritmos latinos y tendencias. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219180000 -0600" stop="20261219200000 -0600" channel="bandamax">
+    <title lang="es">Puro Sentimiento</title>
+    <desc lang="es">Las mejores baladas y canciones para dedicar. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219200000 -0600" stop="20261219220000 -0600" channel="bandamax">
+    <title lang="es">Zona Urbana</title>
+    <desc lang="es">Lo último en ritmos latinos y tendencias. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219220000 -0600" stop="20261220000000 -0600" channel="bandamax">
+    <title lang="es">Tarde de Éxitos</title>
+    <desc lang="es">Un recorrido por los hits del momento. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220000000 -0600" stop="20261220020000 -0600" channel="bandamax">
+    <title lang="es">Mañanas con Ritmo</title>
+    <desc lang="es">Selección energética para comenzar el día. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220020000 -0600" stop="20261220040000 -0600" channel="bandamax">
+    <title lang="es">Especial de Artista</title>
+    <desc lang="es">Trayectoria y mejores videos de una estrella. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220040000 -0600" stop="20261220060000 -0600" channel="bandamax">
+    <title lang="es">Puro Sentimiento</title>
+    <desc lang="es">Las mejores baladas y canciones para dedicar. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220080000 -0600" channel="bandamax">
+    <title lang="es">Sesiones en Vivo</title>
+    <desc lang="es">Conciertos íntimos y presentaciones acústicas. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220080000 -0600" stop="20261220100000 -0600" channel="bandamax">
+    <title lang="es">Top 10 Éxitos</title>
+    <desc lang="es">Los videos musicales más populares de la semana. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220100000 -0600" stop="20261220120000 -0600" channel="bandamax">
+    <title lang="es">Noche de Fiesta</title>
+    <desc lang="es">Mezclas y música para subir el ánimo. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220120000 -0600" stop="20261220140000 -0600" channel="bandamax">
+    <title lang="es">Clásicos de Oro</title>
+    <desc lang="es">Los temas que nunca pasan de moda. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220140000 -0600" stop="20261220160000 -0600" channel="bandamax">
+    <title lang="es">Puro Sentimiento</title>
+    <desc lang="es">Las mejores baladas y canciones para dedicar. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220160000 -0600" stop="20261220180000 -0600" channel="bandamax">
+    <title lang="es">Sesiones en Vivo</title>
+    <desc lang="es">Conciertos íntimos y presentaciones acústicas. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220180000 -0600" stop="20261220200000 -0600" channel="bandamax">
+    <title lang="es">Puro Sentimiento</title>
+    <desc lang="es">Las mejores baladas y canciones para dedicar. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220200000 -0600" stop="20261220220000 -0600" channel="bandamax">
+    <title lang="es">Clásicos de Oro</title>
+    <desc lang="es">Los temas que nunca pasan de moda. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261220220000 -0600" stop="20261221000000 -0600" channel="bandamax">
+    <title lang="es">Mañanas con Ritmo</title>
+    <desc lang="es">Selección energética para comenzar el día. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221000000 -0600" stop="20261221020000 -0600" channel="bandamax">
+    <title lang="es">Clásicos de Oro</title>
+    <desc lang="es">Los temas que nunca pasan de moda. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221020000 -0600" stop="20261221040000 -0600" channel="bandamax">
+    <title lang="es">Estrenos Musicales</title>
+    <desc lang="es">Lo más nuevo en lanzamientos y videoclips. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221040000 -0600" stop="20261221060000 -0600" channel="bandamax">
+    <title lang="es">Sesiones en Vivo</title>
+    <desc lang="es">Conciertos íntimos y presentaciones acústicas. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221080000 -0600" channel="bandamax">
+    <title lang="es">Top 10 Éxitos</title>
+    <desc lang="es">Los videos musicales más populares de la semana. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221080000 -0600" stop="20261221100000 -0600" channel="bandamax">
+    <title lang="es">Zona Urbana</title>
+    <desc lang="es">Lo último en ritmos latinos y tendencias. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221100000 -0600" stop="20261221120000 -0600" channel="bandamax">
+    <title lang="es">Mañanas con Ritmo</title>
+    <desc lang="es">Selección energética para comenzar el día. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221120000 -0600" stop="20261221140000 -0600" channel="bandamax">
+    <title lang="es">Top 10 Éxitos</title>
+    <desc lang="es">Los videos musicales más populares de la semana. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221140000 -0600" stop="20261221160000 -0600" channel="bandamax">
+    <title lang="es">Puro Sentimiento</title>
+    <desc lang="es">Las mejores baladas y canciones para dedicar. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221160000 -0600" stop="20261221180000 -0600" channel="bandamax">
+    <title lang="es">Estrenos Musicales</title>
+    <desc lang="es">Lo más nuevo en lanzamientos y videoclips. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221180000 -0600" stop="20261221200000 -0600" channel="bandamax">
+    <title lang="es">Noche de Fiesta</title>
+    <desc lang="es">Mezclas y música para subir el ánimo. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221200000 -0600" stop="20261221220000 -0600" channel="bandamax">
+    <title lang="es">Tarde de Éxitos</title>
+    <desc lang="es">Un recorrido por los hits del momento. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261221220000 -0600" stop="20261222000000 -0600" channel="bandamax">
+    <title lang="es">Zona Urbana</title>
+    <desc lang="es">Lo último en ritmos latinos y tendencias. (BANDAMAX · Música)</desc>
+  </programme>
+  <programme start="20261219000000 -0600" stop="20261219020000 -0600" channel="c4.en.alerta">
+    <title lang="es">Noticias de Mediodía</title>
+    <desc lang="es">Actualización informativa con reportes desde la calle. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261219020000 -0600" stop="20261219040000 -0600" channel="c4.en.alerta">
+    <title lang="es">Economía y Finanzas</title>
+    <desc lang="es">El pulso de los mercados, divisas y negocios. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261219040000 -0600" stop="20261219060000 -0600" channel="c4.en.alerta">
+    <title lang="es">Noticiero Estelar</title>
+    <desc lang="es">La información más relevante del día en México y el mundo. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261219060000 -0600" stop="20261219080000 -0600" channel="c4.en.alerta">
+    <title lang="es">Panorama Internacional</title>
+    <desc lang="es">Corresponsales informando desde las capitales del mundo. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261219080000 -0600" stop="20261219100000 -0600" channel="c4.en.alerta">
+    <title lang="es">Economía y Finanzas</title>
+    <desc lang="es">El pulso de los mercados, divisas y negocios. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261219100000 -0600" stop="20261219120000 -0600" channel="c4.en.alerta">
+    <title lang="es">Resumen Matutino</title>
+    <desc lang="es">Titulares nacionales, clima y tránsito en tiempo real. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261219120000 -0600" stop="20261219140000 -0600" channel="c4.en.alerta">
+    <title lang="es">Primera Edición</title>
+    <desc lang="es">Las noticias más importantes para iniciar el día. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261219140000 -0600" stop="20261219160000 -0600" channel="c4.en.alerta">
+    <title lang="es">Panorama Internacional</title>
+    <desc lang="es">Corresponsales informando desde las capitales del mundo. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261219160000 -0600" stop="20261219180000 -0600" channel="c4.en.alerta">
+    <title lang="es">Análisis Político</title>
+    <desc lang="es">Opinión y debate sobre la agenda pública actual. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261219180000 -0600" stop="20261219200000 -0600" channel="c4.en.alerta">
+    <title lang="es">Resumen Matutino</title>
+    <desc lang="es">Titulares nacionales, clima y tránsito en tiempo real. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261219200000 -0600" stop="20261219220000 -0600" channel="c4.en.alerta">
+    <title lang="es">Mesa Informativa</title>
+    <desc lang="es">Investigaciones especiales y entrevistas en profundidad. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261219220000 -0600" stop="20261220000000 -0600" channel="c4.en.alerta">
+    <title lang="es">Economía y Finanzas</title>
+    <desc lang="es">El pulso de los mercados, divisas y negocios. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220000000 -0600" stop="20261220020000 -0600" channel="c4.en.alerta">
+    <title lang="es">Primera Edición</title>
+    <desc lang="es">Las noticias más importantes para iniciar el día. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220020000 -0600" stop="20261220040000 -0600" channel="c4.en.alerta">
+    <title lang="es">Noticiero Estelar</title>
+    <desc lang="es">La información más relevante del día en México y el mundo. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220040000 -0600" stop="20261220060000 -0600" channel="c4.en.alerta">
+    <title lang="es">Análisis Político</title>
+    <desc lang="es">Opinión y debate sobre la agenda pública actual. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220080000 -0600" channel="c4.en.alerta">
+    <title lang="es">Panorama Internacional</title>
+    <desc lang="es">Corresponsales informando desde las capitales del mundo. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220080000 -0600" stop="20261220100000 -0600" channel="c4.en.alerta">
+    <title lang="es">Primera Edición</title>
+    <desc lang="es">Las noticias más importantes para iniciar el día. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220100000 -0600" stop="20261220120000 -0600" channel="c4.en.alerta">
+    <title lang="es">Mesa Informativa</title>
+    <desc lang="es">Investigaciones especiales y entrevistas en profundidad. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220120000 -0600" stop="20261220140000 -0600" channel="c4.en.alerta">
+    <title lang="es">Primera Edición</title>
+    <desc lang="es">Las noticias más importantes para iniciar el día. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220140000 -0600" stop="20261220160000 -0600" channel="c4.en.alerta">
+    <title lang="es">Reporte Nocturno</title>
+    <desc lang="es">Cierre informativo y avances para la mañana siguiente. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220160000 -0600" stop="20261220180000 -0600" channel="c4.en.alerta">
+    <title lang="es">Análisis Político</title>
+    <desc lang="es">Opinión y debate sobre la agenda pública actual. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220180000 -0600" stop="20261220200000 -0600" channel="c4.en.alerta">
+    <title lang="es">Economía y Finanzas</title>
+    <desc lang="es">El pulso de los mercados, divisas y negocios. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220200000 -0600" stop="20261220220000 -0600" channel="c4.en.alerta">
+    <title lang="es">Noticiero Estelar</title>
+    <desc lang="es">La información más relevante del día en México y el mundo. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261220220000 -0600" stop="20261221000000 -0600" channel="c4.en.alerta">
+    <title lang="es">Primera Edición</title>
+    <desc lang="es">Las noticias más importantes para iniciar el día. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221000000 -0600" stop="20261221020000 -0600" channel="c4.en.alerta">
+    <title lang="es">Análisis Político</title>
+    <desc lang="es">Opinión y debate sobre la agenda pública actual. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221020000 -0600" stop="20261221040000 -0600" channel="c4.en.alerta">
+    <title lang="es">Pronóstico del Tiempo</title>
+    <desc lang="es">Condiciones meteorológicas para todo el país. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221040000 -0600" stop="20261221060000 -0600" channel="c4.en.alerta">
+    <title lang="es">Panorama Internacional</title>
+    <desc lang="es">Corresponsales informando desde las capitales del mundo. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221080000 -0600" channel="c4.en.alerta">
+    <title lang="es">Análisis Político</title>
+    <desc lang="es">Opinión y debate sobre la agenda pública actual. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221080000 -0600" stop="20261221100000 -0600" channel="c4.en.alerta">
+    <title lang="es">Mesa Informativa</title>
+    <desc lang="es">Investigaciones especiales y entrevistas en profundidad. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221100000 -0600" stop="20261221120000 -0600" channel="c4.en.alerta">
+    <title lang="es">Panorama Internacional</title>
+    <desc lang="es">Corresponsales informando desde las capitales del mundo. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221120000 -0600" stop="20261221140000 -0600" channel="c4.en.alerta">
+    <title lang="es">Economía y Finanzas</title>
+    <desc lang="es">El pulso de los mercados, divisas y negocios. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221140000 -0600" stop="20261221160000 -0600" channel="c4.en.alerta">
+    <title lang="es">Análisis Político</title>
+    <desc lang="es">Opinión y debate sobre la agenda pública actual. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221160000 -0600" stop="20261221180000 -0600" channel="c4.en.alerta">
+    <title lang="es">Reporte Nocturno</title>
+    <desc lang="es">Cierre informativo y avances para la mañana siguiente. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221180000 -0600" stop="20261221200000 -0600" channel="c4.en.alerta">
+    <title lang="es">Resumen Matutino</title>
+    <desc lang="es">Titulares nacionales, clima y tránsito en tiempo real. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221200000 -0600" stop="20261221220000 -0600" channel="c4.en.alerta">
+    <title lang="es">Noticiero Estelar</title>
+    <desc lang="es">La información más relevante del día en México y el mundo. (C4 en Alerta · Noticias)</desc>
+  </programme>
+  <programme start="20261221220000 -0600" stop="20261222000000 -0600" channel="c4.en.alerta">
+    <title lang="es">Resumen Matutino</title>
+    <desc lang="es">Titulares nacionales, clima y tránsito en tiempo real. (C4 en Alerta · Noticias)</desc>
   </programme>
   <programme start="20261219003000 -0600" stop="20261219010000 -0600" channel="canal.5">
     <title lang="es">Inova</title>
@@ -612,6 +1553,150 @@
   <programme start="20261220053000 -0600" stop="20261220060000 -0600" channel="canal.5">
     <title lang="es">CV directo</title>
   </programme>
+  <programme start="20261219000000 -0600" stop="20261219020000 -0600" channel="canela.clasicos">
+    <title lang="es">Despierta México</title>
+    <desc lang="es">Revista matutina con noticias, humor y entrevistas. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219020000 -0600" stop="20261219040000 -0600" channel="canela.clasicos">
+    <title lang="es">Lo Mejor de la TV</title>
+    <desc lang="es">Recopilación de momentos divertidos y entrevistas. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219040000 -0600" stop="20261219060000 -0600" channel="canela.clasicos">
+    <title lang="es">Programa de Variedades</title>
+    <desc lang="es">Juegos, invitados especiales y entretenimiento. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219060000 -0600" stop="20261219080000 -0600" channel="canela.clasicos">
+    <title lang="es">Espacio Musical</title>
+    <desc lang="es">Videoclips y presentaciones especiales. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219080000 -0600" stop="20261219100000 -0600" channel="canela.clasicos">
+    <title lang="es">Resumen del Día</title>
+    <desc lang="es">Lo más comentado en redes, deportes y espectáculos. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219100000 -0600" stop="20261219120000 -0600" channel="canela.clasicos">
+    <title lang="es">Programación Nocturna</title>
+    <desc lang="es">Entretenimiento y repeticiones destacadas. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219120000 -0600" stop="20261219140000 -0600" channel="canela.clasicos">
+    <title lang="es">Charlas y Opinión</title>
+    <desc lang="es">Conversaciones interesantes con expertos invitados. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219140000 -0600" stop="20261219160000 -0600" channel="canela.clasicos">
+    <title lang="es">Despierta México</title>
+    <desc lang="es">Revista matutina con noticias, humor y entrevistas. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219160000 -0600" stop="20261219180000 -0600" channel="canela.clasicos">
+    <title lang="es">Resumen del Día</title>
+    <desc lang="es">Lo más comentado en redes, deportes y espectáculos. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219180000 -0600" stop="20261219200000 -0600" channel="canela.clasicos">
+    <title lang="es">Lo Mejor de la TV</title>
+    <desc lang="es">Recopilación de momentos divertidos y entrevistas. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219200000 -0600" stop="20261219220000 -0600" channel="canela.clasicos">
+    <title lang="es">Tarde de Entretenimiento</title>
+    <desc lang="es">Concursos, música y diversión en vivo. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219220000 -0600" stop="20261220000000 -0600" channel="canela.clasicos">
+    <title lang="es">Función Especial</title>
+    <desc lang="es">Película o documental seleccionado para hoy. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220000000 -0600" stop="20261220020000 -0600" channel="canela.clasicos">
+    <title lang="es">Programación Nocturna</title>
+    <desc lang="es">Entretenimiento y repeticiones destacadas. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220020000 -0600" stop="20261220040000 -0600" channel="canela.clasicos">
+    <title lang="es">Noche de Comedia</title>
+    <desc lang="es">Sketches, stand-up y buen humor. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220040000 -0600" stop="20261220060000 -0600" channel="canela.clasicos">
+    <title lang="es">Tarde de Entretenimiento</title>
+    <desc lang="es">Concursos, música y diversión en vivo. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220080000 -0600" channel="canela.clasicos">
+    <title lang="es">Resumen del Día</title>
+    <desc lang="es">Lo más comentado en redes, deportes y espectáculos. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220080000 -0600" stop="20261220100000 -0600" channel="canela.clasicos">
+    <title lang="es">Programación Nocturna</title>
+    <desc lang="es">Entretenimiento y repeticiones destacadas. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220100000 -0600" stop="20261220120000 -0600" channel="canela.clasicos">
+    <title lang="es">Lo Mejor de la TV</title>
+    <desc lang="es">Recopilación de momentos divertidos y entrevistas. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220120000 -0600" stop="20261220140000 -0600" channel="canela.clasicos">
+    <title lang="es">Espacio Musical</title>
+    <desc lang="es">Videoclips y presentaciones especiales. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220140000 -0600" stop="20261220160000 -0600" channel="canela.clasicos">
+    <title lang="es">Programa de Variedades</title>
+    <desc lang="es">Juegos, invitados especiales y entretenimiento. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220160000 -0600" stop="20261220180000 -0600" channel="canela.clasicos">
+    <title lang="es">Programación Nocturna</title>
+    <desc lang="es">Entretenimiento y repeticiones destacadas. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220180000 -0600" stop="20261220200000 -0600" channel="canela.clasicos">
+    <title lang="es">Espacio Musical</title>
+    <desc lang="es">Videoclips y presentaciones especiales. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220200000 -0600" stop="20261220220000 -0600" channel="canela.clasicos">
+    <title lang="es">Tarde de Entretenimiento</title>
+    <desc lang="es">Concursos, música y diversión en vivo. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220220000 -0600" stop="20261221000000 -0600" channel="canela.clasicos">
+    <title lang="es">Noche de Comedia</title>
+    <desc lang="es">Sketches, stand-up y buen humor. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221000000 -0600" stop="20261221020000 -0600" channel="canela.clasicos">
+    <title lang="es">Programa de Variedades</title>
+    <desc lang="es">Juegos, invitados especiales y entretenimiento. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221020000 -0600" stop="20261221040000 -0600" channel="canela.clasicos">
+    <title lang="es">Tarde de Entretenimiento</title>
+    <desc lang="es">Concursos, música y diversión en vivo. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221040000 -0600" stop="20261221060000 -0600" channel="canela.clasicos">
+    <title lang="es">Programación Nocturna</title>
+    <desc lang="es">Entretenimiento y repeticiones destacadas. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221080000 -0600" channel="canela.clasicos">
+    <title lang="es">Espacio Musical</title>
+    <desc lang="es">Videoclips y presentaciones especiales. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221080000 -0600" stop="20261221100000 -0600" channel="canela.clasicos">
+    <title lang="es">Función Especial</title>
+    <desc lang="es">Película o documental seleccionado para hoy. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221100000 -0600" stop="20261221120000 -0600" channel="canela.clasicos">
+    <title lang="es">Resumen del Día</title>
+    <desc lang="es">Lo más comentado en redes, deportes y espectáculos. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221120000 -0600" stop="20261221140000 -0600" channel="canela.clasicos">
+    <title lang="es">Tarde de Entretenimiento</title>
+    <desc lang="es">Concursos, música y diversión en vivo. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221140000 -0600" stop="20261221160000 -0600" channel="canela.clasicos">
+    <title lang="es">Noche de Comedia</title>
+    <desc lang="es">Sketches, stand-up y buen humor. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221160000 -0600" stop="20261221180000 -0600" channel="canela.clasicos">
+    <title lang="es">Despierta México</title>
+    <desc lang="es">Revista matutina con noticias, humor y entrevistas. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221180000 -0600" stop="20261221200000 -0600" channel="canela.clasicos">
+    <title lang="es">Charlas y Opinión</title>
+    <desc lang="es">Conversaciones interesantes con expertos invitados. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221200000 -0600" stop="20261221220000 -0600" channel="canela.clasicos">
+    <title lang="es">Programa de Variedades</title>
+    <desc lang="es">Juegos, invitados especiales y entretenimiento. (Canela clásicos · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221220000 -0600" stop="20261222000000 -0600" channel="canela.clasicos">
+    <title lang="es">Charlas y Opinión</title>
+    <desc lang="es">Conversaciones interesantes con expertos invitados. (Canela clásicos · General / Variedades)</desc>
+  </programme>
   <programme start="20261219010000 -0600" stop="20261219020000 -0600" channel="las.estrellas">
     <title lang="es">Inova</title>
   </programme>
@@ -683,6 +1768,150 @@
   </programme>
   <programme start="20261221010000 -0600" stop="20261221230000 -0600" channel="los.pitufos">
     <title lang="es">Los Pitufos</title>
+  </programme>
+  <programme start="20261219000000 -0600" stop="20261219020000 -0600" channel="survivor">
+    <title lang="es">Tarde de Entretenimiento</title>
+    <desc lang="es">Concursos, música y diversión en vivo. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219020000 -0600" stop="20261219040000 -0600" channel="survivor">
+    <title lang="es">Programa de Variedades</title>
+    <desc lang="es">Juegos, invitados especiales y entretenimiento. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219040000 -0600" stop="20261219060000 -0600" channel="survivor">
+    <title lang="es">Función Especial</title>
+    <desc lang="es">Película o documental seleccionado para hoy. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219060000 -0600" stop="20261219080000 -0600" channel="survivor">
+    <title lang="es">Tarde de Entretenimiento</title>
+    <desc lang="es">Concursos, música y diversión en vivo. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219080000 -0600" stop="20261219100000 -0600" channel="survivor">
+    <title lang="es">Programa de Variedades</title>
+    <desc lang="es">Juegos, invitados especiales y entretenimiento. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219100000 -0600" stop="20261219120000 -0600" channel="survivor">
+    <title lang="es">Tarde de Entretenimiento</title>
+    <desc lang="es">Concursos, música y diversión en vivo. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219120000 -0600" stop="20261219140000 -0600" channel="survivor">
+    <title lang="es">Despierta México</title>
+    <desc lang="es">Revista matutina con noticias, humor y entrevistas. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219140000 -0600" stop="20261219160000 -0600" channel="survivor">
+    <title lang="es">Espacio Musical</title>
+    <desc lang="es">Videoclips y presentaciones especiales. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219160000 -0600" stop="20261219180000 -0600" channel="survivor">
+    <title lang="es">Función Especial</title>
+    <desc lang="es">Película o documental seleccionado para hoy. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219180000 -0600" stop="20261219200000 -0600" channel="survivor">
+    <title lang="es">Resumen del Día</title>
+    <desc lang="es">Lo más comentado en redes, deportes y espectáculos. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219200000 -0600" stop="20261219220000 -0600" channel="survivor">
+    <title lang="es">Espacio Musical</title>
+    <desc lang="es">Videoclips y presentaciones especiales. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261219220000 -0600" stop="20261220000000 -0600" channel="survivor">
+    <title lang="es">Tarde de Entretenimiento</title>
+    <desc lang="es">Concursos, música y diversión en vivo. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220000000 -0600" stop="20261220020000 -0600" channel="survivor">
+    <title lang="es">Espacio Musical</title>
+    <desc lang="es">Videoclips y presentaciones especiales. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220020000 -0600" stop="20261220040000 -0600" channel="survivor">
+    <title lang="es">Lo Mejor de la TV</title>
+    <desc lang="es">Recopilación de momentos divertidos y entrevistas. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220040000 -0600" stop="20261220060000 -0600" channel="survivor">
+    <title lang="es">Programa de Variedades</title>
+    <desc lang="es">Juegos, invitados especiales y entretenimiento. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220080000 -0600" channel="survivor">
+    <title lang="es">Charlas y Opinión</title>
+    <desc lang="es">Conversaciones interesantes con expertos invitados. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220080000 -0600" stop="20261220100000 -0600" channel="survivor">
+    <title lang="es">Resumen del Día</title>
+    <desc lang="es">Lo más comentado en redes, deportes y espectáculos. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220100000 -0600" stop="20261220120000 -0600" channel="survivor">
+    <title lang="es">Noche de Comedia</title>
+    <desc lang="es">Sketches, stand-up y buen humor. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220120000 -0600" stop="20261220140000 -0600" channel="survivor">
+    <title lang="es">Programación Nocturna</title>
+    <desc lang="es">Entretenimiento y repeticiones destacadas. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220140000 -0600" stop="20261220160000 -0600" channel="survivor">
+    <title lang="es">Función Especial</title>
+    <desc lang="es">Película o documental seleccionado para hoy. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220160000 -0600" stop="20261220180000 -0600" channel="survivor">
+    <title lang="es">Tarde de Entretenimiento</title>
+    <desc lang="es">Concursos, música y diversión en vivo. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220180000 -0600" stop="20261220200000 -0600" channel="survivor">
+    <title lang="es">Charlas y Opinión</title>
+    <desc lang="es">Conversaciones interesantes con expertos invitados. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220200000 -0600" stop="20261220220000 -0600" channel="survivor">
+    <title lang="es">Despierta México</title>
+    <desc lang="es">Revista matutina con noticias, humor y entrevistas. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261220220000 -0600" stop="20261221000000 -0600" channel="survivor">
+    <title lang="es">Charlas y Opinión</title>
+    <desc lang="es">Conversaciones interesantes con expertos invitados. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221000000 -0600" stop="20261221020000 -0600" channel="survivor">
+    <title lang="es">Espacio Musical</title>
+    <desc lang="es">Videoclips y presentaciones especiales. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221020000 -0600" stop="20261221040000 -0600" channel="survivor">
+    <title lang="es">Programación Nocturna</title>
+    <desc lang="es">Entretenimiento y repeticiones destacadas. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221040000 -0600" stop="20261221060000 -0600" channel="survivor">
+    <title lang="es">Lo Mejor de la TV</title>
+    <desc lang="es">Recopilación de momentos divertidos y entrevistas. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221080000 -0600" channel="survivor">
+    <title lang="es">Despierta México</title>
+    <desc lang="es">Revista matutina con noticias, humor y entrevistas. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221080000 -0600" stop="20261221100000 -0600" channel="survivor">
+    <title lang="es">Resumen del Día</title>
+    <desc lang="es">Lo más comentado en redes, deportes y espectáculos. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221100000 -0600" stop="20261221120000 -0600" channel="survivor">
+    <title lang="es">Lo Mejor de la TV</title>
+    <desc lang="es">Recopilación de momentos divertidos y entrevistas. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221120000 -0600" stop="20261221140000 -0600" channel="survivor">
+    <title lang="es">Programa de Variedades</title>
+    <desc lang="es">Juegos, invitados especiales y entretenimiento. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221140000 -0600" stop="20261221160000 -0600" channel="survivor">
+    <title lang="es">Lo Mejor de la TV</title>
+    <desc lang="es">Recopilación de momentos divertidos y entrevistas. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221160000 -0600" stop="20261221180000 -0600" channel="survivor">
+    <title lang="es">Despierta México</title>
+    <desc lang="es">Revista matutina con noticias, humor y entrevistas. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221180000 -0600" stop="20261221200000 -0600" channel="survivor">
+    <title lang="es">Charlas y Opinión</title>
+    <desc lang="es">Conversaciones interesantes con expertos invitados. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221200000 -0600" stop="20261221220000 -0600" channel="survivor">
+    <title lang="es">Noche de Comedia</title>
+    <desc lang="es">Sketches, stand-up y buen humor. (Survivor · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221220000 -0600" stop="20261222000000 -0600" channel="survivor">
+    <title lang="es">Despierta México</title>
+    <desc lang="es">Revista matutina con noticias, humor y entrevistas. (Survivor · General / Variedades)</desc>
   </programme>
   <programme start="20261219012800 -0600" stop="20261219013900 -0600" channel="tooncast">
     <title lang="es">Los autos locos</title>
