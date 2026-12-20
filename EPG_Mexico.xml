@@ -693,23 +693,11 @@
   <programme start="20261220010000 -0600" stop="20261220050000 -0600" channel="azteca.7">
     <title lang="es">Inova</title>
   </programme>
-  <programme start="20261220010000 -0600" stop="20261220050000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261220050000 -0600" stop="20261220051500 -0600" channel="azteca.7">
-    <title lang="es">Barras de ajuste</title>
-  </programme>
   <programme start="20261220050000 -0600" stop="20261220051500 -0600" channel="azteca.7">
     <title lang="es">Barras de ajuste</title>
   </programme>
   <programme start="20261220051500 -0600" stop="20261220053000 -0600" channel="azteca.7">
     <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261220051500 -0600" stop="20261220053000 -0600" channel="azteca.7">
-    <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261220053000 -0600" stop="20261220060000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
   </programme>
   <programme start="20261220053000 -0600" stop="20261220060000 -0600" channel="azteca.7">
     <title lang="es">Inova</title>
@@ -2123,8 +2111,8 @@
   <programme start="20261220110000 -0600" stop="20261220120000 -0600" channel="las.estrellas">
     <title lang="es">Más deporte</title>
   </programme>
-  <programme start="20261220120000 -0600" stop="20261220140000 -0600" channel="las.estrellas">
-    <title lang="es">Mi querido viejo</title>
+  <programme start="20261220130000 -0600" stop="20261220140000 -0600" channel="las.estrellas">
+    <title lang="es">Maria De Todos Los Angeles</title>
   </programme>
   <programme start="20261220140000 -0600" stop="20261220150000 -0600" channel="las.estrellas">
     <title lang="es">Acción</title>
