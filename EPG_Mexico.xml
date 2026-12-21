@@ -1832,83 +1832,105 @@
     <title lang="es">Al extremo</title>
     <desc lang="es">Entretenimientos</desc>
   </programme>
-  <programme start="20261221002500 -0600" stop="20261221043500 -0600" channel="bandamax">
+  <programme start="20261221095000 -0600" stop="20261221130000 -0600" channel="bandamax">
+    <title lang="es">Ídolos</title>
+  </programme>
+  <programme start="20261221101000 -0600" stop="20261221135000 -0600" channel="bandamax">
+    <title lang="es">El show del hombre</title>
+    <desc lang="es">Fer Corona y Manuel Balbi</desc>
+  </programme>
+  <programme start="20261221130000 -0600" stop="20261221150000 -0600" channel="bandamax">
+    <title lang="es">Pa&apos; la banda</title>
+    <desc lang="es">Entrevista</desc>
+  </programme>
+  <programme start="20261221135000 -0600" stop="20261221182500 -0600" channel="bandamax">
+    <title lang="es">La parrilla del fuego</title>
+    <desc lang="es">Cocina</desc>
+  </programme>
+  <programme start="20261221150000 -0600" stop="20261221220000 -0600" channel="bandamax">
+    <title lang="es">Qué News Bandamax</title>
+  </programme>
+  <programme start="20261221182500 -0600" stop="20261221223500 -0600" channel="bandamax">
     <title lang="es">Regional clasificado</title>
     <desc lang="es">Luis Coronel</desc>
   </programme>
-  <programme start="20261221043500 -0600" stop="20261221155000 -0600" channel="bandamax">
+  <programme start="20261221220000 -0600" stop="20261222095000 -0600" channel="bandamax">
+    <title lang="es">Las Mapa noches</title>
+    <desc lang="es">Musical</desc>
+  </programme>
+  <programme start="20261221223500 -0600" stop="20261222095000 -0600" channel="bandamax">
     <title lang="es">La cantina del Tunco Maclovich</title>
     <desc lang="es">Aroma, Celedonio Nuñez, Mishanti, Vicky Cortez, Joss Borraz</desc>
   </programme>
-  <programme start="20261221155000 -0600" stop="20261221190000 -0600" channel="bandamax">
+  <programme start="20261222095000 -0600" stop="20261222130000 -0600" channel="bandamax">
     <title lang="es">Ídolos</title>
   </programme>
-  <programme start="20261221190000 -0600" stop="20261221210000 -0600" channel="bandamax">
+  <programme start="20261222130000 -0600" stop="20261222150000 -0600" channel="bandamax">
     <title lang="es">Pa&apos; la banda</title>
     <desc lang="es">Entrevista</desc>
   </programme>
-  <programme start="20261221210000 -0600" stop="20261222040000 -0600" channel="bandamax">
+  <programme start="20261222150000 -0600" stop="20261222220000 -0600" channel="bandamax">
     <title lang="es">Qué News Bandamax</title>
   </programme>
-  <programme start="20261222040000 -0600" stop="20261222155000 -0600" channel="bandamax">
+  <programme start="20261222220000 -0600" stop="20261223095000 -0600" channel="bandamax">
     <title lang="es">Las Mapa noches</title>
     <desc lang="es">Musical</desc>
   </programme>
-  <programme start="20261222155000 -0600" stop="20261222190000 -0600" channel="bandamax">
+  <programme start="20261223095000 -0600" stop="20261223130000 -0600" channel="bandamax">
     <title lang="es">Ídolos</title>
   </programme>
-  <programme start="20261222190000 -0600" stop="20261222210000 -0600" channel="bandamax">
+  <programme start="20261223130000 -0600" stop="20261223150000 -0600" channel="bandamax">
     <title lang="es">Pa&apos; la banda</title>
     <desc lang="es">Entrevista</desc>
   </programme>
-  <programme start="20261222210000 -0600" stop="20261223040000 -0600" channel="bandamax">
+  <programme start="20261223150000 -0600" stop="20261223220000 -0600" channel="bandamax">
     <title lang="es">Qué News Bandamax</title>
   </programme>
-  <programme start="20261223040000 -0600" stop="20261223072000 -0600" channel="bandamax">
+  <programme start="20261223220000 -0600" stop="20261224012000 -0600" channel="bandamax">
     <title lang="es">Banda y Max</title>
   </programme>
-  <programme start="20261223072000 -0600" stop="20261223155000 -0600" channel="bandamax">
+  <programme start="20261224012000 -0600" stop="20261224095000 -0600" channel="bandamax">
     <title lang="es">Viejitas pero sabrosas</title>
   </programme>
-  <programme start="20261223155000 -0600" stop="20261223190000 -0600" channel="bandamax">
+  <programme start="20261224095000 -0600" stop="20261224130000 -0600" channel="bandamax">
     <title lang="es">Ídolos</title>
   </programme>
-  <programme start="20261223190000 -0600" stop="20261223210000 -0600" channel="bandamax">
+  <programme start="20261224130000 -0600" stop="20261224150000 -0600" channel="bandamax">
     <title lang="es">Pa&apos; la banda</title>
     <desc lang="es">Entrevista</desc>
   </programme>
-  <programme start="20261223210000 -0600" stop="20261224010000 -0600" channel="bandamax">
+  <programme start="20261224150000 -0600" stop="20261224190000 -0600" channel="bandamax">
     <title lang="es">Qué News Bandamax</title>
   </programme>
-  <programme start="20261224010000 -0600" stop="20261224040000 -0600" channel="bandamax">
+  <programme start="20261224190000 -0600" stop="20261224220000 -0600" channel="bandamax">
     <title lang="es">La esquina de las primicias</title>
     <desc lang="es">Entretenimientos</desc>
   </programme>
-  <programme start="20261224040000 -0600" stop="20261224155000 -0600" channel="bandamax">
+  <programme start="20261224220000 -0600" stop="20261225095000 -0600" channel="bandamax">
     <title lang="es">Las Mapa noches</title>
     <desc lang="es">Musical</desc>
   </programme>
-  <programme start="20261224155000 -0600" stop="20261224190000 -0600" channel="bandamax">
+  <programme start="20261225095000 -0600" stop="20261225130000 -0600" channel="bandamax">
     <title lang="es">Ídolos</title>
   </programme>
-  <programme start="20261224190000 -0600" stop="20261224210000 -0600" channel="bandamax">
+  <programme start="20261225130000 -0600" stop="20261225150000 -0600" channel="bandamax">
     <title lang="es">Pa&apos; la banda</title>
     <desc lang="es">Entrevista</desc>
   </programme>
-  <programme start="20261224210000 -0600" stop="20261225040000 -0600" channel="bandamax">
+  <programme start="20261225150000 -0600" stop="20261225220000 -0600" channel="bandamax">
     <title lang="es">Qué News Bandamax</title>
   </programme>
-  <programme start="20261225040000 -0600" stop="20261225155000 -0600" channel="bandamax">
+  <programme start="20261225220000 -0600" stop="20261226095000 -0600" channel="bandamax">
     <title lang="es">Banda y Max</title>
   </programme>
-  <programme start="20261225155000 -0600" stop="20261225190000 -0600" channel="bandamax">
+  <programme start="20261226095000 -0600" stop="20261226130000 -0600" channel="bandamax">
     <title lang="es">Ídolos</title>
   </programme>
-  <programme start="20261225190000 -0600" stop="20261225210000 -0600" channel="bandamax">
+  <programme start="20261226130000 -0600" stop="20261226150000 -0600" channel="bandamax">
     <title lang="es">Pa&apos; la banda</title>
     <desc lang="es">Entrevista</desc>
   </programme>
-  <programme start="20261225210000 -0600" stop="20261226040000 -0600" channel="bandamax">
+  <programme start="20261226150000 -0600" stop="20261226220000 -0600" channel="bandamax">
     <title lang="es">Qué News Bandamax</title>
   </programme>
   <programme start="20261221010000 -0600" stop="20261221230000 -0600" channel="BobEsponjaPantalonesCuadrados.us@LatAm">
@@ -2891,279 +2913,267 @@
     <title lang="es">Duro de matar</title>
     <desc lang="es">Es la víspera de navidad y la alegría se vuelve tragedia cuando los asistentes de una fiesta de trabajo son tomados como rehenes por terroristas en Los Ángeles. El oficial McClane hará hasta lo imposible para detener a los malvivientes.</desc>
   </programme>
-  <programme start="20261221010000 -0600" stop="20261221025000 -0600" channel="hbo.family">
-    <title lang="es">Arthur</title>
-    <desc lang="es">Michael Light, el capitán del equipo sueco de atletismo de aventura, tuvo un extraño encuentro durante la carrera de 400 millas en la jungla ecuatoriana, cuando en su camino se cruzó un perro callejero al que llamó Arthur.</desc>
-  </programme>
-  <programme start="20261221025000 -0600" stop="20261221044800 -0600" channel="hbo.family">
-    <title lang="es">Wonka</title>
-    <desc lang="es">Wonka narra la asombrosa historia de cómo el mayor inventor, mago y chocolatero del mundo se convirtió en el Willy Wonka que conocemos y tanto queremos hoy en día.</desc>
-  </programme>
-  <programme start="20261221044800 -0600" stop="20261221063200 -0600" channel="hbo.family">
-    <title lang="es">Last Christmas, otra oportunidad para amar</title>
-    <desc lang="es">Kate no para de tomar malas decisiones. Trabajar de elfa en una tienda de artículos navideños no le ayudará a esta aspirante a cantante. Sin embargo, ahí conocerá a Tom y su vida cambiará por completo.</desc>
-  </programme>
-  <programme start="20261221063200 -0600" stop="20261221082900 -0600" channel="hbo.family">
+  <programme start="20261221003200 -0600" stop="20261221022900 -0600" channel="hbo.family">
     <title lang="es">El cazador y la reina de hielo</title>
     <desc lang="es">Freya, la hermana de la reina Ravenna, que huyó del reino, descubre que un miembro de su legión de cazadores, Eric, y la guerrera Sara, han incumplido la única regla impuesta a los soldados: desterrar el amor eternamente de sus corazones.</desc>
   </programme>
-  <programme start="20261221082900 -0600" stop="20261221102100 -0600" channel="hbo.family">
+  <programme start="20261221022900 -0600" stop="20261221042100 -0600" channel="hbo.family">
     <title lang="es">Navidad en armonía</title>
     <desc lang="es">Gail es escritora y cantante, y tiene la posibilidad de competir por una oportunidad única, así que decide cruzar el país para lograrlo, aunque solo llega hasta Harmony Springs, donde su viaje, su presupuesto y sus esperanzas se estancan.</desc>
   </programme>
-  <programme start="20261221102100 -0600" stop="20261221120000 -0600" channel="hbo.family">
+  <programme start="20261221042100 -0600" stop="20261221060000 -0600" channel="hbo.family">
     <title lang="es">Un amigo abominable</title>
     <desc lang="es">Tres adolescentes deben ayudar a un Yeti a regresar con su familia, mientras evitan que un hombre rico y un zoólogo lo atrapen para sus propias necesidades. Volver a casa será la mayor aventura.</desc>
   </programme>
-  <programme start="20261221120000 -0600" stop="20261221133200 -0600" channel="hbo.family">
+  <programme start="20261221060000 -0600" stop="20261221073200 -0600" channel="hbo.family">
     <title lang="es">Mi villano favorito 3</title>
     <desc lang="es">Gru conoce a su hermano gemelo Dru, un multimillonario con una personalidad excéntrica. En esta situación, Gru deberá decidir si está listo para unirse a su hermano y continuar con la tradición criminal de su familia.</desc>
   </programme>
-  <programme start="20261221133200 -0600" stop="20261221152400 -0600" channel="hbo.family">
+  <programme start="20261221073200 -0600" stop="20261221092400 -0600" channel="hbo.family">
     <title lang="es">Sing, ¡ven y canta!</title>
     <desc lang="es">Buster Moon es un koala que está al frente del que alguna vez fuera uno de los teatros más importantes de la ciudad. Él busca revivir la gloria del recinto a través del más grande concurso de canto del mundo.</desc>
   </programme>
-  <programme start="20261221152400 -0600" stop="20261221165300 -0600" channel="hbo.family">
+  <programme start="20261221092400 -0600" stop="20261221105300 -0600" channel="hbo.family">
     <title lang="es">El Grinch</title>
     <desc lang="es">Cuando el Grinch decide robar la Navidad, haciéndose pasar por Santa Claus, una dulce niña planea atrapar al legendario personaje para darle las gracias. Las buenas intenciones de la pequeña amenazan con chocar con las del Grinch.</desc>
   </programme>
-  <programme start="20261221165300 -0600" stop="20261221182300 -0600" channel="hbo.family">
+  <programme start="20261221105300 -0600" stop="20261221122300 -0600" channel="hbo.family">
     <title lang="es">Cigüeñas: la historia que no te contaron</title>
     <desc lang="es">En Montaña Cigüeña, viven las cigüeñas que hace tiempo enviaban bebés a los padres de todo el mundo. Ahora distribuyen los paquetes de una compañía mundial de Internet.</desc>
   </programme>
-  <programme start="20261221182300 -0600" stop="20261221200600 -0600" channel="hbo.family">
+  <programme start="20261221122300 -0600" stop="20261221140600 -0600" channel="hbo.family">
     <title lang="es">Cómo entrenar a tu dragón 2</title>
     <desc lang="es">Durante un viaje, Hipo y los suyos descubren una cueva cubierta de hielo que resulta ser el refugio de cientos de dragones salvajes, y se unen al guardián para proteger a los dragones de las fuerzas malignas que quieren acabar con ellos.</desc>
   </programme>
-  <programme start="20261221200600 -0600" stop="20261221214800 -0600" channel="hbo.family">
+  <programme start="20261221140600 -0600" stop="20261221154800 -0600" channel="hbo.family">
     <title lang="es">El mejor espectáculo navideño de todos los tiempos</title>
     <desc lang="es">Los Herdman son, sin duda, los peores niños del mundo. Mienten, roban e intimidan... y ahora han secuestrado la obra de Navidad del pueblo.</desc>
   </programme>
-  <programme start="20261221214800 -0600" stop="20261221232900 -0600" channel="hbo.family">
+  <programme start="20261221154800 -0600" stop="20261221172900 -0600" channel="hbo.family">
     <title lang="es">Angry Birds, la película</title>
     <desc lang="es">En una isla poblada por aves felices que no vuelan, viven Red, el veloz Chuck y el volátil Bomb. Pero cuando llegan a la isla unos misteriosos cerdos verdes, estos tres marginados serán quienes averigüen qué traman los extraños visitantes.</desc>
   </programme>
-  <programme start="20261221232900 -0600" stop="20261222010000 -0600" channel="hbo.family">
+  <programme start="20261221172900 -0600" stop="20261221190000 -0600" channel="hbo.family">
     <title lang="es">Mi villano favorito 3</title>
     <desc lang="es">Gru conoce a su hermano gemelo Dru, un multimillonario con una personalidad excéntrica. En esta situación, Gru deberá decidir si está listo para unirse a su hermano y continuar con la tradición criminal de su familia.</desc>
   </programme>
-  <programme start="20261222010000 -0600" stop="20261222022300 -0600" channel="hbo.family">
+  <programme start="20261221190000 -0600" stop="20261221202300 -0600" channel="hbo.family">
     <title lang="es">Navidad en el País de Maravillas</title>
     <desc lang="es">Tras recibir con retraso una carta, Santa toma un desvío hacia el País de las Maravillas para entregarle un regalo a una pequeña princesa. Pero no es tan fácil como pensaba, ya que la volátil Reina de Corazones ha prohibido la Navidad.</desc>
   </programme>
-  <programme start="20261222022300 -0600" stop="20261222044800 -0600" channel="hbo.family">
+  <programme start="20261221202300 -0600" stop="20261221224800 -0600" channel="hbo.family">
     <title lang="es">Aquaman</title>
     <desc lang="es">Cuenta la historia del origen de Arthur Curry, mitad humano y mitad atlante, quien emprende la aventura de su vida; una que lo obligará a enfrentarse a quien realmente es y también lo ayudará a descubrir si es merecedero del trono.</desc>
   </programme>
-  <programme start="20261222044800 -0600" stop="20261222064500 -0600" channel="hbo.family">
+  <programme start="20261221224800 -0600" stop="20261222004500 -0600" channel="hbo.family">
     <title lang="es">Volver al futuro</title>
     <desc lang="es">Emmet Brown crea una máquina del tiempo y el joven Marty McFly la prueba para viajar al pasado. Pero accidentalmente conoce a sus padres cuando eran jóvenes y cambia el curso del futuro. Ahora deberá arreglar todo antes que sea tarde.</desc>
   </programme>
-  <programme start="20261222064500 -0600" stop="20261222084200 -0600" channel="hbo.family">
+  <programme start="20261222004500 -0600" stop="20261222024200 -0600" channel="hbo.family">
     <title lang="es">La brújula dorada</title>
     <desc lang="es">Lyra Belacqua es una niña de doce años que hará un largo viaje para intentar salvar a su amigo Roger. En el camino se encontrará con todo tipo de extrañas criaturas, brujas y otros animales de un universo paralelo.</desc>
   </programme>
-  <programme start="20261222084200 -0600" stop="20261222103200 -0600" channel="hbo.family">
+  <programme start="20261222024200 -0600" stop="20261222043200 -0600" channel="hbo.family">
     <title lang="es">Sing, ¡ven y canta!</title>
     <desc lang="es">Buster Moon es un koala que está al frente del que alguna vez fuera uno de los teatros más importantes de la ciudad. Él busca revivir la gloria del recinto a través del más grande concurso de canto del mundo.</desc>
   </programme>
-  <programme start="20261222103200 -0600" stop="20261222120000 -0600" channel="hbo.family">
+  <programme start="20261222043200 -0600" stop="20261222060000 -0600" channel="hbo.family">
     <title lang="es">El Grinch</title>
     <desc lang="es">Cuando el Grinch decide robar la Navidad, haciéndose pasar por Santa Claus, una dulce niña planea atrapar al legendario personaje para darle las gracias. Las buenas intenciones de la pequeña amenazan con chocar con las del Grinch.</desc>
   </programme>
-  <programme start="20261222120000 -0600" stop="20261222132800 -0600" channel="hbo.family">
+  <programme start="20261222060000 -0600" stop="20261222072800 -0600" channel="hbo.family">
     <title lang="es">Cigüeñas: la historia que no te contaron</title>
     <desc lang="es">En Montaña Cigüeña, viven las cigüeñas que hace tiempo enviaban bebés a los padres de todo el mundo. Ahora distribuyen los paquetes de una compañía mundial de Internet.</desc>
   </programme>
-  <programme start="20261222132800 -0600" stop="20261222145300 -0600" channel="hbo.family">
+  <programme start="20261222072800 -0600" stop="20261222085300 -0600" channel="hbo.family">
     <title lang="es">¡Jóvenes Titanes en acción! La película</title>
     <desc lang="es">Al enterarse de que otros superhéroes de DC han realizado sus propias películas, los Jóvenes Titanes salen a la búsqueda de un director que los guíe en su debut en la pantalla grande. Pero un viejo enemigo tiene otros planes para ellos.</desc>
   </programme>
-  <programme start="20261222145300 -0600" stop="20261222161500 -0600" channel="hbo.family">
+  <programme start="20261222085300 -0600" stop="20261222101500 -0600" channel="hbo.family">
     <title lang="es">Navidad en el País de Maravillas</title>
     <desc lang="es">Tras recibir con retraso una carta, Santa toma un desvío hacia el País de las Maravillas para entregarle un regalo a una pequeña princesa. Pero no es tan fácil como pensaba, ya que la volátil Reina de Corazones ha prohibido la Navidad.</desc>
   </programme>
-  <programme start="20261222161500 -0600" stop="20261222181400 -0600" channel="hbo.family">
+  <programme start="20261222101500 -0600" stop="20261222121400 -0600" channel="hbo.family">
     <title lang="es">Space Jam: Una nueva era</title>
     <desc lang="es">Una inteligencia artificial deshonesta secuestra al hijo del famoso jugador de baloncesto, LeBron James, quien luego tiene que trabajar con Bugs Bunny y el resto de personajes de los Looney Tunes para ganar un partido de baloncesto.</desc>
   </programme>
-  <programme start="20261222181400 -0600" stop="20261222194500 -0600" channel="hbo.family">
+  <programme start="20261222121400 -0600" stop="20261222134500 -0600" channel="hbo.family">
     <title lang="es">Los Pitufos: en la aldea perdida</title>
     <desc lang="es">En el desconocido Bosque Encantado, los Pitufos practican senderismo tratando de encontrar un pueblo legendario para su especie. Sin embargo, deberán apurarse a hacerlo para que el malvado mago Gargamel no se les adelante.</desc>
   </programme>
-  <programme start="20261222194500 -0600" stop="20261222214300 -0600" channel="hbo.family">
+  <programme start="20261222134500 -0600" stop="20261222154300 -0600" channel="hbo.family">
     <title lang="es">El hermano de Santa</title>
     <desc lang="es">El poco conocido hermano mayor de Santa Claus, Fred, vuelve al Polo Norte, y crea un caos cómico que casi destruye la Navidad antes de demostrar que él no es el perdedor que su hermano menor siempre pensó que era.</desc>
   </programme>
-  <programme start="20261222214300 -0600" stop="20261222231900 -0600" channel="hbo.family">
+  <programme start="20261222154300 -0600" stop="20261222171900 -0600" channel="hbo.family">
     <title lang="es">Shrek 2</title>
     <desc lang="es">Shrek y Fiona, convertida en ogro por amor, viajan a conocer a los padres de la joven, reyes de la mágica tierra de Muy, muy lejano. Horrorizados por el yerno, el rey prepara un complot para deshacerse de él.</desc>
   </programme>
-  <programme start="20261222231900 -0600" stop="20261223010100 -0600" channel="hbo.family">
+  <programme start="20261222171900 -0600" stop="20261222190100 -0600" channel="hbo.family">
     <title lang="es">GOAT: la cabra que cambió el juego</title>
     <desc lang="es">Una cabra pequeña pero valiente se une a un equipo profesional de roarball, un deporte peligroso en canchas cambiantes. Debe demostrar su valor con diversos compañeros.</desc>
   </programme>
-  <programme start="20261223010100 -0600" stop="20261223023400 -0600" channel="hbo.family">
+  <programme start="20261222190100 -0600" stop="20261222203400 -0600" channel="hbo.family">
     <title lang="es">Return to Santa</title>
     <desc lang="es">Cuando Santa encuentra la lista de deseos navideños que Jake escribió hace décadas, decide acelerar el cumplimiento de todos ellos; esto trastorna la vida práctica de Jake y pone en peligro su reencuentro con su mejor amiga, Julie.</desc>
   </programme>
-  <programme start="20261223023400 -0600" stop="20261223043100 -0600" channel="hbo.family">
+  <programme start="20261222203400 -0600" stop="20261222223100 -0600" channel="hbo.family">
     <title lang="es">Barbie</title>
     <desc lang="es">Barbie vive en Barbieland donde todo es ideal y lleno de música y color. Sin embargo, cuando comienza a plantearse cuestiones incómodas, decide conocer el mundo real. El CEO de Mattel hará todo lo posible para impedirlo.</desc>
   </programme>
-  <programme start="20261223043100 -0600" stop="20261223062800 -0600" channel="hbo.family">
+  <programme start="20261222223100 -0600" stop="20261223002800 -0600" channel="hbo.family">
     <title lang="es">El cazador y la reina de hielo</title>
     <desc lang="es">Freya, la hermana de la reina Ravenna, que huyó del reino, descubre que un miembro de su legión de cazadores, Eric, y la guerrera Sara, han incumplido la única regla impuesta a los soldados: desterrar el amor eternamente de sus corazones.</desc>
   </programme>
-  <programme start="20261223062800 -0600" stop="20261223081400 -0600" channel="hbo.family">
+  <programme start="20261223002800 -0600" stop="20261223021400 -0600" channel="hbo.family">
     <title lang="es">Sueño de amor</title>
     <desc lang="es">Marisa es una madre soltera que trabaja como mucama en un lujoso hotel de Manhattan. Allí conoce a un político que la confunde con una de las huéspedes del lugar. Tras superar las barreras sociales, ambos vivirán un cuento de hadas.</desc>
   </programme>
-  <programme start="20261223081400 -0600" stop="20261223100300 -0600" channel="hbo.family">
+  <programme start="20261223021400 -0600" stop="20261223040300 -0600" channel="hbo.family">
     <title lang="es">Sintonía de amor</title>
     <desc lang="es">Sam acaba de enviudar y no piensa en conseguir una nueva pareja. Jonah, su hijo de ocho años, llama a un show de radio con cobertura en todo el país para contar su historia. Cientos de mujeres escuchan el relato y quieren conocerlo.</desc>
   </programme>
-  <programme start="20261223100300 -0600" stop="20261223120000 -0600" channel="hbo.family">
+  <programme start="20261223040300 -0600" stop="20261223060000 -0600" channel="hbo.family">
     <title lang="es">El hermano de Santa</title>
     <desc lang="es">El poco conocido hermano mayor de Santa Claus, Fred, vuelve al Polo Norte, y crea un caos cómico que casi destruye la Navidad antes de demostrar que él no es el perdedor que su hermano menor siempre pensó que era.</desc>
   </programme>
-  <programme start="20261223120000 -0600" stop="20261223132700 -0600" channel="hbo.family">
+  <programme start="20261223060000 -0600" stop="20261223072700 -0600" channel="hbo.family">
     <title lang="es">Emoji: la película</title>
     <desc lang="es">Gene es un emoji que tiene varias expresiones. Decidido a convertirse en normal, se embarca con sus amigos en una épica aventura. Pero cuando un peligro mayor amenaza al teléfono, el destino de todos los emojis depende de ellos.</desc>
   </programme>
-  <programme start="20261223132700 -0600" stop="20261223145700 -0600" channel="hbo.family">
+  <programme start="20261223072700 -0600" stop="20261223085700 -0600" channel="hbo.family">
     <title lang="es">La vida secreta de las mascotas</title>
     <desc lang="es">La vida de Max como mascota favorita corre peligro cuando aparece Duke, con quien Max pronto tiene sus diferencias. Pero deben amigarse cuando se enteran de que Snowball está reclutando a un ejército de animales domésticos abandonados.</desc>
   </programme>
-  <programme start="20261223145700 -0600" stop="20261223162500 -0600" channel="hbo.family">
+  <programme start="20261223085700 -0600" stop="20261223102500 -0600" channel="hbo.family">
     <title lang="es">La estrella de Belén</title>
     <desc lang="es">Un burrito que anhela una vida más allá de su rutina diaria reúne el coraje necesario para cumplir la aventura de sus sueños. Conocera a otros excéntricos animales y todos se convertirán en los héroes no reconocidos de la primera Navidad.</desc>
   </programme>
-  <programme start="20261223162500 -0600" stop="20261223181100 -0600" channel="hbo.family">
+  <programme start="20261223102500 -0600" stop="20261223121100 -0600" channel="hbo.family">
     <title lang="es">Pokémon: Detective Pikachu</title>
     <desc lang="es">En un mundo donde las personas recolectan Pokémon para luchar, un niño se encuentra con un Pikachu inteligente que habla y busca ser un detective.</desc>
   </programme>
-  <programme start="20261223181100 -0600" stop="20261223195900 -0600" channel="hbo.family">
+  <programme start="20261223121100 -0600" stop="20261223135900 -0600" channel="hbo.family">
     <title lang="es">Cómo entrenar a tu dragón 3</title>
     <desc lang="es">Cuando Hipo descubre que Chimuelo no es el único Furia Nocturna, debe buscar el Mundo Oculto, una utopía secreta del Dragón, antes de que el tirano Grimmel lo encuentre primero.</desc>
   </programme>
-  <programme start="20261223195900 -0600" stop="20261223214500 -0600" channel="hbo.family">
+  <programme start="20261223135900 -0600" stop="20261223154500 -0600" channel="hbo.family">
     <title lang="es">El Grinch</title>
     <desc lang="es">Cuando el Grinch, un ogro que odia la Navidad, decide robarse los regalos, conoce a una niña que tampoco siente el espíritu navideño. Ambos tienen muchas cosas en común y juntos van a descubrirlas.</desc>
   </programme>
-  <programme start="20261223214500 -0600" stop="20261223231300 -0600" channel="hbo.family">
+  <programme start="20261223154500 -0600" stop="20261223171300 -0600" channel="hbo.family">
     <title lang="es">Emoji: la película</title>
     <desc lang="es">Gene es un emoji que tiene varias expresiones. Decidido a convertirse en normal, se embarca con sus amigos en una épica aventura. Pero cuando un peligro mayor amenaza al teléfono, el destino de todos los emojis depende de ellos.</desc>
   </programme>
-  <programme start="20261223231300 -0600" stop="20261224010000 -0600" channel="hbo.family">
+  <programme start="20261223171300 -0600" stop="20261223190000 -0600" channel="hbo.family">
     <title lang="es">Los tipos malos 2</title>
     <desc lang="es">Los ya reformados Tipos Malos intentan ser buenos, pero se ven obligados a realizar un atraco de alto riesgo y envergadura mundial ideado por un nuevo equipo de criminales que no han visto venir: las Tipas Malas.</desc>
   </programme>
-  <programme start="20261224010000 -0600" stop="20261224022800 -0600" channel="hbo.family">
+  <programme start="20261223190000 -0600" stop="20261223202800 -0600" channel="hbo.family">
     <title lang="es">A Season of Promises</title>
     <desc lang="es">Unas hermanas distanciadas unen fuerzas para conseguirle una cita a su padre antes de Navidad, con el fin de cumplir el último deseo de su difunta madre.</desc>
   </programme>
-  <programme start="20261224022800 -0600" stop="20261224041100 -0600" channel="hbo.family">
+  <programme start="20261223202800 -0600" stop="20261223221100 -0600" channel="hbo.family">
     <title lang="es">Las aventuras del doctor Dolittle</title>
     <desc lang="es">El Dr. John Dolittle vive solo con una variedad de animales exóticos. Pero cuando la joven reina Victoria se enferma gravemente, el médico excéntrico y sus amigos se embarcan en una aventura en una isla mítica para encontrar la cura.</desc>
   </programme>
-  <programme start="20261224041100 -0600" stop="20261224060800 -0600" channel="hbo.family">
+  <programme start="20261223221100 -0600" stop="20261224000800 -0600" channel="hbo.family">
     <title lang="es">Jack, el cazagigantes</title>
     <desc lang="es">La paz existente entre humanos y gigantes llega a su fin cuando los gigantes secuestran a una princesa humana. Un grupo de hombres, encabezado por un joven granjero, tendrá que partir a su rescate.</desc>
   </programme>
-  <programme start="20261224060800 -0600" stop="20261224075100 -0600" channel="hbo.family">
+  <programme start="20261224000800 -0600" stop="20261224015100 -0600" channel="hbo.family">
     <title lang="es">Tom y Jerry</title>
     <desc lang="es">Tom y Jerry se conocen y pronto nace la rivalidad entre el gato y el ratón. Jerry se muda a un hotel de Nueva York, pero un desesperado planificador de bodas contrata a Tom para deshacerse de él.</desc>
   </programme>
-  <programme start="20261224075100 -0600" stop="20261224101600 -0600" channel="hbo.family">
+  <programme start="20261224015100 -0600" stop="20261224041600 -0600" channel="hbo.family">
     <title lang="es">Aquaman</title>
     <desc lang="es">Cuenta la historia del origen de Arthur Curry, mitad humano y mitad atlante, quien emprende la aventura de su vida; una que lo obligará a enfrentarse a quien realmente es y también lo ayudará a descubrir si es merecedero del trono.</desc>
   </programme>
-  <programme start="20261224101600 -0600" stop="20261224120100 -0600" channel="hbo.family">
+  <programme start="20261224041600 -0600" stop="20261224060100 -0600" channel="hbo.family">
     <title lang="es">Una navideña historia de Navidad</title>
     <desc lang="es">Sigue al Ralphie ahora adulto cuando regresa a la casa en Cleveland Street para darles a sus hijos una Navidad mágica como la que tuvo cuando era niño, reconectarse con amigos de la infancia y reconciliarse con el fallecimiento de su padre.</desc>
   </programme>
-  <programme start="20261224120100 -0600" stop="20261224132300 -0600" channel="hbo.family">
+  <programme start="20261224060100 -0600" stop="20261224072300 -0600" channel="hbo.family">
     <title lang="es">Navidad en el País de Maravillas</title>
     <desc lang="es">Tras recibir con retraso una carta, Santa toma un desvío hacia el País de las Maravillas para entregarle un regalo a una pequeña princesa. Pero no es tan fácil como pensaba, ya que la volátil Reina de Corazones ha prohibido la Navidad.</desc>
   </programme>
-  <programme start="20261224132300 -0600" stop="20261224150100 -0600" channel="hbo.family">
+  <programme start="20261224072300 -0600" stop="20261224090100 -0600" channel="hbo.family">
     <title lang="es">Megamente</title>
     <desc lang="es">Tras derrotar a Metro Man, Megamente comienza a pensar que su vida ya no tiene sentido sin un enemigo, por lo que decide crear a Titán, un héroe más poderoso. El problema es que Titán piensa que es más divertido ser malo que ser bueno.</desc>
   </programme>
-  <programme start="20261224150100 -0600" stop="20261224162900 -0600" channel="hbo.family">
+  <programme start="20261224090100 -0600" stop="20261224102900 -0600" channel="hbo.family">
     <title lang="es">El Grinch</title>
     <desc lang="es">Cuando el Grinch decide robar la Navidad, haciéndose pasar por Santa Claus, una dulce niña planea atrapar al legendario personaje para darle las gracias. Las buenas intenciones de la pequeña amenazan con chocar con las del Grinch.</desc>
   </programme>
-  <programme start="20261224162900 -0600" stop="20261224180900 -0600" channel="hbo.family">
+  <programme start="20261224102900 -0600" stop="20261224120900 -0600" channel="hbo.family">
     <title lang="es">Un amigo abominable</title>
     <desc lang="es">Tres adolescentes deben ayudar a un Yeti a regresar con su familia, mientras evitan que un hombre rico y un zoólogo lo atrapen para sus propias necesidades. Volver a casa será la mayor aventura.</desc>
   </programme>
-  <programme start="20261224180900 -0600" stop="20261224193800 -0600" channel="hbo.family">
+  <programme start="20261224120900 -0600" stop="20261224133800 -0600" channel="hbo.family">
     <title lang="es">La estrella de Belén</title>
     <desc lang="es">Un burrito que anhela una vida más allá de su rutina diaria reúne el coraje necesario para cumplir la aventura de sus sueños. Conocera a otros excéntricos animales y todos se convertirán en los héroes no reconocidos de la primera Navidad.</desc>
   </programme>
-  <programme start="20261224193800 -0600" stop="20261224212900 -0600" channel="hbo.family">
+  <programme start="20261224133800 -0600" stop="20261224152900 -0600" channel="hbo.family">
     <title lang="es">Sing, ¡ven y canta!</title>
     <desc lang="es">Buster Moon es un koala que está al frente del que alguna vez fuera uno de los teatros más importantes de la ciudad. Él busca revivir la gloria del recinto a través del más grande concurso de canto del mundo.</desc>
   </programme>
-  <programme start="20261224212900 -0600" stop="20261224232700 -0600" channel="hbo.family">
+  <programme start="20261224152900 -0600" stop="20261224172700 -0600" channel="hbo.family">
     <title lang="es">El hermano de Santa</title>
     <desc lang="es">El poco conocido hermano mayor de Santa Claus, Fred, vuelve al Polo Norte, y crea un caos cómico que casi destruye la Navidad antes de demostrar que él no es el perdedor que su hermano menor siempre pensó que era.</desc>
   </programme>
-  <programme start="20261224232700 -0600" stop="20261225010100 -0600" channel="hbo.family">
+  <programme start="20261224172700 -0600" stop="20261224190100 -0600" channel="hbo.family">
     <title lang="es">Minions</title>
     <desc lang="es">Acompañado por el rebelde Stuart y el adorable Bob, Kevin emprende un emocionante viaje para conseguir una jefa a quien servir: la terrible Scarlet Overkill.</desc>
   </programme>
-  <programme start="20261225010100 -0600" stop="20261225024800 -0600" channel="hbo.family">
+  <programme start="20261224190100 -0600" stop="20261224204800 -0600" channel="hbo.family">
     <title lang="es">El Grinch</title>
     <desc lang="es">Cuando el Grinch, un ogro que odia la Navidad, decide robarse los regalos, conoce a una niña que tampoco siente el espíritu navideño. Ambos tienen muchas cosas en común y juntos van a descubrirlas.</desc>
   </programme>
-  <programme start="20261225024800 -0600" stop="20261225043500 -0600" channel="hbo.family">
+  <programme start="20261224204800 -0600" stop="20261224223500 -0600" channel="hbo.family">
     <title lang="es">Cómo entrenar a tu dragón 3</title>
     <desc lang="es">Cuando Hipo descubre que Chimuelo no es el único Furia Nocturna, debe buscar el Mundo Oculto, una utopía secreta del Dragón, antes de que el tirano Grimmel lo encuentre primero.</desc>
   </programme>
-  <programme start="20261225043500 -0600" stop="20261225061700 -0600" channel="hbo.family">
+  <programme start="20261224223500 -0600" stop="20261225001700 -0600" channel="hbo.family">
     <title lang="es">El mejor espectáculo navideño de todos los tiempos</title>
     <desc lang="es">Los Herdman son, sin duda, los peores niños del mundo. Mienten, roban e intimidan... y ahora han secuestrado la obra de Navidad del pueblo.</desc>
   </programme>
-  <programme start="20261225061700 -0600" stop="20261225080000 -0600" channel="hbo.family">
+  <programme start="20261225001700 -0600" stop="20261225020000 -0600" channel="hbo.family">
     <title lang="es">Una navideña historia de Navidad</title>
     <desc lang="es">Sigue al Ralphie ahora adulto cuando regresa a la casa en Cleveland Street para darles a sus hijos una Navidad mágica como la que tuvo cuando era niño, reconectarse con amigos de la infancia y reconciliarse con el fallecimiento de su padre.</desc>
   </programme>
-  <programme start="20261225080000 -0600" stop="20261225120000 -0600" channel="hbo.family">
+  <programme start="20261225020000 -0600" stop="20261225060000 -0600" channel="hbo.family">
     <title lang="es">Harry Potter</title>
     <desc lang="es">S1 E1 — Temporada 1 Episodio 1</desc>
   </programme>
-  <programme start="20261225120000 -0600" stop="20261225133200 -0600" channel="hbo.family">
+  <programme start="20261225060000 -0600" stop="20261225073200 -0600" channel="hbo.family">
     <title lang="es">Momias</title>
     <desc lang="es">Sigue a tres momias que terminan en el Londres actual y se embarcan en un viaje en busca de un antiguo anillo perteneciente a la familia real, robado por el ambicioso arqueólogo Lord Carnaby.</desc>
   </programme>
-  <programme start="20261225133200 -0600" stop="20261225150700 -0600" channel="hbo.family">
+  <programme start="20261225073200 -0600" stop="20261225090700 -0600" channel="hbo.family">
     <title lang="es">Kung Fu Panda</title>
     <desc lang="es">Po es un loco del kung-fu. Cuando el destino quiere que sea el escogido para cumplir con una antigua profecía, se presenta la oportunidad de sus sueños. Entrará en el mundo de tal arte marcial para estudiar con sus ídolos.</desc>
   </programme>
-  <programme start="20261225150700 -0600" stop="20261225164700 -0600" channel="hbo.family">
+  <programme start="20261225090700 -0600" stop="20261225104700 -0600" channel="hbo.family">
     <title lang="es">Hotel Transylvania 3: Monstruos de vacaciones</title>
     <desc lang="es">Nuestra familia de monstruos favorita se embarca en un crucero de lujo para que por fin Drac pueda tomarse un descanso de proveer de vacaciones al resto en el hotel.</desc>
   </programme>
-  <programme start="20261225164700 -0600" stop="20261225183100 -0600" channel="hbo.family">
+  <programme start="20261225104700 -0600" stop="20261225123100 -0600" channel="hbo.family">
     <title lang="es">Las aventuras del doctor Dolittle</title>
     <desc lang="es">El Dr. John Dolittle vive solo con una variedad de animales exóticos. Pero cuando la joven reina Victoria se enferma gravemente, el médico excéntrico y sus amigos se embarcan en una aventura en una isla mítica para encontrar la cura.</desc>
   </programme>
-  <programme start="20261225183100 -0600" stop="20261225201400 -0600" channel="hbo.family">
+  <programme start="20261225123100 -0600" stop="20261225141400 -0600" channel="hbo.family">
     <title lang="es">GOAT: la cabra que cambió el juego</title>
     <desc lang="es">Una cabra pequeña pero valiente se une a un equipo profesional de roarball, un deporte peligroso en canchas cambiantes. Debe demostrar su valor con diversos compañeros.</desc>
   </programme>
-  <programme start="20261225201400 -0600" stop="20261225214800 -0600" channel="hbo.family">
+  <programme start="20261225141400 -0600" stop="20261225154800 -0600" channel="hbo.family">
     <title lang="es">Hotel Transylvania</title>
     <desc lang="es">Drácula es el anfitrión del Hotel Transylvania, un complejo de alta calidad donde los monstruos pueden vivir tranquilamente, sin molestar a los seres humanos. Pero su universo corre peligro cuando un chico ordinario tropieza con el lugar.</desc>
   </programme>
-  <programme start="20261225214800 -0600" stop="20261225232000 -0600" channel="hbo.family">
+  <programme start="20261225154800 -0600" stop="20261225172000 -0600" channel="hbo.family">
     <title lang="es">Hotel Transylvania 2</title>
     <desc lang="es">Drac se preocupa por que su nieto Dennis no muestre signos de ser un vampiro, por lo que recluta a sus amigos para convertirlo en un monstruo. Pero todo se complicará cuando Vlad, su padre, visite el hotel y se entere de lo que ocurre.</desc>
   </programme>
-  <programme start="20261225232000 -0600" stop="20261226010000 -0600" channel="hbo.family">
+  <programme start="20261225172000 -0600" stop="20261225190000 -0600" channel="hbo.family">
     <title lang="es">Hotel Transylvania 3: Monstruos de vacaciones</title>
     <desc lang="es">Nuestra familia de monstruos favorita se embarca en un crucero de lujo para que por fin Drac pueda tomarse un descanso de proveer de vacaciones al resto en el hotel.</desc>
   </programme>
