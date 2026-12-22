@@ -795,14 +795,93 @@
   <programme start="20261222003000 -0600" stop="20261222050000 -0600" channel="azteca.7">
     <title lang="es">Inova</title>
   </programme>
+  <programme start="20261222003000 -0600" stop="20261222050000 -0600" channel="azteca.7">
+    <title lang="es">Inova</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
   <programme start="20261222050000 -0600" stop="20261222051500 -0600" channel="azteca.7">
     <title lang="es">Barras de ajuste</title>
+  </programme>
+  <programme start="20261222050000 -0600" stop="20261222051500 -0600" channel="azteca.7">
+    <title lang="es">Barras de ajuste</title>
+    <desc lang="es">Entretenimientos</desc>
+  </programme>
+  <programme start="20261222051500 -0600" stop="20261222053000 -0600" channel="azteca.7">
+    <title lang="es">RTC</title>
   </programme>
   <programme start="20261222051500 -0600" stop="20261222053000 -0600" channel="azteca.7">
     <title lang="es">RTC</title>
   </programme>
   <programme start="20261222053000 -0600" stop="20261222060000 -0600" channel="azteca.7">
     <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261222053000 -0600" stop="20261222060000 -0600" channel="azteca.7">
+    <title lang="es">Inova</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
+  <programme start="20261222060000 -0600" stop="20261222063000 -0600" channel="azteca.7">
+    <title lang="es">Bernard</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222063000 -0600" stop="20261222070000 -0600" channel="azteca.7">
+    <title lang="es">Daniel Tigre</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222070000 -0600" stop="20261222073000 -0600" channel="azteca.7">
+    <title lang="es">Spidey y sus sorprendentes amigos</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222073000 -0600" stop="20261222080000 -0600" channel="azteca.7">
+    <title lang="es">La casa de Mickey Mouse de Disney</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222080000 -0600" stop="20261222083000 -0600" channel="azteca.7">
+    <title lang="es">El show de Snoopy</title>
+    <desc lang="es">Animación</desc>
+  </programme>
+  <programme start="20261222083000 -0600" stop="20261222090000 -0600" channel="azteca.7">
+    <title lang="es">Bluey</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222090000 -0600" stop="20261222100000 -0600" channel="azteca.7">
+    <title lang="es">Masha y el oso</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222100000 -0600" stop="20261222113000 -0600" channel="azteca.7">
+    <title lang="es">El nuevo show del Pájaro Loco</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222113000 -0600" stop="20261222130000 -0600" channel="azteca.7">
+    <title lang="es">El correcaminos</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222130000 -0600" stop="20261222143000 -0600" channel="azteca.7">
+    <title lang="es">El show de los Looney Tunes</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222143000 -0600" stop="20261222163000 -0600" channel="azteca.7">
+    <title lang="es">Angry Birds, la película</title>
+    <desc lang="es">En una isla poblada por aves felices que no vuelan, viven Red, el veloz Chuck y el volátil Bomb. Pero cuando llegan a la isla unos misteriosos cerdos verdes, estos tres marginados serán quienes averigüen qué traman los extraños visitantes.</desc>
+  </programme>
+  <programme start="20261222163000 -0600" stop="20261222183000 -0600" channel="azteca.7">
+    <title lang="es">Angry Birds 2: La película</title>
+    <desc lang="es">Los cerdos y los pájaros tendrán que unir sus fuerzas para hacer frente a Zeta, que ha venido desde su isla helada en busca de un lugar más cómodo para vivir. La vida de Red, Chuck, Bomb y Leonard esta por ponerse patas arriba.</desc>
+  </programme>
+  <programme start="20261222183000 -0600" stop="20261222204500 -0600" channel="azteca.7">
+    <title lang="es">Olé, el viaje de Ferdinand</title>
+    <desc lang="es">Ferdinand es un novillo muy tranquilo que prefiere sentarse bajo un árbol a oler las flores. Pronto su vida cambiará cuando unos hombres lo eligen equivocadamente para las corridas de toros de Madrid.</desc>
+  </programme>
+  <programme start="20261222204500 -0600" stop="20261222223000 -0600" channel="azteca.7">
+    <title lang="es">Doctor Dolittle 2</title>
+    <desc lang="es">El Dr. Dolittle ya ha asumido su capacidad para comunicarse con los animales y decide ayudar a un grupo de ellos, que puede perder su hábitat natural cuando unos desaprensivos promotores inmobiliarios se interesan por la zona.</desc>
+  </programme>
+  <programme start="20261222223000 -0600" stop="20261222233000 -0600" channel="azteca.7">
+    <title lang="es">9-1-1</title>
+    <desc lang="es">Drama</desc>
+  </programme>
+  <programme start="20261222233000 -0600" stop="20261223003000 -0600" channel="azteca.7">
+    <title lang="es">Un lugar en tu corazón</title>
+    <desc lang="es">Romántica</desc>
   </programme>
   <programme start="20261223003000 -0600" stop="20261223024500 -0600" channel="azteca.7">
     <title lang="es">Olé, el viaje de Ferdinand</title>
@@ -1599,8 +1678,15 @@
   <programme start="20261222003000 -0600" stop="20261222013000 -0600" channel="azteca.uno">
     <title lang="es">Mis joyas</title>
   </programme>
+  <programme start="20261222003000 -0600" stop="20261222013000 -0600" channel="azteca.uno">
+    <title lang="es">Mis joyas</title>
+  </programme>
   <programme start="20261222013000 -0600" stop="20261222020000 -0600" channel="azteca.uno">
     <title lang="es">Sognare</title>
+  </programme>
+  <programme start="20261222013000 -0600" stop="20261222040000 -0600" channel="azteca.uno">
+    <title lang="es">Inova</title>
+    <desc lang="es">Publicidad</desc>
   </programme>
   <programme start="20261222020000 -0600" stop="20261222023000 -0600" channel="azteca.uno">
     <title lang="es">Inova</title>
@@ -1614,11 +1700,71 @@
   <programme start="20261222040000 -0600" stop="20261222043000 -0600" channel="azteca.uno">
     <title lang="es">Barras de ajuste / RTC</title>
   </programme>
+  <programme start="20261222040000 -0600" stop="20261222043000 -0600" channel="azteca.uno">
+    <title lang="es">Barras de ajuste / RTC</title>
+    <desc lang="es">Interés general</desc>
+  </programme>
   <programme start="20261222043000 -0600" stop="20261222050000 -0600" channel="azteca.uno">
     <title lang="es">Inova</title>
   </programme>
+  <programme start="20261222043000 -0600" stop="20261222050000 -0600" channel="azteca.uno">
+    <title lang="es">Inova</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
   <programme start="20261222050000 -0600" stop="20261222053000 -0600" channel="azteca.uno">
     <title lang="es">Farmacias similares</title>
+  </programme>
+  <programme start="20261222050000 -0600" stop="20261222060000 -0600" channel="azteca.uno">
+    <title lang="es">Farmacias similares</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
+  <programme start="20261222060000 -0600" stop="20261222070000 -0600" channel="azteca.uno">
+    <title lang="es">Hechos contigo</title>
+    <desc lang="es">Noticiero</desc>
+  </programme>
+  <programme start="20261222070000 -0600" stop="20261222090000 -0600" channel="azteca.uno">
+    <title lang="es">Hechos A.M.</title>
+    <desc lang="es">Periodístico</desc>
+  </programme>
+  <programme start="20261222090000 -0600" stop="20261222130000 -0600" channel="azteca.uno">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Magazine</desc>
+  </programme>
+  <programme start="20261222130000 -0600" stop="20261222140000 -0600" channel="azteca.uno">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Espectáculo</desc>
+  </programme>
+  <programme start="20261222140000 -0600" stop="20261222150000 -0600" channel="azteca.uno">
+    <title lang="es">Hechos meridiano</title>
+    <desc lang="es">Noticiero</desc>
+  </programme>
+  <programme start="20261222150000 -0600" stop="20261222170000 -0600" channel="azteca.uno">
+    <title lang="es">100 mexicanos</title>
+    <desc lang="es">Entretenimientos</desc>
+  </programme>
+  <programme start="20261222170000 -0600" stop="20261222183000 -0600" channel="azteca.uno">
+    <title lang="es">Al extremo</title>
+    <desc lang="es">Entretenimientos</desc>
+  </programme>
+  <programme start="20261222183000 -0600" stop="20261222203000 -0600" channel="azteca.uno">
+    <title lang="es">Acércate a Rocío</title>
+    <desc lang="es">Entretenimientos</desc>
+  </programme>
+  <programme start="20261222203000 -0600" stop="20261222223000 -0600" channel="azteca.uno">
+    <title lang="es">Exatlón</title>
+    <desc lang="es">Entretenimientos</desc>
+  </programme>
+  <programme start="20261222223000 -0600" stop="20261222231500 -0600" channel="azteca.uno">
+    <title lang="es">Hechos noche</title>
+    <desc lang="es">Noticiero</desc>
+  </programme>
+  <programme start="20261222231500 -0600" stop="20261222233000 -0600" channel="azteca.uno">
+    <title lang="es">Buenas noches con Anna Lú</title>
+    <desc lang="es">Político</desc>
+  </programme>
+  <programme start="20261222233000 -0600" stop="20261223003000 -0600" channel="azteca.uno">
+    <title lang="es">Los protagonistas</title>
+    <desc lang="es">Un programa informativo que acerca todo el análisis de las noticias del mundo del deporte. A través del espacio, el público podrá informarse al completo sobre competencias, partidos, equipos, rendimientos y más.</desc>
   </programme>
   <programme start="20261223003000 -0600" stop="20261223023000 -0600" channel="azteca.uno">
     <title lang="es">Acércate a Rocío</title>
@@ -2269,20 +2415,108 @@
   <programme start="20261222000000 -0600" stop="20261222010000 -0600" channel="canal.5">
     <title lang="es">Inova</title>
   </programme>
+  <programme start="20261222000000 -0600" stop="20261222010000 -0600" channel="canal.5">
+    <title lang="es">Inova</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
   <programme start="20261222010000 -0600" stop="20261222030000 -0600" channel="canal.5">
     <title lang="es">CV directo</title>
+  </programme>
+  <programme start="20261222010000 -0600" stop="20261222030000 -0600" channel="canal.5">
+    <title lang="es">CV directo</title>
+    <desc lang="es">Publicidad</desc>
   </programme>
   <programme start="20261222030000 -0600" stop="20261222033000 -0600" channel="canal.5">
     <title lang="es">Crónicas</title>
   </programme>
+  <programme start="20261222030000 -0600" stop="20261222033000 -0600" channel="canal.5">
+    <title lang="es">Crónicas</title>
+    <desc lang="es">Periodístico</desc>
+  </programme>
   <programme start="20261222033000 -0600" stop="20261222043000 -0600" channel="canal.5">
     <title lang="es">CV directo</title>
+  </programme>
+  <programme start="20261222033000 -0600" stop="20261222043000 -0600" channel="canal.5">
+    <title lang="es">CV directo</title>
+    <desc lang="es">Publicidad</desc>
   </programme>
   <programme start="20261222043000 -0600" stop="20261222050000 -0600" channel="canal.5">
     <title lang="es">Especial de RTC</title>
   </programme>
+  <programme start="20261222043000 -0600" stop="20261222050000 -0600" channel="canal.5">
+    <title lang="es">Especial de RTC</title>
+    <desc lang="es">Interés general</desc>
+  </programme>
   <programme start="20261222050000 -0600" stop="20261222060000 -0600" channel="canal.5">
     <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261222050000 -0600" stop="20261222060000 -0600" channel="canal.5">
+    <title lang="es">Inova</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
+  <programme start="20261222060000 -0600" stop="20261222063000 -0600" channel="canal.5">
+    <title lang="es">PJ Masks: héroes en pijamas</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222063000 -0600" stop="20261222070000 -0600" channel="canal.5">
+    <title lang="es">Peppa Pig</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222070000 -0600" stop="20261222080000 -0600" channel="canal.5">
+    <title lang="es">El Show de Bely y Beto</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222080000 -0600" stop="20261222083000 -0600" channel="canal.5">
+    <title lang="es">El reino de las rimas</title>
+    <desc lang="es">Animación</desc>
+  </programme>
+  <programme start="20261222083000 -0600" stop="20261222090000 -0600" channel="canal.5">
+    <title lang="es">Masha y el oso</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222090000 -0600" stop="20261222100000 -0600" channel="canal.5">
+    <title lang="es">Los Pitufos</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222100000 -0600" stop="20261222113000 -0600" channel="canal.5">
+    <title lang="es">Las aventuras del Gato con Botas</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222113000 -0600" stop="20261222130000 -0600" channel="canal.5">
+    <title lang="es">The Loud House</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222130000 -0600" stop="20261222143000 -0600" channel="canal.5">
+    <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222143000 -0600" stop="20261222153000 -0600" channel="canal.5">
+    <title lang="es">Bob Esponja</title>
+    <desc lang="es">Infantil</desc>
+  </programme>
+  <programme start="20261222153000 -0600" stop="20261222164500 -0600" channel="canal.5">
+    <title lang="es">El Chavo animado</title>
+    <desc lang="es">D.Animados</desc>
+  </programme>
+  <programme start="20261222164500 -0600" stop="20261222183000 -0600" channel="canal.5">
+    <title lang="es">Kung Fu Panda 2</title>
+    <desc lang="es">Po, el panda convertido en Guerrero Dragón, y los Cinco Furiosos luchan contra Lord Shen, que quiere destruir la tradición del Kung fu y conquistar China. Mientras pelea, Po descubrirá su verdadero origen.</desc>
+  </programme>
+  <programme start="20261222183000 -0600" stop="20261222203000 -0600" channel="canal.5">
+    <title lang="es">Salven a Santa</title>
+    <desc lang="es">El pequeño Tom descubre a Papá Noel en el cobertizo de su jardín. Ha tenido un accidente probando su nuevo trineo y tiene que regresar a Laponia.</desc>
+  </programme>
+  <programme start="20261222203000 -0600" stop="20261222223000 -0600" channel="canal.5">
+    <title lang="es">Mentiroso, mentiroso</title>
+    <desc lang="es">Fletcher es un abogado embaucador y mentiroso que antepone las cuestiones laborales por encima de su hijo Max. Sus problemas comenzarán cuando el niño pida, como deseo de cumpleaños, que su padre no pueda decir ninguna mentira por 24 horas.</desc>
+  </programme>
+  <programme start="20261222223000 -0600" stop="20261222233000 -0600" channel="canal.5">
+    <title lang="es">La ley y el orden: UVE</title>
+    <desc lang="es">Policial</desc>
+  </programme>
+  <programme start="20261222233000 -0600" stop="20261223000000 -0600" channel="canal.5">
+    <title lang="es">Contacto deportivo</title>
+    <desc lang="es">Un programa que da seguimiento a todos los equipos profesionales y deportistas poblanos. Un equipo especializado repasa los acontecimientos diarios más destacados a nivel nacional y regional.</desc>
   </programme>
   <programme start="20261223003000 -0600" stop="20261223023000 -0600" channel="canal.5">
     <title lang="es">Salven a Santa</title>
@@ -2913,6 +3147,474 @@
     <title lang="es">Duro de matar</title>
     <desc lang="es">Es la víspera de navidad y la alegría se vuelve tragedia cuando los asistentes de una fiesta de trabajo son tomados como rehenes por terroristas en Los Ángeles. El oficial McClane hará hasta lo imposible para detener a los malvivientes.</desc>
   </programme>
+  <programme start="20261221000000 -0600" stop="20261221013000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221013000 -0600" stop="20261221033000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La pelota cuadrada</title>
+    <desc lang="es">Quico presume su pelota nueva mientras todos se confunden. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221033000 -0600" stop="20261221043000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El señor Barriga viene a cobrar la renta</title>
+    <desc lang="es">Don Ramón busca la manera de esconderse. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221043000 -0600" stop="20261221050000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221050000 -0600" stop="20261221070000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El señor Barriga viene a cobrar la renta</title>
+    <desc lang="es">Don Ramón busca la manera de esconderse. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221070000 -0600" stop="20261221080000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Espíritus chocarreros</title>
+    <desc lang="es">Noche de sustos y confusiones en la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221080000 -0600" stop="20261221083000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La pelota cuadrada</title>
+    <desc lang="es">Quico presume su pelota nueva mientras todos se confunden. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221083000 -0600" stop="20261221103000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La escuelita del Profesor Jirafales</title>
+    <desc lang="es">Respuestas disparatadas y clases inolvidables. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221103000 -0600" stop="20261221123000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221123000 -0600" stop="20261221133000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Espíritus chocarreros</title>
+    <desc lang="es">Noche de sustos y confusiones en la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221133000 -0600" stop="20261221143000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221143000 -0600" stop="20261221153000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221153000 -0600" stop="20261221163000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La pelota cuadrada</title>
+    <desc lang="es">Quico presume su pelota nueva mientras todos se confunden. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221163000 -0600" stop="20261221170000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221170000 -0600" stop="20261221190000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La escuelita del Profesor Jirafales</title>
+    <desc lang="es">Respuestas disparatadas y clases inolvidables. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221190000 -0600" stop="20261221200000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221200000 -0600" stop="20261221210000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La pelota cuadrada</title>
+    <desc lang="es">Quico presume su pelota nueva mientras todos se confunden. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221210000 -0600" stop="20261221223000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221223000 -0600" stop="20261221233000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La pelota cuadrada</title>
+    <desc lang="es">Quico presume su pelota nueva mientras todos se confunden. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261221233000 -0600" stop="20261222000000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222000000 -0600" stop="20261222003000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El cumpleaños de Quico</title>
+    <desc lang="es">Fiesta en la vecindad con piñata y malentendidos. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222003000 -0600" stop="20261222020000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La pelota cuadrada</title>
+    <desc lang="es">Quico presume su pelota nueva mientras todos se confunden. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222020000 -0600" stop="20261222030000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222030000 -0600" stop="20261222050000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222050000 -0600" stop="20261222070000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222070000 -0600" stop="20261222090000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222090000 -0600" stop="20261222110000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222110000 -0600" stop="20261222130000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222130000 -0600" stop="20261222150000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222150000 -0600" stop="20261222170000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222170000 -0600" stop="20261222173000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La escuelita del Profesor Jirafales</title>
+    <desc lang="es">Respuestas disparatadas y clases inolvidables. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222173000 -0600" stop="20261222183000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222183000 -0600" stop="20261222203000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222203000 -0600" stop="20261222223000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222223000 -0600" stop="20261222233000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261222233000 -0600" stop="20261223000000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La pelota cuadrada</title>
+    <desc lang="es">Quico presume su pelota nueva mientras todos se confunden. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223000000 -0600" stop="20261223003000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Espíritus chocarreros</title>
+    <desc lang="es">Noche de sustos y confusiones en la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223003000 -0600" stop="20261223013000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La pelota cuadrada</title>
+    <desc lang="es">Quico presume su pelota nueva mientras todos se confunden. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223013000 -0600" stop="20261223023000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223023000 -0600" stop="20261223033000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El señor Barriga viene a cobrar la renta</title>
+    <desc lang="es">Don Ramón busca la manera de esconderse. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223033000 -0600" stop="20261223050000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El cumpleaños de Quico</title>
+    <desc lang="es">Fiesta en la vecindad con piñata y malentendidos. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223050000 -0600" stop="20261223060000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La escuelita del Profesor Jirafales</title>
+    <desc lang="es">Respuestas disparatadas y clases inolvidables. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223060000 -0600" stop="20261223063000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La pelota cuadrada</title>
+    <desc lang="es">Quico presume su pelota nueva mientras todos se confunden. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223063000 -0600" stop="20261223073000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El cumpleaños de Quico</title>
+    <desc lang="es">Fiesta en la vecindad con piñata y malentendidos. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223073000 -0600" stop="20261223090000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223090000 -0600" stop="20261223100000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La escuelita del Profesor Jirafales</title>
+    <desc lang="es">Respuestas disparatadas y clases inolvidables. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223100000 -0600" stop="20261223110000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El señor Barriga viene a cobrar la renta</title>
+    <desc lang="es">Don Ramón busca la manera de esconderse. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223110000 -0600" stop="20261223113000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223113000 -0600" stop="20261223130000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Espíritus chocarreros</title>
+    <desc lang="es">Noche de sustos y confusiones en la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223130000 -0600" stop="20261223140000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El cumpleaños de Quico</title>
+    <desc lang="es">Fiesta en la vecindad con piñata y malentendidos. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223140000 -0600" stop="20261223143000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223143000 -0600" stop="20261223153000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La escuelita del Profesor Jirafales</title>
+    <desc lang="es">Respuestas disparatadas y clases inolvidables. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223153000 -0600" stop="20261223173000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Espíritus chocarreros</title>
+    <desc lang="es">Noche de sustos y confusiones en la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223173000 -0600" stop="20261223183000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El cumpleaños de Quico</title>
+    <desc lang="es">Fiesta en la vecindad con piñata y malentendidos. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223183000 -0600" stop="20261223193000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223193000 -0600" stop="20261223203000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223203000 -0600" stop="20261223213000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223213000 -0600" stop="20261223230000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223230000 -0600" stop="20261223233000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El señor Barriga viene a cobrar la renta</title>
+    <desc lang="es">Don Ramón busca la manera de esconderse. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261223233000 -0600" stop="20261224000000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224000000 -0600" stop="20261224003000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El señor Barriga viene a cobrar la renta</title>
+    <desc lang="es">Don Ramón busca la manera de esconderse. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224003000 -0600" stop="20261224013000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La escuelita del Profesor Jirafales</title>
+    <desc lang="es">Respuestas disparatadas y clases inolvidables. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224013000 -0600" stop="20261224023000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224023000 -0600" stop="20261224033000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224033000 -0600" stop="20261224050000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224050000 -0600" stop="20261224060000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224060000 -0600" stop="20261224070000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224070000 -0600" stop="20261224090000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El cumpleaños de Quico</title>
+    <desc lang="es">Fiesta en la vecindad con piñata y malentendidos. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224090000 -0600" stop="20261224100000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224100000 -0600" stop="20261224110000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Espíritus chocarreros</title>
+    <desc lang="es">Noche de sustos y confusiones en la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224110000 -0600" stop="20261224123000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224123000 -0600" stop="20261224143000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Espíritus chocarreros</title>
+    <desc lang="es">Noche de sustos y confusiones en la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224143000 -0600" stop="20261224163000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La pelota cuadrada</title>
+    <desc lang="es">Quico presume su pelota nueva mientras todos se confunden. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224163000 -0600" stop="20261224180000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224180000 -0600" stop="20261224190000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224190000 -0600" stop="20261224200000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224200000 -0600" stop="20261224213000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La escuelita del Profesor Jirafales</title>
+    <desc lang="es">Respuestas disparatadas y clases inolvidables. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224213000 -0600" stop="20261224223000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224223000 -0600" stop="20261224233000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261224233000 -0600" stop="20261225000000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La escuelita del Profesor Jirafales</title>
+    <desc lang="es">Respuestas disparatadas y clases inolvidables. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225000000 -0600" stop="20261225013000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225013000 -0600" stop="20261225023000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El señor Barriga viene a cobrar la renta</title>
+    <desc lang="es">Don Ramón busca la manera de esconderse. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225023000 -0600" stop="20261225030000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225030000 -0600" stop="20261225043000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La pelota cuadrada</title>
+    <desc lang="es">Quico presume su pelota nueva mientras todos se confunden. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225043000 -0600" stop="20261225063000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225063000 -0600" stop="20261225080000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225080000 -0600" stop="20261225090000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225090000 -0600" stop="20261225100000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225100000 -0600" stop="20261225113000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El señor Barriga viene a cobrar la renta</title>
+    <desc lang="es">Don Ramón busca la manera de esconderse. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225113000 -0600" stop="20261225130000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225130000 -0600" stop="20261225140000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225140000 -0600" stop="20261225143000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225143000 -0600" stop="20261225153000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El señor Barriga viene a cobrar la renta</title>
+    <desc lang="es">Don Ramón busca la manera de esconderse. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225153000 -0600" stop="20261225173000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225173000 -0600" stop="20261225193000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225193000 -0600" stop="20261225203000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225203000 -0600" stop="20261225213000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225213000 -0600" stop="20261225230000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261225230000 -0600" stop="20261226000000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Espíritus chocarreros</title>
+    <desc lang="es">Noche de sustos y confusiones en la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226000000 -0600" stop="20261226010000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226010000 -0600" stop="20261226023000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Don Ramón ropavejero</title>
+    <desc lang="es">Don Ramón intenta ganarse la vida con negocios improvisados. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226023000 -0600" stop="20261226043000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Espíritus chocarreros</title>
+    <desc lang="es">Noche de sustos y confusiones en la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226043000 -0600" stop="20261226060000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226060000 -0600" stop="20261226073000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La escuelita del Profesor Jirafales</title>
+    <desc lang="es">Respuestas disparatadas y clases inolvidables. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226073000 -0600" stop="20261226083000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226083000 -0600" stop="20261226090000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226090000 -0600" stop="20261226110000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: El señor Barriga viene a cobrar la renta</title>
+    <desc lang="es">Don Ramón busca la manera de esconderse. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226110000 -0600" stop="20261226120000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La escuelita del Profesor Jirafales</title>
+    <desc lang="es">Respuestas disparatadas y clases inolvidables. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226120000 -0600" stop="20261226123000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226123000 -0600" stop="20261226133000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: La vecindad en problemas</title>
+    <desc lang="es">Enredos y travesuras en el patio de la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226133000 -0600" stop="20261226150000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226150000 -0600" stop="20261226170000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Espíritus chocarreros</title>
+    <desc lang="es">Noche de sustos y confusiones en la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226170000 -0600" stop="20261226180000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226180000 -0600" stop="20261226200000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Los churros de Doña Florinda</title>
+    <desc lang="es">El Chavo y Quico se meten en aprietos con los churros. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226200000 -0600" stop="20261226220000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Acapulco</title>
+    <desc lang="es">Vacaciones inolvidables en la playa con toda la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226220000 -0600" stop="20261226230000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Espíritus chocarreros</title>
+    <desc lang="es">Noche de sustos y confusiones en la vecindad. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
+  <programme start="20261226230000 -0600" stop="20261227000000 -0600" channel="ElChavoTV.mx@HD">
+    <title lang="es">El Chavo: Aguas frescas</title>
+    <desc lang="es">El puesto de aguas frescas de sabor a jamaica, limón y tamarindo. (El Chavo TV (720p) · Especial: El Chavo del 8)</desc>
+  </programme>
   <programme start="20261221003200 -0600" stop="20261221022900 -0600" channel="hbo.family">
     <title lang="es">El cazador y la reina de hielo</title>
     <desc lang="es">Freya, la hermana de la reina Ravenna, que huyó del reino, descubre que un miembro de su legión de cazadores, Eric, y la guerrera Sara, han incumplido la única regla impuesta a los soldados: desterrar el amor eternamente de sus corazones.</desc>
@@ -3177,6 +3879,294 @@
     <title lang="es">Hotel Transylvania 3: Monstruos de vacaciones</title>
     <desc lang="es">Nuestra familia de monstruos favorita se embarca en un crucero de lujo para que por fin Drac pueda tomarse un descanso de proveer de vacaciones al resto en el hotel.</desc>
   </programme>
+  <programme start="20261221000000 -0600" stop="20261221020000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221020000 -0600" stop="20261221040000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Clásicos</title>
+    <desc lang="es">Repetición de entregas clásicas de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221040000 -0600" stop="20261221060000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Lo Mejor</title>
+    <desc lang="es">Selección de los mejores momentos de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221080000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Maratón</title>
+    <desc lang="es">Bloque continuo con episodios de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221080000 -0600" stop="20261221100000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221100000 -0600" stop="20261221120000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221120000 -0600" stop="20261221140000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221140000 -0600" stop="20261221160000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Clásicos</title>
+    <desc lang="es">Repetición de entregas clásicas de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221160000 -0600" stop="20261221180000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221180000 -0600" stop="20261221200000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Lo Mejor</title>
+    <desc lang="es">Selección de los mejores momentos de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221200000 -0600" stop="20261221220000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Clásicos</title>
+    <desc lang="es">Repetición de entregas clásicas de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261221220000 -0600" stop="20261222000000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 1</title>
+    <desc lang="es">Emisión destacada de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222000000 -0600" stop="20261222020000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222020000 -0600" stop="20261222040000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Especial del Día</title>
+    <desc lang="es">Presentación especial en Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222040000 -0600" stop="20261222060000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222060000 -0600" stop="20261222080000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Lo Mejor</title>
+    <desc lang="es">Selección de los mejores momentos de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222080000 -0600" stop="20261222100000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222100000 -0600" stop="20261222120000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Especial del Día</title>
+    <desc lang="es">Presentación especial en Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222120000 -0600" stop="20261222140000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Maratón</title>
+    <desc lang="es">Bloque continuo con episodios de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222140000 -0600" stop="20261222160000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Clásicos</title>
+    <desc lang="es">Repetición de entregas clásicas de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222160000 -0600" stop="20261222180000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222180000 -0600" stop="20261222200000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 1</title>
+    <desc lang="es">Emisión destacada de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222200000 -0600" stop="20261222220000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261222220000 -0600" stop="20261223000000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Maratón</title>
+    <desc lang="es">Bloque continuo con episodios de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223000000 -0600" stop="20261223020000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Clásicos</title>
+    <desc lang="es">Repetición de entregas clásicas de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223020000 -0600" stop="20261223040000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223040000 -0600" stop="20261223060000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223060000 -0600" stop="20261223080000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Clásicos</title>
+    <desc lang="es">Repetición de entregas clásicas de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223080000 -0600" stop="20261223100000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Maratón</title>
+    <desc lang="es">Bloque continuo con episodios de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223100000 -0600" stop="20261223120000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 1</title>
+    <desc lang="es">Emisión destacada de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223120000 -0600" stop="20261223140000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Maratón</title>
+    <desc lang="es">Bloque continuo con episodios de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223140000 -0600" stop="20261223160000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Lo Mejor</title>
+    <desc lang="es">Selección de los mejores momentos de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223160000 -0600" stop="20261223180000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223180000 -0600" stop="20261223200000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Lo Mejor</title>
+    <desc lang="es">Selección de los mejores momentos de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223200000 -0600" stop="20261223220000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261223220000 -0600" stop="20261224000000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 1</title>
+    <desc lang="es">Emisión destacada de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224000000 -0600" stop="20261224020000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224020000 -0600" stop="20261224040000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224040000 -0600" stop="20261224060000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Maratón</title>
+    <desc lang="es">Bloque continuo con episodios de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224060000 -0600" stop="20261224080000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Especial del Día</title>
+    <desc lang="es">Presentación especial en Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224080000 -0600" stop="20261224100000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224100000 -0600" stop="20261224120000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224120000 -0600" stop="20261224140000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Lo Mejor</title>
+    <desc lang="es">Selección de los mejores momentos de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224140000 -0600" stop="20261224160000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Clásicos</title>
+    <desc lang="es">Repetición de entregas clásicas de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224160000 -0600" stop="20261224180000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Maratón</title>
+    <desc lang="es">Bloque continuo con episodios de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224180000 -0600" stop="20261224200000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Especial del Día</title>
+    <desc lang="es">Presentación especial en Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224200000 -0600" stop="20261224220000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Lo Mejor</title>
+    <desc lang="es">Selección de los mejores momentos de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261224220000 -0600" stop="20261225000000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225000000 -0600" stop="20261225020000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 1</title>
+    <desc lang="es">Emisión destacada de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225020000 -0600" stop="20261225040000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Especial del Día</title>
+    <desc lang="es">Presentación especial en Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225040000 -0600" stop="20261225060000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 1</title>
+    <desc lang="es">Emisión destacada de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225060000 -0600" stop="20261225080000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Clásicos</title>
+    <desc lang="es">Repetición de entregas clásicas de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225080000 -0600" stop="20261225100000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 1</title>
+    <desc lang="es">Emisión destacada de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225100000 -0600" stop="20261225120000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Maratón</title>
+    <desc lang="es">Bloque continuo con episodios de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225120000 -0600" stop="20261225140000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 1</title>
+    <desc lang="es">Emisión destacada de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225140000 -0600" stop="20261225160000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225160000 -0600" stop="20261225180000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Maratón</title>
+    <desc lang="es">Bloque continuo con episodios de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225180000 -0600" stop="20261225200000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Clásicos</title>
+    <desc lang="es">Repetición de entregas clásicas de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225200000 -0600" stop="20261225220000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261225220000 -0600" stop="20261226000000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226000000 -0600" stop="20261226020000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Maratón</title>
+    <desc lang="es">Bloque continuo con episodios de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226020000 -0600" stop="20261226040000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 1</title>
+    <desc lang="es">Emisión destacada de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226040000 -0600" stop="20261226060000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Especial del Día</title>
+    <desc lang="es">Presentación especial en Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226060000 -0600" stop="20261226080000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226080000 -0600" stop="20261226100000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Especial del Día</title>
+    <desc lang="es">Presentación especial en Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226100000 -0600" stop="20261226120000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 1</title>
+    <desc lang="es">Emisión destacada de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226120000 -0600" stop="20261226140000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226140000 -0600" stop="20261226160000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226160000 -0600" stop="20261226180000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 1</title>
+    <desc lang="es">Emisión destacada de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226180000 -0600" stop="20261226200000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Lo Mejor</title>
+    <desc lang="es">Selección de los mejores momentos de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226200000 -0600" stop="20261226220000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 2</title>
+    <desc lang="es">Continuación de la programación de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
+  <programme start="20261226220000 -0600" stop="20261227000000 -0600" channel="HeyArnold.us@LatAm">
+    <title lang="es">Hey Arnold: Episodio 3</title>
+    <desc lang="es">Capítulo especial de Hey Arnold. (Hey Arnold! · General / Variedades)</desc>
+  </programme>
   <programme start="20261219010000 -0600" stop="20261219020000 -0600" channel="las.estrellas">
     <title lang="es">Inova</title>
   </programme>
@@ -3321,26 +4311,108 @@
   <programme start="20261222000000 -0600" stop="20261222010000 -0600" channel="las.estrellas">
     <title lang="es">Iglesia universal del Reino de Dios - Oración fuerte al Espíritu Santo</title>
   </programme>
+  <programme start="20261222000000 -0600" stop="20261222010000 -0600" channel="las.estrellas">
+    <title lang="es">Iglesia universal del Reino de Dios - Oración fuerte al Espíritu Santo</title>
+  </programme>
   <programme start="20261222010000 -0600" stop="20261222020000 -0600" channel="las.estrellas">
     <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261222010000 -0600" stop="20261222020000 -0600" channel="las.estrellas">
+    <title lang="es">Inova</title>
+    <desc lang="es">Publicidad</desc>
   </programme>
   <programme start="20261222020000 -0600" stop="20261222033000 -0600" channel="las.estrellas">
     <title lang="es">CV directo</title>
   </programme>
+  <programme start="20261222020000 -0600" stop="20261222033000 -0600" channel="las.estrellas">
+    <title lang="es">CV directo</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
   <programme start="20261222033000 -0600" stop="20261222040000 -0600" channel="las.estrellas">
     <title lang="es">Crónicas</title>
+  </programme>
+  <programme start="20261222033000 -0600" stop="20261222040000 -0600" channel="las.estrellas">
+    <title lang="es">Crónicas</title>
+    <desc lang="es">Periodístico</desc>
   </programme>
   <programme start="20261222040000 -0600" stop="20261222043000 -0600" channel="las.estrellas">
     <title lang="es">Inova</title>
   </programme>
+  <programme start="20261222040000 -0600" stop="20261222043000 -0600" channel="las.estrellas">
+    <title lang="es">Inova</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
   <programme start="20261222043000 -0600" stop="20261222050000 -0600" channel="las.estrellas">
     <title lang="es">Especial de RTC</title>
+  </programme>
+  <programme start="20261222043000 -0600" stop="20261222050000 -0600" channel="las.estrellas">
+    <title lang="es">Especial de RTC</title>
+    <desc lang="es">Interés general</desc>
   </programme>
   <programme start="20261222050000 -0600" stop="20261222053000 -0600" channel="las.estrellas">
     <title lang="es">CV directo</title>
   </programme>
+  <programme start="20261222050000 -0600" stop="20261222053000 -0600" channel="las.estrellas">
+    <title lang="es">CV directo</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
   <programme start="20261222053000 -0600" stop="20261222060000 -0600" channel="las.estrellas">
     <title lang="es">Farmacias similares</title>
+  </programme>
+  <programme start="20261222053000 -0600" stop="20261222060000 -0600" channel="las.estrellas">
+    <title lang="es">Farmacias similares</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
+  <programme start="20261222060000 -0600" stop="20261222070000 -0600" channel="las.estrellas">
+    <title lang="es">Las noticias</title>
+    <desc lang="es">Noticiero</desc>
+  </programme>
+  <programme start="20261222070000 -0600" stop="20261222090000 -0600" channel="las.estrellas">
+    <title lang="es">Despierta</title>
+    <desc lang="es">Noticiero</desc>
+  </programme>
+  <programme start="20261222090000 -0600" stop="20261222120000 -0600" channel="las.estrellas">
+    <title lang="es">Hoy</title>
+    <desc lang="es">Magazine</desc>
+  </programme>
+  <programme start="20261222120000 -0600" stop="20261222133000 -0600" channel="las.estrellas">
+    <title lang="es">¡Cuéntamelo ya!</title>
+    <desc lang="es">Espectáculo</desc>
+  </programme>
+  <programme start="20261222133000 -0600" stop="20261222143000 -0600" channel="las.estrellas">
+    <title lang="es">El Chavo</title>
+    <desc lang="es">Comedia</desc>
+  </programme>
+  <programme start="20261222143000 -0600" stop="20261222163000 -0600" channel="las.estrellas">
+    <title lang="es">Contrato de corazones, tú y yo</title>
+    <desc lang="es">Drama</desc>
+  </programme>
+  <programme start="20261222163000 -0600" stop="20261222183000 -0600" channel="las.estrellas">
+    <title lang="es">Mi corazón es tuyo</title>
+    <desc lang="es">Comedia</desc>
+  </programme>
+  <programme start="20261222183000 -0600" stop="20261222193000 -0600" channel="las.estrellas">
+    <title lang="es">Infinito amor</title>
+    <desc lang="es">Telenovela</desc>
+  </programme>
+  <programme start="20261222193000 -0600" stop="20261222203000 -0600" channel="las.estrellas">
+    <title lang="es">La rosa de Guadalupe</title>
+    <desc lang="es">Drama</desc>
+  </programme>
+  <programme start="20261222203000 -0600" stop="20261222213000 -0600" channel="las.estrellas">
+    <title lang="es">Sabor a ti, entre historias y secretos</title>
+    <desc lang="es">Telenovela</desc>
+  </programme>
+  <programme start="20261222213000 -0600" stop="20261222223000 -0600" channel="las.estrellas">
+    <title lang="es">Tierra de amor y coraje</title>
+    <desc lang="es">Telenovela</desc>
+  </programme>
+  <programme start="20261222223000 -0600" stop="20261222230000 -0600" channel="las.estrellas">
+    <title lang="es">En punto con Enrique Acevedo</title>
+    <desc lang="es">Noticiero</desc>
+  </programme>
+  <programme start="20261222230000 -0600" stop="20261223000000 -0600" channel="las.estrellas">
+    <title lang="es">Traicionados</title>
   </programme>
   <programme start="20261219000000 -0600" stop="20261219050000 -0600" channel="los.pitufos">
     <title lang="es">Los Pitufos</title>
@@ -3362,6 +4434,294 @@
   </programme>
   <programme start="20261221010000 -0600" stop="20261221230000 -0600" channel="los.pitufos">
     <title lang="es">Los Pitufos</title>
+  </programme>
+  <programme start="20261221000000 -0600" stop="20261221020000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261221020000 -0600" stop="20261221040000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Aventuras Animadas</title>
+    <desc lang="es">Diversión y aprendizaje con los personajes favoritos. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261221040000 -0600" stop="20261221060000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Misión Espacial Kids</title>
+    <desc lang="es">Viajes intergalácticos llenos de risas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221080000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Hora de Caricaturas</title>
+    <desc lang="es">Bloque clásico de episodios llenos de humor. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261221080000 -0600" stop="20261221100000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Exploradores Curiosos</title>
+    <desc lang="es">Descubriendo cómo funcionan las cosas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261221100000 -0600" stop="20261221120000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Taller Creativo</title>
+    <desc lang="es">Manualidades fáciles y divertidas en casa. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261221120000 -0600" stop="20261221140000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Mundo de Mascotas</title>
+    <desc lang="es">Travesuras y amistad en el parque. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261221140000 -0600" stop="20261221160000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Hora de Caricaturas</title>
+    <desc lang="es">Bloque clásico de episodios llenos de humor. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261221160000 -0600" stop="20261221180000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261221180000 -0600" stop="20261221200000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Taller Creativo</title>
+    <desc lang="es">Manualidades fáciles y divertidas en casa. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261221200000 -0600" stop="20261221220000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261221220000 -0600" stop="20261222000000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Exploradores Curiosos</title>
+    <desc lang="es">Descubriendo cómo funcionan las cosas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222000000 -0600" stop="20261222020000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222020000 -0600" stop="20261222040000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Héroes en Acción</title>
+    <desc lang="es">Un equipo valiente protege la ciudad de nuevos retos. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222040000 -0600" stop="20261222060000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222060000 -0600" stop="20261222080000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Exploradores Curiosos</title>
+    <desc lang="es">Descubriendo cómo funcionan las cosas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222080000 -0600" stop="20261222100000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222100000 -0600" stop="20261222120000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Misión Espacial Kids</title>
+    <desc lang="es">Viajes intergalácticos llenos de risas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222120000 -0600" stop="20261222140000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Taller Creativo</title>
+    <desc lang="es">Manualidades fáciles y divertidas en casa. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222140000 -0600" stop="20261222160000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222160000 -0600" stop="20261222180000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Exploradores Curiosos</title>
+    <desc lang="es">Descubriendo cómo funcionan las cosas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222180000 -0600" stop="20261222200000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222200000 -0600" stop="20261222220000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261222220000 -0600" stop="20261223000000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Hora de Caricaturas</title>
+    <desc lang="es">Bloque clásico de episodios llenos de humor. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223000000 -0600" stop="20261223020000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223020000 -0600" stop="20261223040000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Misión Espacial Kids</title>
+    <desc lang="es">Viajes intergalácticos llenos de risas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223040000 -0600" stop="20261223060000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223060000 -0600" stop="20261223080000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Héroes en Acción</title>
+    <desc lang="es">Un equipo valiente protege la ciudad de nuevos retos. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223080000 -0600" stop="20261223100000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223100000 -0600" stop="20261223120000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Exploradores Curiosos</title>
+    <desc lang="es">Descubriendo cómo funcionan las cosas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223120000 -0600" stop="20261223140000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223140000 -0600" stop="20261223160000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Mundo de Mascotas</title>
+    <desc lang="es">Travesuras y amistad en el parque. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223160000 -0600" stop="20261223180000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Aventuras Animadas</title>
+    <desc lang="es">Diversión y aprendizaje con los personajes favoritos. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223180000 -0600" stop="20261223200000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223200000 -0600" stop="20261223220000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Hora de Caricaturas</title>
+    <desc lang="es">Bloque clásico de episodios llenos de humor. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261223220000 -0600" stop="20261224000000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224000000 -0600" stop="20261224020000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Aventuras Animadas</title>
+    <desc lang="es">Diversión y aprendizaje con los personajes favoritos. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224020000 -0600" stop="20261224040000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224040000 -0600" stop="20261224060000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224060000 -0600" stop="20261224080000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224080000 -0600" stop="20261224100000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224100000 -0600" stop="20261224120000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224120000 -0600" stop="20261224140000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Taller Creativo</title>
+    <desc lang="es">Manualidades fáciles y divertidas en casa. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224140000 -0600" stop="20261224160000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Héroes en Acción</title>
+    <desc lang="es">Un equipo valiente protege la ciudad de nuevos retos. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224160000 -0600" stop="20261224180000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Buenas Noches, Pequeños</title>
+    <desc lang="es">Cuentos tranquilos para ir a dormir. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224180000 -0600" stop="20261224200000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Taller Creativo</title>
+    <desc lang="es">Manualidades fáciles y divertidas en casa. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224200000 -0600" stop="20261224220000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Exploradores Curiosos</title>
+    <desc lang="es">Descubriendo cómo funcionan las cosas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261224220000 -0600" stop="20261225000000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Taller Creativo</title>
+    <desc lang="es">Manualidades fáciles y divertidas en casa. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225000000 -0600" stop="20261225020000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225020000 -0600" stop="20261225040000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Misión Espacial Kids</title>
+    <desc lang="es">Viajes intergalácticos llenos de risas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225040000 -0600" stop="20261225060000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225060000 -0600" stop="20261225080000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Aventuras Animadas</title>
+    <desc lang="es">Diversión y aprendizaje con los personajes favoritos. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225080000 -0600" stop="20261225100000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Hora de Caricaturas</title>
+    <desc lang="es">Bloque clásico de episodios llenos de humor. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225100000 -0600" stop="20261225120000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Misión Espacial Kids</title>
+    <desc lang="es">Viajes intergalácticos llenos de risas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225120000 -0600" stop="20261225140000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Taller Creativo</title>
+    <desc lang="es">Manualidades fáciles y divertidas en casa. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225140000 -0600" stop="20261225160000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Mundo de Mascotas</title>
+    <desc lang="es">Travesuras y amistad en el parque. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225160000 -0600" stop="20261225180000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225180000 -0600" stop="20261225200000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Taller Creativo</title>
+    <desc lang="es">Manualidades fáciles y divertidas en casa. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225200000 -0600" stop="20261225220000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Buenas Noches, Pequeños</title>
+    <desc lang="es">Cuentos tranquilos para ir a dormir. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261225220000 -0600" stop="20261226000000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Misión Espacial Kids</title>
+    <desc lang="es">Viajes intergalácticos llenos de risas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226000000 -0600" stop="20261226020000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Exploradores Curiosos</title>
+    <desc lang="es">Descubriendo cómo funcionan las cosas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226020000 -0600" stop="20261226040000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Taller Creativo</title>
+    <desc lang="es">Manualidades fáciles y divertidas en casa. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226040000 -0600" stop="20261226060000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Mundo de Mascotas</title>
+    <desc lang="es">Travesuras y amistad en el parque. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226060000 -0600" stop="20261226080000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Exploradores Curiosos</title>
+    <desc lang="es">Descubriendo cómo funcionan las cosas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226080000 -0600" stop="20261226100000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Mundo de Mascotas</title>
+    <desc lang="es">Travesuras y amistad en el parque. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226100000 -0600" stop="20261226120000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Héroes en Acción</title>
+    <desc lang="es">Un equipo valiente protege la ciudad de nuevos retos. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226120000 -0600" stop="20261226140000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Exploradores Curiosos</title>
+    <desc lang="es">Descubriendo cómo funcionan las cosas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226140000 -0600" stop="20261226160000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226160000 -0600" stop="20261226180000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Buenas Noches, Pequeños</title>
+    <desc lang="es">Cuentos tranquilos para ir a dormir. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226180000 -0600" stop="20261226200000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">El Club de los Pequeños</title>
+    <desc lang="es">Juegos, canciones y cuentos para imaginar. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226200000 -0600" stop="20261226220000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Buenas Noches, Pequeños</title>
+    <desc lang="es">Cuentos tranquilos para ir a dormir. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
+  </programme>
+  <programme start="20261226220000 -0600" stop="20261227000000 -0600" channel="NickelodeonClasico.us@LatAm">
+    <title lang="es">Fábulas y Cuentos</title>
+    <desc lang="es">Historias clásicas con grandes enseñanzas. (Nickelodeon Clasico (720p) · Infantil / Animación)</desc>
   </programme>
   <programme start="20261219000000 -0600" stop="20261219020000 -0600" channel="survivor">
     <title lang="es">Tarde de Entretenimiento</title>
