@@ -777,466 +777,146 @@
   <programme start="20261221060000 -0600" stop="20261221233000 -0600" channel="aym.sports">
     <title lang="es">Sports</title>
   </programme>
-  <programme start="20261219010000 -0600" stop="20261219050000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261219050000 -0600" stop="20261219051500 -0600" channel="azteca.7">
-    <title lang="es">Barras de ajuste</title>
-  </programme>
-  <programme start="20261219051500 -0600" stop="20261219053000 -0600" channel="azteca.7">
-    <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261219053000 -0600" stop="20261219060000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261219060000 -0600" stop="20261219070000 -0600" channel="azteca.7">
-    <title lang="es">Los Fixis</title>
-  </programme>
-  <programme start="20261219060000 -0600" stop="20261219061500 -0600" channel="azteca.7">
-    <title lang="es">Los Ositos Cariñosos</title>
-  </programme>
-  <programme start="20261219061500 -0600" stop="20261219064500 -0600" channel="azteca.7">
-    <title lang="es">Esme &amp; Roy</title>
-  </programme>
-  <programme start="20261219064500 -0600" stop="20261219083000 -0600" channel="azteca.7">
-    <title lang="es">Perros espaciales: aventura a la Luna</title>
-  </programme>
-  <programme start="20261219070000 -0600" stop="20261219080000 -0600" channel="azteca.7">
-    <title lang="es">Esme &amp; Roy</title>
-  </programme>
-  <programme start="20261219080000 -0600" stop="20261219081500 -0600" channel="azteca.7">
-    <title lang="es">Los Ositos Cariñosos</title>
-  </programme>
-  <programme start="20261219081500 -0600" stop="20261219091500 -0600" channel="azteca.7">
-    <title lang="es">Pokémon</title>
-  </programme>
-  <programme start="20261219083000 -0600" stop="20261219104500 -0600" channel="azteca.7">
-    <title lang="es">Minicampeones</title>
-  </programme>
-  <programme start="20261219091500 -0600" stop="20261219131500 -0600" channel="azteca.7">
-    <title lang="es">Smallville</title>
-  </programme>
-  <programme start="20261219104500 -0600" stop="20261219124500 -0600" channel="azteca.7">
-    <title lang="es">Después de la Tierra</title>
-  </programme>
-  <programme start="20261219124500 -0600" stop="20261219151500 -0600" channel="azteca.7">
-    <title lang="es">Linterna Verde</title>
-  </programme>
-  <programme start="20261219131500 -0600" stop="20261219151500 -0600" channel="azteca.7">
-    <title lang="es">Fuego en el cielo</title>
-  </programme>
-  <programme start="20261219151500 -0600" stop="20261219174500 -0600" channel="azteca.7">
-    <title lang="es">El día después de mañana</title>
-  </programme>
-  <programme start="20261219151500 -0600" stop="20261219183000 -0600" channel="azteca.7">
-    <title lang="es">Día de la Independencia</title>
-  </programme>
-  <programme start="20261219174500 -0600" stop="20261219200000 -0600" channel="azteca.7">
-    <title lang="es">La carretera de hielo</title>
-  </programme>
-  <programme start="20261219183000 -0600" stop="20261219214500 -0600" channel="azteca.7">
-    <title lang="es">Vengadores: Guerra infinita</title>
-  </programme>
-  <programme start="20261219200000 -0600" stop="20261219230000 -0600" channel="azteca.7">
-    <title lang="es">Dra. Lucía, un don extraordinario</title>
-  </programme>
-  <programme start="20261219214500 -0600" stop="20261220003000 -0600" channel="azteca.7">
-    <title lang="es">Doctor Strange en el multiverso de la locura</title>
-  </programme>
-  <programme start="20261219230000 -0600" stop="20261220000000 -0600" channel="azteca.7">
-    <title lang="es">José &apos;Azulito&apos; Ramírez vs. José López</title>
-  </programme>
-  <programme start="20261220000000 -0600" stop="20261220010000 -0600" channel="azteca.7">
-    <title lang="es">Leyendas de Box Azteca</title>
-  </programme>
-  <programme start="20261220003000 -0600" stop="20261220010000 -0600" channel="azteca.7">
-    <title lang="es">Farmacias similares</title>
-  </programme>
-  <programme start="20261220010000 -0600" stop="20261220050000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261220050000 -0600" stop="20261220051500 -0600" channel="azteca.7">
-    <title lang="es">Barras de ajuste</title>
-  </programme>
-  <programme start="20261220051500 -0600" stop="20261220053000 -0600" channel="azteca.7">
-    <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261220053000 -0600" stop="20261220060000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261220060000 -0600" stop="20261220061500 -0600" channel="azteca.7">
-    <title lang="es">Los Ositos Cariñosos</title>
-  </programme>
-  <programme start="20261220061500 -0600" stop="20261220064500 -0600" channel="azteca.7">
-    <title lang="es">Esme &amp; Roy</title>
-  </programme>
-  <programme start="20261220064500 -0600" stop="20261220083000 -0600" channel="azteca.7">
-    <title lang="es">Perros espaciales: aventura a la Luna</title>
-  </programme>
-  <programme start="20261220083000 -0600" stop="20261220104500 -0600" channel="azteca.7">
-    <title lang="es">Minicampeones</title>
-  </programme>
-  <programme start="20261220104500 -0600" stop="20261220124500 -0600" channel="azteca.7">
-    <title lang="es">Después de la Tierra</title>
-  </programme>
-  <programme start="20261220124500 -0600" stop="20261220151500 -0600" channel="azteca.7">
-    <title lang="es">Linterna Verde</title>
-  </programme>
-  <programme start="20261220151500 -0600" stop="20261220183000 -0600" channel="azteca.7">
-    <title lang="es">Día de la Independencia</title>
-  </programme>
-  <programme start="20261220183000 -0600" stop="20261220214500 -0600" channel="azteca.7">
-    <title lang="es">Vengadores: Guerra infinita</title>
-  </programme>
-  <programme start="20261220214500 -0600" stop="20261221003000 -0600" channel="azteca.7">
-    <title lang="es">Doctor Strange en el multiverso de la locura</title>
-  </programme>
-  <programme start="20261221003000 -0600" stop="20261221010000 -0600" channel="azteca.7">
-    <title lang="es">Farmacias similares</title>
-  </programme>
-  <programme start="20261221010000 -0600" stop="20261221050000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261221050000 -0600" stop="20261221051500 -0600" channel="azteca.7">
-    <title lang="es">Barras de ajuste</title>
-  </programme>
-  <programme start="20261221051500 -0600" stop="20261221053000 -0600" channel="azteca.7">
-    <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261221053000 -0600" stop="20261221060000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261221060000 -0600" stop="20261221063000 -0600" channel="azteca.7">
-    <title lang="es">Bernard</title>
-  </programme>
-  <programme start="20261221063000 -0600" stop="20261221070000 -0600" channel="azteca.7">
-    <title lang="es">Daniel Tigre</title>
-  </programme>
-  <programme start="20261221070000 -0600" stop="20261221073000 -0600" channel="azteca.7">
-    <title lang="es">Spidey y sus sorprendentes amigos</title>
-  </programme>
-  <programme start="20261221073000 -0600" stop="20261221080000 -0600" channel="azteca.7">
-    <title lang="es">La casa de Mickey Mouse de Disney</title>
-  </programme>
-  <programme start="20261221080000 -0600" stop="20261221083000 -0600" channel="azteca.7">
-    <title lang="es">El show de Snoopy</title>
-  </programme>
-  <programme start="20261221083000 -0600" stop="20261221090000 -0600" channel="azteca.7">
-    <title lang="es">Bluey</title>
-  </programme>
-  <programme start="20261221090000 -0600" stop="20261221103000 -0600" channel="azteca.7">
-    <title lang="es">Masha y el oso</title>
-  </programme>
-  <programme start="20261221103000 -0600" stop="20261221120000 -0600" channel="azteca.7">
+  <programme start="20261223100000 -0600" stop="20261223113000 -0600" channel="azteca.7">
     <title lang="es">El nuevo show del Pájaro Loco</title>
   </programme>
-  <programme start="20261221120000 -0600" stop="20261221133000 -0600" channel="azteca.7">
+  <programme start="20261223113000 -0600" stop="20261223130000 -0600" channel="azteca.7">
     <title lang="es">El correcaminos</title>
   </programme>
-  <programme start="20261221133000 -0600" stop="20261221150000 -0600" channel="azteca.7">
+  <programme start="20261223130000 -0600" stop="20261223143000 -0600" channel="azteca.7">
     <title lang="es">El increíble mundo de Gumball</title>
   </programme>
-  <programme start="20261221150000 -0600" stop="20261221163000 -0600" channel="azteca.7">
+  <programme start="20261223143000 -0600" stop="20261223160000 -0600" channel="azteca.7">
     <title lang="es">El show de los Looney Tunes</title>
   </programme>
-  <programme start="20261221163000 -0600" stop="20261221183000 -0600" channel="azteca.7">
-    <title lang="es">El aguador</title>
-  </programme>
-  <programme start="20261221183000 -0600" stop="20261221203000 -0600" channel="azteca.7">
-    <title lang="es">Como si fuera la primera vez</title>
-  </programme>
-  <programme start="20261221203000 -0600" stop="20261221223000 -0600" channel="azteca.7">
-    <title lang="es">Son como niños 2</title>
-  </programme>
-  <programme start="20261221223000 -0600" stop="20261221233000 -0600" channel="azteca.7">
-    <title lang="es">9-1-1</title>
-  </programme>
-  <programme start="20261221233000 -0600" stop="20261222003000 -0600" channel="azteca.7">
-    <title lang="es">Un lugar en tu corazón</title>
-  </programme>
-  <programme start="20261222003000 -0600" stop="20261222050000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261222003000 -0600" stop="20261222050000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
-  </programme>
-  <programme start="20261222050000 -0600" stop="20261222051500 -0600" channel="azteca.7">
-    <title lang="es">Barras de ajuste</title>
-  </programme>
-  <programme start="20261222050000 -0600" stop="20261222051500 -0600" channel="azteca.7">
-    <title lang="es">Barras de ajuste</title>
-    <desc lang="es">Entretenimientos</desc>
-  </programme>
-  <programme start="20261222051500 -0600" stop="20261222053000 -0600" channel="azteca.7">
-    <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261222051500 -0600" stop="20261222053000 -0600" channel="azteca.7">
-    <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261222053000 -0600" stop="20261222060000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261222053000 -0600" stop="20261222060000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
-  </programme>
-  <programme start="20261222060000 -0600" stop="20261222063000 -0600" channel="azteca.7">
-    <title lang="es">Bernard</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222063000 -0600" stop="20261222070000 -0600" channel="azteca.7">
-    <title lang="es">Daniel Tigre</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222070000 -0600" stop="20261222073000 -0600" channel="azteca.7">
-    <title lang="es">Spidey y sus sorprendentes amigos</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222073000 -0600" stop="20261222080000 -0600" channel="azteca.7">
-    <title lang="es">La casa de Mickey Mouse de Disney</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222080000 -0600" stop="20261222083000 -0600" channel="azteca.7">
-    <title lang="es">El show de Snoopy</title>
-    <desc lang="es">Animación</desc>
-  </programme>
-  <programme start="20261222083000 -0600" stop="20261222090000 -0600" channel="azteca.7">
-    <title lang="es">Bluey</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222090000 -0600" stop="20261222100000 -0600" channel="azteca.7">
-    <title lang="es">Masha y el oso</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222100000 -0600" stop="20261222113000 -0600" channel="azteca.7">
-    <title lang="es">El nuevo show del Pájaro Loco</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222113000 -0600" stop="20261222130000 -0600" channel="azteca.7">
-    <title lang="es">El correcaminos</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222130000 -0600" stop="20261222143000 -0600" channel="azteca.7">
-    <title lang="es">El show de los Looney Tunes</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222143000 -0600" stop="20261222163000 -0600" channel="azteca.7">
-    <title lang="es">Angry Birds, la película</title>
-    <desc lang="es">En una isla poblada por aves felices que no vuelan, viven Red, el veloz Chuck y el volátil Bomb. Pero cuando llegan a la isla unos misteriosos cerdos verdes, estos tres marginados serán quienes averigüen qué traman los extraños visitantes.</desc>
-  </programme>
-  <programme start="20261222163000 -0600" stop="20261222183000 -0600" channel="azteca.7">
-    <title lang="es">Angry Birds 2: La película</title>
-    <desc lang="es">Los cerdos y los pájaros tendrán que unir sus fuerzas para hacer frente a Zeta, que ha venido desde su isla helada en busca de un lugar más cómodo para vivir. La vida de Red, Chuck, Bomb y Leonard esta por ponerse patas arriba.</desc>
-  </programme>
-  <programme start="20261222183000 -0600" stop="20261222204500 -0600" channel="azteca.7">
-    <title lang="es">Olé, el viaje de Ferdinand</title>
-    <desc lang="es">Ferdinand es un novillo muy tranquilo que prefiere sentarse bajo un árbol a oler las flores. Pronto su vida cambiará cuando unos hombres lo eligen equivocadamente para las corridas de toros de Madrid.</desc>
-  </programme>
-  <programme start="20261222204500 -0600" stop="20261222223000 -0600" channel="azteca.7">
-    <title lang="es">Doctor Dolittle 2</title>
-    <desc lang="es">El Dr. Dolittle ya ha asumido su capacidad para comunicarse con los animales y decide ayudar a un grupo de ellos, que puede perder su hábitat natural cuando unos desaprensivos promotores inmobiliarios se interesan por la zona.</desc>
-  </programme>
-  <programme start="20261222223000 -0600" stop="20261222233000 -0600" channel="azteca.7">
-    <title lang="es">9-1-1</title>
-    <desc lang="es">Drama</desc>
-  </programme>
-  <programme start="20261222233000 -0600" stop="20261223003000 -0600" channel="azteca.7">
-    <title lang="es">Un lugar en tu corazón</title>
-    <desc lang="es">Romántica</desc>
-  </programme>
-  <programme start="20261223003000 -0600" stop="20261223024500 -0600" channel="azteca.7">
-    <title lang="es">Olé, el viaje de Ferdinand</title>
-    <desc lang="es">Ferdinand es un novillo muy tranquilo que prefiere sentarse bajo un árbol a oler las flores. Pronto su vida cambiará cuando unos hombres lo eligen equivocadamente para las corridas de toros de Madrid.</desc>
-  </programme>
-  <programme start="20261223024500 -0600" stop="20261223043000 -0600" channel="azteca.7">
-    <title lang="es">Doctor Dolittle 2</title>
-    <desc lang="es">El Dr. Dolittle ya ha asumido su capacidad para comunicarse con los animales y decide ayudar a un grupo de ellos, que puede perder su hábitat natural cuando unos desaprensivos promotores inmobiliarios se interesan por la zona.</desc>
-  </programme>
-  <programme start="20261223043000 -0600" stop="20261223053000 -0600" channel="azteca.7">
-    <title lang="es">9-1-1</title>
-    <desc lang="es">Drama</desc>
-  </programme>
-  <programme start="20261223053000 -0600" stop="20261223063000 -0600" channel="azteca.7">
-    <title lang="es">Un lugar en tu corazón</title>
-    <desc lang="es">Romántica</desc>
-  </programme>
-  <programme start="20261223063000 -0600" stop="20261223110000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
-  </programme>
-  <programme start="20261223110000 -0600" stop="20261223111500 -0600" channel="azteca.7">
-    <title lang="es">Barras de ajuste</title>
-    <desc lang="es">Entretenimientos</desc>
-  </programme>
-  <programme start="20261223111500 -0600" stop="20261223113000 -0600" channel="azteca.7">
-    <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261223113000 -0600" stop="20261223120000 -0600" channel="azteca.7">
-    <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
-  </programme>
-  <programme start="20261223120000 -0600" stop="20261223123000 -0600" channel="azteca.7">
-    <title lang="es">Bernard</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223123000 -0600" stop="20261223130000 -0600" channel="azteca.7">
-    <title lang="es">Daniel Tigre</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223130000 -0600" stop="20261223133000 -0600" channel="azteca.7">
-    <title lang="es">Spidey y sus sorprendentes amigos</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223133000 -0600" stop="20261223140000 -0600" channel="azteca.7">
-    <title lang="es">La casa de Mickey Mouse de Disney</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223140000 -0600" stop="20261223143000 -0600" channel="azteca.7">
-    <title lang="es">El show de Snoopy</title>
-    <desc lang="es">Animación</desc>
-  </programme>
-  <programme start="20261223143000 -0600" stop="20261223150000 -0600" channel="azteca.7">
-    <title lang="es">Bluey</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223150000 -0600" stop="20261223160000 -0600" channel="azteca.7">
-    <title lang="es">Masha y el oso</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223160000 -0600" stop="20261223173000 -0600" channel="azteca.7">
-    <title lang="es">El nuevo show del Pájaro Loco</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223173000 -0600" stop="20261223190000 -0600" channel="azteca.7">
-    <title lang="es">El correcaminos</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223190000 -0600" stop="20261223203000 -0600" channel="azteca.7">
-    <title lang="es">El increíble mundo de Gumball</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223203000 -0600" stop="20261223220000 -0600" channel="azteca.7">
-    <title lang="es">El show de los Looney Tunes</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223220000 -0600" stop="20261223234500 -0600" channel="azteca.7">
+  <programme start="20261223160000 -0600" stop="20261223174500 -0600" channel="azteca.7">
     <title lang="es">Spirit: El indomable</title>
-    <desc lang="es">La vida de Lucky Prescott cambia para siempre cuando se muda de su casa en la gran ciudad a un pequeño pueblo fronterizo en el que entabla amistad con un caballo salvaje llamado Spirit.</desc>
   </programme>
-  <programme start="20261223234500 -0600" stop="20261224014500 -0600" channel="azteca.7">
+  <programme start="20261223174500 -0600" stop="20261223194500 -0600" channel="azteca.7">
     <title lang="es">El expreso polar</title>
-    <desc lang="es">Un niño se va al Polo Norte en un extraordinario tren. Este viaje asombroso le muestra la maravilla de un mundo mágico, sólo visible para los que creen en él.</desc>
   </programme>
-  <programme start="20261224014500 -0600" stop="20261224043000 -0600" channel="azteca.7">
+  <programme start="20261223194500 -0600" stop="20261223223000 -0600" channel="azteca.7">
     <title lang="es">Código: traje rojo</title>
-    <desc lang="es">Tras el secuestro de Papá Noel, nombre en clave RED ONE, el jefe de seguridad del Polo Norte debe formar equipo con el cazarrecompensas más despreciable del mundo en una misión de acción por todo el mundo para salvar la Navidad.</desc>
   </programme>
-  <programme start="20261224043000 -0600" stop="20261224053000 -0600" channel="azteca.7">
+  <programme start="20261223223000 -0600" stop="20261223233000 -0600" channel="azteca.7">
     <title lang="es">9-1-1</title>
-    <desc lang="es">Drama</desc>
   </programme>
-  <programme start="20261224053000 -0600" stop="20261224063000 -0600" channel="azteca.7">
+  <programme start="20261223233000 -0600" stop="20261224003000 -0600" channel="azteca.7">
     <title lang="es">Un lugar en tu corazón</title>
-    <desc lang="es">Romántica</desc>
   </programme>
-  <programme start="20261224063000 -0600" stop="20261224070000 -0600" channel="azteca.7">
+  <programme start="20261224003000 -0600" stop="20261224010000 -0600" channel="azteca.7">
     <title lang="es">Farmacias similares</title>
-    <desc lang="es">Publicidad</desc>
   </programme>
-  <programme start="20261224070000 -0600" stop="20261224110000 -0600" channel="azteca.7">
+  <programme start="20261224010000 -0600" stop="20261224050000 -0600" channel="azteca.7">
     <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
   </programme>
-  <programme start="20261224110000 -0600" stop="20261224111500 -0600" channel="azteca.7">
+  <programme start="20261224050000 -0600" stop="20261224051500 -0600" channel="azteca.7">
     <title lang="es">Barras de ajuste</title>
-    <desc lang="es">Entretenimientos</desc>
   </programme>
-  <programme start="20261224111500 -0600" stop="20261224113000 -0600" channel="azteca.7">
+  <programme start="20261224051500 -0600" stop="20261224053000 -0600" channel="azteca.7">
     <title lang="es">RTC</title>
   </programme>
-  <programme start="20261224113000 -0600" stop="20261224120000 -0600" channel="azteca.7">
+  <programme start="20261224053000 -0600" stop="20261224060000 -0600" channel="azteca.7">
     <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
+    <desc lang="es">Acerca de mi.tv</desc>
   </programme>
-  <programme start="20261224120000 -0600" stop="20261224133000 -0600" channel="azteca.7">
+  <programme start="20261224060000 -0600" stop="20261224073000 -0600" channel="azteca.7">
     <title lang="es">Daniel Tigre</title>
-    <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261224133000 -0600" stop="20261224140000 -0600" channel="azteca.7">
+  <programme start="20261224073000 -0600" stop="20261224080000 -0600" channel="azteca.7">
     <title lang="es">LEGO Friends: chicas con una misión</title>
-    <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261224140000 -0600" stop="20261224151500 -0600" channel="azteca.7">
+  <programme start="20261224080000 -0600" stop="20261224091500 -0600" channel="azteca.7">
     <title lang="es">Masha y el oso</title>
-    <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261224151500 -0600" stop="20261224164500 -0600" channel="azteca.7">
+  <programme start="20261224091500 -0600" stop="20261224104500 -0600" channel="azteca.7">
     <title lang="es">Hotel Transylvania: la serie</title>
-    <desc lang="es">Animación</desc>
   </programme>
-  <programme start="20261224164500 -0600" stop="20261224181500 -0600" channel="azteca.7">
+  <programme start="20261224104500 -0600" stop="20261224121500 -0600" channel="azteca.7">
     <title lang="es">LEGO Friends: el siguiente capítulo</title>
-    <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261224181500 -0600" stop="20261224200000 -0600" channel="azteca.7">
+  <programme start="20261224121500 -0600" stop="20261224140000 -0600" channel="azteca.7">
     <title lang="es">El monstruo de las nieves</title>
-    <desc lang="es">En Quebec, durante 1956, Nelly Maloye, una eminente detective novata, se cruza accidentalmente con Simon Picard, un ambicioso asistente de investigación en antropología en la universidad local.</desc>
   </programme>
-  <programme start="20261224200000 -0600" stop="20261224220000 -0600" channel="azteca.7">
-    <title lang="es">Espías a escondidas</title>
-    <desc lang="es">Luego de ser convertido en paloma, el mejor espía del mundo deberá depender de su especialista en tecnología para salvar al mundo.</desc>
+  <programme start="20261224140000 -0600" stop="20261224160000 -0600" channel="azteca.7">
+    <title lang="es">El reino de los elfos</title>
   </programme>
-  <programme start="20261224220000 -0600" stop="20261225000000 -0600" channel="azteca.7">
+  <programme start="20261224160000 -0600" stop="20261224180000 -0600" channel="azteca.7">
     <title lang="es">La nueva Cenicienta</title>
-    <desc lang="es">La adolescente Sam Montgomery vive a disposición de su egocéntrica madrastra Fiona. Ella sueña con ingresar en Princeton, pero de pronto su vida social se complica cuando conoce a su príncipe azul en internet.</desc>
   </programme>
-  <programme start="20261225000000 -0600" stop="20261225021500 -0600" channel="azteca.7">
+  <programme start="20261224180000 -0600" stop="20261224201500 -0600" channel="azteca.7">
     <title lang="es">Hoy 13, mañana 30</title>
-    <desc lang="es">Una adolescente de trece años anhela convertirse en una atractiva y exitosa mujer de treinta. Con la ayuda de un polvo mágico, su sueño se vuelve realidad, pero ya adulta deberá luchar por recuperar a su amor verdadero.</desc>
   </programme>
-  <programme start="20261225021500 -0600" stop="20261225043000 -0600" channel="azteca.7">
+  <programme start="20261224201500 -0600" stop="20261224223000 -0600" channel="azteca.7">
     <title lang="es">Last Christmas, otra oportunidad para amar</title>
-    <desc lang="es">Kate no para de tomar malas decisiones. Trabajar de elfa en una tienda de artículos navideños no le ayudará a esta aspirante a cantante. Sin embargo, ahí conocerá a Tom y su vida cambiará por completo.</desc>
   </programme>
-  <programme start="20261225043000 -0600" stop="20261225063000 -0600" channel="azteca.7">
+  <programme start="20261224223000 -0600" stop="20261225003000 -0600" channel="azteca.7">
     <title lang="es">Mike y Dave: Los busca novias</title>
-    <desc lang="es">Dos hermanos muy fiesteros ponen un anuncio online para encontrar las parejas perfectas para ir a la boda hawaiana de su hermana. Esperando una escapada salvaje, los chicos se encuentran sobrepasados por un dúo incontrolable.</desc>
   </programme>
-  <programme start="20261225063000 -0600" stop="20261225110000 -0600" channel="azteca.7">
+  <programme start="20261225003000 -0600" stop="20261225050000 -0600" channel="azteca.7">
     <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
   </programme>
-  <programme start="20261225110000 -0600" stop="20261225111500 -0600" channel="azteca.7">
+  <programme start="20261225050000 -0600" stop="20261225051500 -0600" channel="azteca.7">
     <title lang="es">Barras de ajuste</title>
-    <desc lang="es">Entretenimientos</desc>
   </programme>
-  <programme start="20261225111500 -0600" stop="20261225113000 -0600" channel="azteca.7">
+  <programme start="20261225051500 -0600" stop="20261225053000 -0600" channel="azteca.7">
     <title lang="es">RTC</title>
   </programme>
-  <programme start="20261225113000 -0600" stop="20261225120000 -0600" channel="azteca.7">
+  <programme start="20261225053000 -0600" stop="20261225060000 -0600" channel="azteca.7">
     <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
+    <desc lang="es">Acerca de mi.tv</desc>
   </programme>
-  <programme start="20261225120000 -0600" stop="20261225133000 -0600" channel="azteca.7">
+  <programme start="20261225060000 -0600" stop="20261225073000 -0600" channel="azteca.7">
     <title lang="es">Bluey</title>
-    <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225133000 -0600" stop="20261225143000 -0600" channel="azteca.7">
+  <programme start="20261225073000 -0600" stop="20261225083000 -0600" channel="azteca.7">
     <title lang="es">Masha y el oso</title>
-    <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225143000 -0600" stop="20261225153000 -0600" channel="azteca.7">
-    <title lang="es">Spirit - Cabalgando libre: una Navidad con Spirit</title>
-    <desc lang="es">Las inclemencias del tiempo y un accidente desafortunado descarrilan el viaje de Fortu y sus amigas, quienes deben encontrar la forma de llegar a casa a tiempo para celebrar la Navidad.</desc>
-  </programme>
-  <programme start="20261225153000 -0600" stop="20261225163000 -0600" channel="azteca.7">
+  <programme start="20261225083000 -0600" stop="20261225093000 -0600" channel="azteca.7">
     <title lang="es">Academia Unicornio</title>
-    <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225163000 -0600" stop="20261225233000 -0600" channel="azteca.7">
-    <title lang="es">A confirmar</title>
-    <desc lang="es">Variedades</desc>
+  <programme start="20261225093000 -0600" stop="20261225114500 -0600" channel="azteca.7">
+    <title lang="es">Milagro en la calle 8</title>
+  </programme>
+  <programme start="20261225114500 -0600" stop="20261225134500 -0600" channel="azteca.7">
+    <title lang="es">Un vecino con pocas luces</title>
+  </programme>
+  <programme start="20261225134500 -0600" stop="20261225154500 -0600" channel="azteca.7">
+    <title lang="es">Happy Feet 2: El pingüino</title>
+  </programme>
+  <programme start="20261225154500 -0600" stop="20261225161500 -0600" channel="azteca.7">
+    <title lang="es">Dragons: El regalo de furia</title>
+  </programme>
+  <programme start="20261225161500 -0600" stop="20261225164500 -0600" channel="azteca.7">
+    <title lang="es">Kung Fu Panda: El festival de invierno</title>
+  </programme>
+  <programme start="20261225164500 -0600" stop="20261225171500 -0600" channel="azteca.7">
+    <title lang="es">Shrek ogrorisa la Navidad</title>
+  </programme>
+  <programme start="20261225171500 -0600" stop="20261225190000 -0600" channel="azteca.7">
+    <title lang="es">El Grinch</title>
+  </programme>
+  <programme start="20261225190000 -0600" stop="20261225211500 -0600" channel="azteca.7">
+    <title lang="es">Mi pobre angelito</title>
+  </programme>
+  <programme start="20261225211500 -0600" stop="20261226000000 -0600" channel="azteca.7">
+    <title lang="es">Mi pobre angelito 2</title>
+  </programme>
+  <programme start="20261226000000 -0600" stop="20261226003000 -0600" channel="azteca.7">
+    <title lang="es">Kung Fu Panda: Los secretos de los maestros</title>
+  </programme>
+  <programme start="20261226003000 -0600" stop="20261226050000 -0600" channel="azteca.7">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261226050000 -0600" stop="20261226051500 -0600" channel="azteca.7">
+    <title lang="es">Barras de ajuste</title>
+  </programme>
+  <programme start="20261226051500 -0600" stop="20261226053000 -0600" channel="azteca.7">
+    <title lang="es">RTC</title>
+  </programme>
+  <programme start="20261226053000 -0600" stop="20261226060000 -0600" channel="azteca.7">
+    <title lang="es">Inova</title>
+    <desc lang="es">Acerca de mi.tv</desc>
   </programme>
   <programme start="20261219000000 -0600" stop="20261219010000 -0600" channel="azteca.clic">
     <title lang="es">Serie Policiaca</title>
@@ -2501,380 +2181,269 @@
     <title lang="es">Resumen Matutino</title>
     <desc lang="es">Titulares nacionales, clima y tránsito en tiempo real. (C4 en Alerta · Noticias)</desc>
   </programme>
-  <programme start="20261222000000 -0600" stop="20261222010000 -0600" channel="canal.5">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261222000000 -0600" stop="20261222010000 -0600" channel="canal.5">
-    <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
-  </programme>
-  <programme start="20261222010000 -0600" stop="20261222030000 -0600" channel="canal.5">
-    <title lang="es">CV directo</title>
-  </programme>
-  <programme start="20261222010000 -0600" stop="20261222030000 -0600" channel="canal.5">
-    <title lang="es">CV directo</title>
-    <desc lang="es">Publicidad</desc>
-  </programme>
-  <programme start="20261222030000 -0600" stop="20261222033000 -0600" channel="canal.5">
-    <title lang="es">Crónicas</title>
-  </programme>
-  <programme start="20261222030000 -0600" stop="20261222033000 -0600" channel="canal.5">
-    <title lang="es">Crónicas</title>
-    <desc lang="es">Periodístico</desc>
-  </programme>
-  <programme start="20261222033000 -0600" stop="20261222043000 -0600" channel="canal.5">
-    <title lang="es">CV directo</title>
-  </programme>
-  <programme start="20261222033000 -0600" stop="20261222043000 -0600" channel="canal.5">
-    <title lang="es">CV directo</title>
-    <desc lang="es">Publicidad</desc>
-  </programme>
-  <programme start="20261222043000 -0600" stop="20261222050000 -0600" channel="canal.5">
-    <title lang="es">Especial de RTC</title>
-  </programme>
-  <programme start="20261222043000 -0600" stop="20261222050000 -0600" channel="canal.5">
-    <title lang="es">Especial de RTC</title>
-    <desc lang="es">Interés general</desc>
-  </programme>
-  <programme start="20261222050000 -0600" stop="20261222060000 -0600" channel="canal.5">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261222050000 -0600" stop="20261222060000 -0600" channel="canal.5">
-    <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
-  </programme>
-  <programme start="20261222060000 -0600" stop="20261222063000 -0600" channel="canal.5">
+  <programme start="20261223060000 -0600" stop="20261223063000 -0600" channel="canal.5">
     <title lang="es">PJ Masks: héroes en pijamas</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261222063000 -0600" stop="20261222070000 -0600" channel="canal.5">
+  <programme start="20261223063000 -0600" stop="20261223070000 -0600" channel="canal.5">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222070000 -0600" stop="20261222080000 -0600" channel="canal.5">
-    <title lang="es">El Show de Bely y Beto</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222080000 -0600" stop="20261222083000 -0600" channel="canal.5">
-    <title lang="es">El reino de las rimas</title>
-    <desc lang="es">Animación</desc>
-  </programme>
-  <programme start="20261222083000 -0600" stop="20261222090000 -0600" channel="canal.5">
-    <title lang="es">Masha y el oso</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222090000 -0600" stop="20261222100000 -0600" channel="canal.5">
-    <title lang="es">Los Pitufos</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222100000 -0600" stop="20261222113000 -0600" channel="canal.5">
-    <title lang="es">Las aventuras del Gato con Botas</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222113000 -0600" stop="20261222130000 -0600" channel="canal.5">
-    <title lang="es">The Loud House</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222130000 -0600" stop="20261222143000 -0600" channel="canal.5">
-    <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222143000 -0600" stop="20261222153000 -0600" channel="canal.5">
-    <title lang="es">Bob Esponja</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261222153000 -0600" stop="20261222164500 -0600" channel="canal.5">
-    <title lang="es">El Chavo animado</title>
-    <desc lang="es">D.Animados</desc>
-  </programme>
-  <programme start="20261222164500 -0600" stop="20261222183000 -0600" channel="canal.5">
-    <title lang="es">Kung Fu Panda 2</title>
-    <desc lang="es">Po, el panda convertido en Guerrero Dragón, y los Cinco Furiosos luchan contra Lord Shen, que quiere destruir la tradición del Kung fu y conquistar China. Mientras pelea, Po descubrirá su verdadero origen.</desc>
-  </programme>
-  <programme start="20261222183000 -0600" stop="20261222203000 -0600" channel="canal.5">
-    <title lang="es">Salven a Santa</title>
-    <desc lang="es">El pequeño Tom descubre a Papá Noel en el cobertizo de su jardín. Ha tenido un accidente probando su nuevo trineo y tiene que regresar a Laponia.</desc>
-  </programme>
-  <programme start="20261222203000 -0600" stop="20261222223000 -0600" channel="canal.5">
-    <title lang="es">Mentiroso, mentiroso</title>
-    <desc lang="es">Fletcher es un abogado embaucador y mentiroso que antepone las cuestiones laborales por encima de su hijo Max. Sus problemas comenzarán cuando el niño pida, como deseo de cumpleaños, que su padre no pueda decir ninguna mentira por 24 horas.</desc>
-  </programme>
-  <programme start="20261222223000 -0600" stop="20261222233000 -0600" channel="canal.5">
-    <title lang="es">La ley y el orden: UVE</title>
-    <desc lang="es">Policial</desc>
-  </programme>
-  <programme start="20261222233000 -0600" stop="20261223000000 -0600" channel="canal.5">
-    <title lang="es">Contacto deportivo</title>
-    <desc lang="es">Un programa que da seguimiento a todos los equipos profesionales y deportistas poblanos. Un equipo especializado repasa los acontecimientos diarios más destacados a nivel nacional y regional.</desc>
-  </programme>
-  <programme start="20261223003000 -0600" stop="20261223023000 -0600" channel="canal.5">
-    <title lang="es">Salven a Santa</title>
-    <desc lang="es">El pequeño Tom descubre a Papá Noel en el cobertizo de su jardín. Ha tenido un accidente probando su nuevo trineo y tiene que regresar a Laponia.</desc>
-  </programme>
-  <programme start="20261223023000 -0600" stop="20261223043000 -0600" channel="canal.5">
-    <title lang="es">Mentiroso, mentiroso</title>
-    <desc lang="es">Fletcher es un abogado embaucador y mentiroso que antepone las cuestiones laborales por encima de su hijo Max. Sus problemas comenzarán cuando el niño pida, como deseo de cumpleaños, que su padre no pueda decir ninguna mentira por 24 horas.</desc>
-  </programme>
-  <programme start="20261223043000 -0600" stop="20261223053000 -0600" channel="canal.5">
-    <title lang="es">La ley y el orden: UVE</title>
-    <desc lang="es">Policial</desc>
-  </programme>
-  <programme start="20261223053000 -0600" stop="20261223060000 -0600" channel="canal.5">
-    <title lang="es">Contacto deportivo</title>
-    <desc lang="es">Un programa que da seguimiento a todos los equipos profesionales y deportistas poblanos. Un equipo especializado repasa los acontecimientos diarios más destacados a nivel nacional y regional.</desc>
-  </programme>
-  <programme start="20261223060000 -0600" stop="20261223070000 -0600" channel="canal.5">
-    <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
   </programme>
   <programme start="20261223070000 -0600" stop="20261223073000 -0600" channel="canal.5">
-    <title lang="es">Estatus</title>
-    <desc lang="es">Interés general</desc>
-  </programme>
-  <programme start="20261223073000 -0600" stop="20261223090000 -0600" channel="canal.5">
-    <title lang="es">CV directo</title>
-    <desc lang="es">Publicidad</desc>
-  </programme>
-  <programme start="20261223090000 -0600" stop="20261223093000 -0600" channel="canal.5">
-    <title lang="es">Crónicas</title>
-    <desc lang="es">Periodístico</desc>
-  </programme>
-  <programme start="20261223093000 -0600" stop="20261223103000 -0600" channel="canal.5">
-    <title lang="es">CV directo</title>
-    <desc lang="es">Publicidad</desc>
-  </programme>
-  <programme start="20261223103000 -0600" stop="20261223110000 -0600" channel="canal.5">
-    <title lang="es">Especial de RTC</title>
-    <desc lang="es">Interés general</desc>
-  </programme>
-  <programme start="20261223110000 -0600" stop="20261223120000 -0600" channel="canal.5">
-    <title lang="es">Inova</title>
-    <desc lang="es">Publicidad</desc>
-  </programme>
-  <programme start="20261223120000 -0600" stop="20261223123000 -0600" channel="canal.5">
-    <title lang="es">PJ Masks: héroes en pijamas</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223123000 -0600" stop="20261223130000 -0600" channel="canal.5">
-    <title lang="es">Peppa Pig</title>
-    <desc lang="es">Infantil</desc>
-  </programme>
-  <programme start="20261223130000 -0600" stop="20261223133000 -0600" channel="canal.5">
     <title lang="es">Bebés llorones: lágrimas mágicas</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261223133000 -0600" stop="20261223140000 -0600" channel="canal.5">
+  <programme start="20261223073000 -0600" stop="20261223080000 -0600" channel="canal.5">
     <title lang="es">El Show de Bely y Beto</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261223140000 -0600" stop="20261223143000 -0600" channel="canal.5">
+  <programme start="20261223080000 -0600" stop="20261223083000 -0600" channel="canal.5">
     <title lang="es">El reino de las rimas</title>
     <desc lang="es">Animación</desc>
   </programme>
-  <programme start="20261223143000 -0600" stop="20261223150000 -0600" channel="canal.5">
+  <programme start="20261223083000 -0600" stop="20261223090000 -0600" channel="canal.5">
     <title lang="es">Masha y el oso</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261223150000 -0600" stop="20261223160000 -0600" channel="canal.5">
+  <programme start="20261223090000 -0600" stop="20261223100000 -0600" channel="canal.5">
     <title lang="es">Los Pitufos</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261223160000 -0600" stop="20261223173000 -0600" channel="canal.5">
+  <programme start="20261223100000 -0600" stop="20261223113000 -0600" channel="canal.5">
     <title lang="es">Las aventuras del Gato con Botas</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261223173000 -0600" stop="20261223190000 -0600" channel="canal.5">
+  <programme start="20261223113000 -0600" stop="20261223130000 -0600" channel="canal.5">
     <title lang="es">The Loud House</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261223190000 -0600" stop="20261223203000 -0600" channel="canal.5">
+  <programme start="20261223130000 -0600" stop="20261223143000 -0600" channel="canal.5">
     <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261223203000 -0600" stop="20261223213000 -0600" channel="canal.5">
+  <programme start="20261223143000 -0600" stop="20261223153000 -0600" channel="canal.5">
     <title lang="es">Bob Esponja</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261223213000 -0600" stop="20261223224500 -0600" channel="canal.5">
+  <programme start="20261223153000 -0600" stop="20261223164500 -0600" channel="canal.5">
     <title lang="es">El Chavo animado</title>
     <desc lang="es">D.Animados</desc>
   </programme>
-  <programme start="20261223224500 -0600" stop="20261224003000 -0600" channel="canal.5">
+  <programme start="20261223164500 -0600" stop="20261223183000 -0600" channel="canal.5">
     <title lang="es">Los pingüinos de Madagascar</title>
-    <desc lang="es">La organización contra el crimen Viento Norte acaba de sumar a tres agentes de elite: Capitán Kowalski, Rico y Soldado. Los simpáticos pingüinos vuelven a las andanzas para proteger el mar y la selva de los peligros que nunca escasean.</desc>
+    <desc lang="es">Penguins of Madagascar Infantil / 2014 / 6.7</desc>
   </programme>
-  <programme start="20261224003000 -0600" stop="20261224023000 -0600" channel="canal.5">
+  <programme start="20261223183000 -0600" stop="20261223203000 -0600" channel="canal.5">
     <title lang="es">Operación regalo</title>
-    <desc lang="es">Arthur Claus, el hijo torpe de Papá Noel, descubre que una niña no ha recibido su regalo por una falla técnica. En respuesta, se embarca en una misión para salvar su navidad, acompañado de su abuelo, un elfo y ocho renos mágicos.</desc>
+    <desc lang="es">Arthur Christmas Familiar / 2011 / 7.1</desc>
   </programme>
-  <programme start="20261224023000 -0600" stop="20261224043000 -0600" channel="canal.5">
+  <programme start="20261223203000 -0600" stop="20261223223000 -0600" channel="canal.5">
     <title lang="es">El origen de los guardianes</title>
-    <desc lang="es">Los Guardianes Inmortales son un grupo que poseen extraordinarias facultades. Cuando Pitch, un espíritu maligno, acepta el reto de destruir el mundo, tendrán que unir sus fuerzas por primera vez para proteger a los niños de todo el mundo.</desc>
+    <desc lang="es">Rise of the Guardians Familiar / 2012 / 7.3</desc>
   </programme>
-  <programme start="20261224043000 -0600" stop="20261224053000 -0600" channel="canal.5">
+  <programme start="20261223223000 -0600" stop="20261223233000 -0600" channel="canal.5">
     <title lang="es">La ley y el orden: UVE</title>
     <desc lang="es">Policial</desc>
   </programme>
-  <programme start="20261224053000 -0600" stop="20261224060000 -0600" channel="canal.5">
+  <programme start="20261223233000 -0600" stop="20261224000000 -0600" channel="canal.5">
     <title lang="es">Contacto deportivo</title>
-    <desc lang="es">Un programa que da seguimiento a todos los equipos profesionales y deportistas poblanos. Un equipo especializado repasa los acontecimientos diarios más destacados a nivel nacional y regional.</desc>
+    <desc lang="es">Contacto deportivo</desc>
   </programme>
-  <programme start="20261224060000 -0600" stop="20261224070000 -0600" channel="canal.5">
+  <programme start="20261224000000 -0600" stop="20261224010000 -0600" channel="canal.5">
     <title lang="es">Inova</title>
     <desc lang="es">Publicidad</desc>
   </programme>
-  <programme start="20261224070000 -0600" stop="20261224090000 -0600" channel="canal.5">
+  <programme start="20261224010000 -0600" stop="20261224030000 -0600" channel="canal.5">
     <title lang="es">CV directo</title>
     <desc lang="es">Publicidad</desc>
   </programme>
-  <programme start="20261224090000 -0600" stop="20261224093000 -0600" channel="canal.5">
+  <programme start="20261224030000 -0600" stop="20261224033000 -0600" channel="canal.5">
     <title lang="es">Crónicas</title>
     <desc lang="es">Periodístico</desc>
   </programme>
-  <programme start="20261224093000 -0600" stop="20261224103000 -0600" channel="canal.5">
+  <programme start="20261224033000 -0600" stop="20261224043000 -0600" channel="canal.5">
     <title lang="es">CV directo</title>
     <desc lang="es">Publicidad</desc>
   </programme>
-  <programme start="20261224103000 -0600" stop="20261224110000 -0600" channel="canal.5">
+  <programme start="20261224043000 -0600" stop="20261224050000 -0600" channel="canal.5">
     <title lang="es">Especial de RTC</title>
     <desc lang="es">Interés general</desc>
   </programme>
-  <programme start="20261224110000 -0600" stop="20261224120000 -0600" channel="canal.5">
+  <programme start="20261224050000 -0600" stop="20261224060000 -0600" channel="canal.5">
     <title lang="es">Inova</title>
     <desc lang="es">Publicidad</desc>
   </programme>
-  <programme start="20261224120000 -0600" stop="20261224123000 -0600" channel="canal.5">
+  <programme start="20261224060000 -0600" stop="20261224063000 -0600" channel="canal.5">
     <title lang="es">PJ Masks: héroes en pijamas</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261224123000 -0600" stop="20261224130000 -0600" channel="canal.5">
+  <programme start="20261224063000 -0600" stop="20261224070000 -0600" channel="canal.5">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261224130000 -0600" stop="20261224140000 -0600" channel="canal.5">
+  <programme start="20261224070000 -0600" stop="20261224080000 -0600" channel="canal.5">
     <title lang="es">El Show de Bely y Beto</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261224140000 -0600" stop="20261224143000 -0600" channel="canal.5">
+  <programme start="20261224080000 -0600" stop="20261224083000 -0600" channel="canal.5">
     <title lang="es">El reino de las rimas</title>
     <desc lang="es">Animación</desc>
   </programme>
-  <programme start="20261224143000 -0600" stop="20261224150000 -0600" channel="canal.5">
+  <programme start="20261224083000 -0600" stop="20261224090000 -0600" channel="canal.5">
     <title lang="es">Masha y el oso</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261224150000 -0600" stop="20261224160000 -0600" channel="canal.5">
+  <programme start="20261224090000 -0600" stop="20261224100000 -0600" channel="canal.5">
     <title lang="es">Los Pitufos</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261224160000 -0600" stop="20261224180000 -0600" channel="canal.5">
+  <programme start="20261224100000 -0600" stop="20261224120000 -0600" channel="canal.5">
     <title lang="es">Bob Esponja</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261224180000 -0600" stop="20261224194500 -0600" channel="canal.5">
+  <programme start="20261224120000 -0600" stop="20261224134500 -0600" channel="canal.5">
     <title lang="es">¡Hora de nieve!</title>
-    <desc lang="es">Durante las vacaciones escolares, Luke y Sophie deciden tener una gran pelea con bolas de nieve para ganar los derechos de un fuerte. Con la ayuda de Cleo, la perra encantadora, se embarcan en una aventura emocionante.</desc>
+    <desc lang="es">Snowtime! Familiar / 2016 / 6.1</desc>
   </programme>
-  <programme start="20261224194500 -0600" stop="20261224214500 -0600" channel="canal.5">
+  <programme start="20261224134500 -0600" stop="20261224154500 -0600" channel="canal.5">
     <title lang="es">Feliz Navidad</title>
+    <desc lang="es">Especial</desc>
   </programme>
-  <programme start="20261224214500 -0600" stop="20261225003000 -0600" channel="canal.5">
+  <programme start="20261224154500 -0600" stop="20261224183000 -0600" channel="canal.5">
     <title lang="es">Stardust, el misterio de la estrella</title>
-    <desc lang="es">Tristán hace una alocada promesa a la chica de sus sueños con la esperanza de ganarse su corazón: le traerá una estrella caída del cielo. Para ello, Tristán deberá entrar en el misterioso reino habitado por una magia sin fin.</desc>
+    <desc lang="es">Stardust Aventura / 2007 / 7.7</desc>
   </programme>
-  <programme start="20261225003000 -0600" stop="20261225023000 -0600" channel="canal.5">
-    <title lang="es">El vencedor</title>
+  <programme start="20261224183000 -0600" stop="20261224203000 -0600" channel="canal.5">
+    <title lang="es">Vencedor</title>
+    <desc lang="es">Overcomer Drama / 2019 / 6.5</desc>
   </programme>
-  <programme start="20261225023000 -0600" stop="20261225043000 -0600" channel="canal.5">
+  <programme start="20261224203000 -0600" stop="20261224223000 -0600" channel="canal.5">
     <title lang="es">Juego de honor</title>
-    <desc lang="es">El entrenador de baloncesto de un equipo que se mantiene invicto decide que, por el bajo nivel acádemico que tienen, sus jugadores no se presentarán en los siguientes 2 partidos, y en su lugar estudiarán para los exámenes.</desc>
+    <desc lang="es">Coach Carter Drama / 2005 / 7.2</desc>
   </programme>
-  <programme start="20261225043000 -0600" stop="20261225053000 -0600" channel="canal.5">
+  <programme start="20261224223000 -0600" stop="20261224233000 -0600" channel="canal.5">
     <title lang="es">La ley y el orden: UVE</title>
     <desc lang="es">Policial</desc>
   </programme>
-  <programme start="20261225053000 -0600" stop="20261225060000 -0600" channel="canal.5">
+  <programme start="20261224233000 -0600" stop="20261225000000 -0600" channel="canal.5">
     <title lang="es">Contacto deportivo</title>
-    <desc lang="es">Un programa que da seguimiento a todos los equipos profesionales y deportistas poblanos. Un equipo especializado repasa los acontecimientos diarios más destacados a nivel nacional y regional.</desc>
+    <desc lang="es">Contacto deportivo</desc>
   </programme>
-  <programme start="20261225060000 -0600" stop="20261225070000 -0600" channel="canal.5">
+  <programme start="20261225000000 -0600" stop="20261225010000 -0600" channel="canal.5">
     <title lang="es">Inova</title>
     <desc lang="es">Publicidad</desc>
   </programme>
-  <programme start="20261225070000 -0600" stop="20261225080000 -0600" channel="canal.5">
+  <programme start="20261225010000 -0600" stop="20261225020000 -0600" channel="canal.5">
     <title lang="es">México nuevo siglo</title>
     <desc lang="es">Interés general</desc>
   </programme>
-  <programme start="20261225080000 -0600" stop="20261225090000 -0600" channel="canal.5">
+  <programme start="20261225020000 -0600" stop="20261225030000 -0600" channel="canal.5">
     <title lang="es">CV directo</title>
     <desc lang="es">Publicidad</desc>
   </programme>
-  <programme start="20261225090000 -0600" stop="20261225093000 -0600" channel="canal.5">
+  <programme start="20261225030000 -0600" stop="20261225033000 -0600" channel="canal.5">
     <title lang="es">Crónicas</title>
     <desc lang="es">Periodístico</desc>
   </programme>
-  <programme start="20261225093000 -0600" stop="20261225103000 -0600" channel="canal.5">
+  <programme start="20261225033000 -0600" stop="20261225043000 -0600" channel="canal.5">
     <title lang="es">CV directo</title>
     <desc lang="es">Publicidad</desc>
   </programme>
-  <programme start="20261225103000 -0600" stop="20261225110000 -0600" channel="canal.5">
+  <programme start="20261225043000 -0600" stop="20261225050000 -0600" channel="canal.5">
     <title lang="es">Especial de RTC</title>
     <desc lang="es">Interés general</desc>
   </programme>
-  <programme start="20261225110000 -0600" stop="20261225120000 -0600" channel="canal.5">
+  <programme start="20261225050000 -0600" stop="20261225060000 -0600" channel="canal.5">
     <title lang="es">Inova</title>
     <desc lang="es">Publicidad</desc>
   </programme>
-  <programme start="20261225120000 -0600" stop="20261225123000 -0600" channel="canal.5">
+  <programme start="20261225060000 -0600" stop="20261225063000 -0600" channel="canal.5">
     <title lang="es">PJ Masks: héroes en pijamas</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225123000 -0600" stop="20261225130000 -0600" channel="canal.5">
+  <programme start="20261225063000 -0600" stop="20261225070000 -0600" channel="canal.5">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225130000 -0600" stop="20261225133000 -0600" channel="canal.5">
+  <programme start="20261225070000 -0600" stop="20261225073000 -0600" channel="canal.5">
     <title lang="es">Bebés llorones: lágrimas mágicas</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225133000 -0600" stop="20261225140000 -0600" channel="canal.5">
+  <programme start="20261225073000 -0600" stop="20261225080000 -0600" channel="canal.5">
     <title lang="es">El Show de Bely y Beto</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225140000 -0600" stop="20261225143000 -0600" channel="canal.5">
+  <programme start="20261225080000 -0600" stop="20261225083000 -0600" channel="canal.5">
     <title lang="es">El reino de las rimas</title>
     <desc lang="es">Animación</desc>
   </programme>
-  <programme start="20261225143000 -0600" stop="20261225150000 -0600" channel="canal.5">
+  <programme start="20261225083000 -0600" stop="20261225090000 -0600" channel="canal.5">
     <title lang="es">Masha y el oso</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225150000 -0600" stop="20261225160000 -0600" channel="canal.5">
+  <programme start="20261225090000 -0600" stop="20261225100000 -0600" channel="canal.5">
     <title lang="es">Los Pitufos</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225160000 -0600" stop="20261225173000 -0600" channel="canal.5">
+  <programme start="20261225100000 -0600" stop="20261225113000 -0600" channel="canal.5">
     <title lang="es">Las aventuras del Gato con Botas</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225173000 -0600" stop="20261225190000 -0600" channel="canal.5">
+  <programme start="20261225113000 -0600" stop="20261225130000 -0600" channel="canal.5">
     <title lang="es">The Loud House</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225190000 -0600" stop="20261225193000 -0600" channel="canal.5">
+  <programme start="20261225130000 -0600" stop="20261225133000 -0600" channel="canal.5">
     <title lang="es">Bob Esponja</title>
     <desc lang="es">Infantil</desc>
   </programme>
-  <programme start="20261225193000 -0600" stop="20261225213000 -0600" channel="canal.5">
+  <programme start="20261225133000 -0600" stop="20261225153000 -0600" channel="canal.5">
     <title lang="es">El Cielo sí existe</title>
-    <desc lang="es">Un padre debe encontrar el coraje y la convicción para compartir con el mundo una experiencia que ha cambiado la vida de su hijo: tras una operación en el hospital, el pequeño de tan sólo cuatro años afirma haber estado en el cielo.</desc>
+    <desc lang="es">Heaven Is for Real Drama / 2014 / 5.8</desc>
   </programme>
-  <programme start="20261225213000 -0600" stop="20261225234500 -0600" channel="canal.5">
+  <programme start="20261225153000 -0600" stop="20261225174500 -0600" channel="canal.5">
     <title lang="es">El cascanueces</title>
+    <desc lang="es">D.Animados</desc>
   </programme>
-  <programme start="20261225234500 -0600" stop="20261226013000 -0600" channel="canal.5">
+  <programme start="20261225174500 -0600" stop="20261225193000 -0600" channel="canal.5">
     <title lang="es">El gato</title>
-    <desc lang="es">Durante un día lluvioso, Conrad y Sally están en su casa acompañados por una niñera dormilona. Todo cambia cuando llega un gato, con su sombrero mágico, que les enseña que el único límite para la diversión es la imaginación.</desc>
+    <desc lang="es">Dr. Seuss&apos; the Cat in the Hat Familiar / 2003 / 3.8</desc>
+  </programme>
+  <programme start="20261225193000 -0600" stop="20261225220000 -0600" channel="canal.5">
+    <title lang="es">Charlie y la fábrica de chocolate</title>
+    <desc lang="es">Charlie and the Chocolate Factory Aventura / 2005 / 6.7</desc>
+  </programme>
+  <programme start="20261225220000 -0600" stop="20261226000000 -0600" channel="canal.5">
+    <title lang="es">El Grinch</title>
+    <desc lang="es">How the Grinch Stole Christmas Comedia / 2000 / 6.3</desc>
+  </programme>
+  <programme start="20261226000000 -0600" stop="20261226010000 -0600" channel="canal.5">
+    <title lang="es">Inova</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
+  <programme start="20261226010000 -0600" stop="20261226030000 -0600" channel="canal.5">
+    <title lang="es">CV directo</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
+  <programme start="20261226030000 -0600" stop="20261226033000 -0600" channel="canal.5">
+    <title lang="es">Crónicas</title>
+    <desc lang="es">Periodístico</desc>
+  </programme>
+  <programme start="20261226033000 -0600" stop="20261226043000 -0600" channel="canal.5">
+    <title lang="es">CV directo</title>
+    <desc lang="es">Publicidad</desc>
+  </programme>
+  <programme start="20261226043000 -0600" stop="20261226050000 -0600" channel="canal.5">
+    <title lang="es">Especial de RTC</title>
+    <desc lang="es">Interés general</desc>
+  </programme>
+  <programme start="20261226050000 -0600" stop="20261226053000 -0600" channel="canal.5">
+    <title lang="es">Crónicas</title>
+    <desc lang="es">Periodístico</desc>
+  </programme>
+  <programme start="20261226053000 -0600" stop="20261226060000 -0600" channel="canal.5">
+    <title lang="es">CV directo</title>
+    <desc lang="es">Publicidad</desc>
   </programme>
   <programme start="20261219000000 -0600" stop="20261219020000 -0600" channel="canela.clasicos">
     <title lang="es">Despierta México</title>
